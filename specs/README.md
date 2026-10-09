@@ -42,8 +42,8 @@ spec.md → plan.md → tasks.md → implement → validate → done
 | 021 | `021-evergreen-guides/` — вечнозелёный слой гайдов-мастеров (листикл-формат) рядом с новостями | proposed |
 | 022 | `022-export-for-publish/` — экспорт статей в HTML + JSON-LD + очередь на утверждение, без доступа к сайту | proposed |
 | 023 | `023-source-archive/` — архив первоисточников, честность цитирования, защита от мёртвых ссылок | proposed |
-| 024 | `024-news-run-verification/` — верификационный прогон, журнал здоровья, тренд по прогонам | proposed |
-| 025 | `025-news-contract-hard-gates/` — R2, R6, R10, R11, R14 и `confidence` как FAIL в валидаторе | proposed |
+| 024 | `024-news-run-verification/` — верификационный прогон, журнал здоровья, тренд по прогонам | implemented (`health_check.py`, `health_report.py`) |
+| 025 | `025-news-contract-hard-gates/` — R2, R6, R10, R11, R14 и `confidence` как FAIL в валидаторе | implemented (валидатор + 13 тест-кейсов) |
 | 026 | `026-news-hub-publish/` — новостной хаб на gh-pages, JSON-LD, llms.txt, гейт `approved` | proposed |
 | 027 | `027-evergreen-guides-layer/` — вечнозелёные гайды в формате Printful, активирует 021 | proposed |
 | 028 | `028-news-citability-loop/` — замер цитируемости пятью контрольными вопросами, активирует 017 | proposed |

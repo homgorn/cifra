@@ -9,6 +9,7 @@
 ```
 brain/wiki/merch_news/
 ├── INDEX.md              # этот файл
+├── STATUS.md             # живой статус: что происходит и что дальше
 ├── sources.md            # реестр лент и их статус
 ├── automation.md         # расписание, команды, регламент
 ├── digests/              # дайджесты фетча
@@ -38,10 +39,15 @@ brain/wiki/merch_news/
 1. `python scripts/news/fetch_news.py --days 3` собирает сырьё
    из лент `scripts/news/sources.json` в `data/news/raw/` и `data/news/digest/`.
 2. Агент по промптам `prompts/news/` пишет GEO-статьи и B2B-новости.
-3. `python scripts/news/build_indexes.py` пересобирает индексы.
+3. `python scripts/news/build_indexes.py` пересобирает индексы и зеркалит дайджесты.
 4. `python scripts/news/validate_news.py` проверяет качество (гейт).
 5. `python scripts/news/fetch_news.py --mark-processed` закрывает материалы.
-6. `python scripts/news/check_sources.py` проверяет живость лент.
+6. `python scripts/news/health_check.py` проверяет, что прогон отработал.
+7. `python scripts/news/health_report.py --days 30` показывает тренд.
+8. `python scripts/news/check_sources.py` проверяет живость лент.
+
+Живой статус контура, а не только счётчики: `merch_news/STATUS.md`.
+Регламент, команды и таблица правил контракта: `merch_news/automation.md`.
 
 ## Связанные документы
 
