@@ -1,18 +1,138 @@
 {
   "date": "2026-10-09",
-  "collected_at": "2026-10-09T03:02:03.510456+00:00",
+  "collected_at": "2026-10-09T11:01:19.576018+00:00",
   "window_days": 3,
   "items": [
     {
-      "hash": "ec1ccf5ac24907c92d62",
-      "title": "«Снежная королева» откажется от развития СТМ",
-      "link": "https://www.sostav.ru/publication/snezhnaya-koroleva-otkazhetsya-ot-razvitiya-stm-87579.html",
-      "summary": "Компания сосредоточится на едином бренде",
-      "date": "2026-10-09T05:30:00+03:00",
+      "hash": "ede3c284f25588fad5cb",
+      "title": "18% россиянок заявили, что производители полностью исключают их размер из линейки",
+      "link": "https://www.sostav.ru/publication/18-rossiyanok-zayavili-chto-proizvoditeli-polnostyu-isklyuchayut-ikh-razmer-iz-linejki-87595.html",
+      "summary": "Почти все сталкивались с отсутствием единых стандартов размеров одежды у разных брендов",
+      "date": "2026-10-09T13:20:00+03:00",
       "source": "Sostav",
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "1d721c312bc2494523c2",
+      "title": "«Контур.Фокус» и ГК Starlink (агентство Milestone) предложили бизнесу сфокусироваться",
+      "link": "https://www.sostav.ru/publication/kejs-kontur-fokus-i-gk-starlink-87478.html",
+      "summary": "Креативное агентство создало ролик и KV для суббренда «Контура» с помощью ИИ-инструментов",
+      "date": "2026-10-09T12:30:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "ff80178739d2dfdf2c9d",
+      "title": "В сентябре покупатели активнее выбирали яйца в больших упаковках | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/v_sentyabre_pokupateli_aktivnee_vybirali_yaytsa_v_bolshikh_upakovkakh/",
+      "summary": "Ко Всемирному дню яйца, который традиционно приходится на вторую пятницу октября, сеть «ВкусВилл» представила анализ динамики продаж яичной категории за сентябрь 2026 года в сопоставлении с аналогичным месяцем предыдущего года.",
+      "date": "2026-10-09T12:25:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "e316e23722533f4a5d1d",
+      "title": "Алиса AI активно встраивается в «коммерческий» поиск Яндекса, а коммерция ― в Алису AI",
+      "link": "https://www.cossa.ru/news/351523/",
+      "summary": "Доля товарных запросов, для которых в результатах поиска показывается ИИ-блок, выросла до 15%",
+      "date": "2026-10-09T11:58:00+03:00",
+      "source": "Cossa",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "c8c7681ab47f45d5c20f",
+      "title": "«ВкусВилл» зафиксировал рост спроса на большие упаковки яиц и нишевые категории",
+      "link": "https://www.retail.ru/news/vkusvill-zafiksiroval-rost-sprosa-na-bolshie-upakovki-yaits-i-nishevye-kategorii-9-oktyabrya-2026-283138/",
+      "summary": "",
+      "date": "2026-10-09T11:11:43+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "45bcb682ade2634a4ab9",
+      "title": "The Clients собрали айдентику фестиваля для кудрявых людей вокруг идеи одного завитка",
+      "link": "https://www.sostav.ru/publication/i-vse-zakrutilos-87563.html",
+      "summary": "Брендинг Curl Fest показывает, как выглядит бьюти, которое перестало извиняться",
+      "date": "2026-10-09T11:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 6,
+      "is_new": true
+    },
+    {
+      "hash": "0e00e2bb4d35b9ff5734",
+      "title": "В «Снежной королеве» отказались от расширения линейки СТМ | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/snezhnaya_koroleva_sdelala_vybor_v_polzu_osnovnogo_brenda/",
+      "summary": "Снежная Королева отказывается от всех СТМ, оставит только бренд \"Снежная Королева\" и лимитированные премиум коллекции.",
+      "date": "2026-10-09T10:20:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "082154a9c3603bef2901",
+      "title": "Говорить на одном языке: особенности построения Tone of Voice техподдержки | New-Retail.ru",
+      "link": "https://new-retail.ru/business/govorit_na_odnom_yazyke_osobennosti_postroeniya_tone_of_voice_tekhpodderzhki/",
+      "summary": "Один оператор пишет официально, другой - ласково, третий - сухо по скрипту. Разный тон в техподдержке разрушает доверие к бренду. Разбираем, зачем нужны регламенты ToV и что можно перепоручить ИИ.",
+      "date": "2026-10-09T10:00:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "62b2d40e1aee79e45ac6",
+      "title": "Молоко и сливки заняли 16% корпоративных закупок продуктов",
+      "link": "https://www.sostav.ru/publication/moloko-i-slivki-zanyali-16-korporativnykh-zakupok-produktov-dlya-ofisa-87589.html",
+      "summary": "В офисную корзину также входят овощи, десерты, продукты для перекусов и товары для уборки",
+      "date": "2026-10-09T10:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "bffb1853b0e6944febdb",
+      "title": "Ассортимент ноутбуков ушедших из РФ брендов начал сокращаться",
+      "link": "https://www.retail.ru/news/assortiment-noutbukov-ushedshikh-iz-rf-brendov-nachal-sokrashchatsya-9-oktyabrya-2026-283124/",
+      "summary": "",
+      "date": "2026-10-09T07:23:55+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "130c3f5e82bdb0e7d158",
+      "title": "Imperial and Smylie Kaufman Drop Limited-Edition Golf Rope Hat Collection via Sportsman Cap & Bag",
+      "link": "https://screenprintingmag.com/imperial-and-smylie-kaufman-drop-limited-edition-golf-rope-hat-collection-via-sportsman-cap-bag/",
+      "summary": "The four-style line is available through distributors nationwide for the promotional products industry.",
+      "date": "2026-10-09T05:28:23+00:00",
+      "source": "ScreenPrinting Magazine",
+      "category": "decorating",
+      "lang": "en",
+      "score": 4,
       "is_new": true
     },
     {
@@ -25,19 +145,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "69208e55d232f78322ca",
-      "title": "От новых брендов до бережного редизайна: заметных обновлений айдентики и упаковки сентября",
-      "link": "https://www.sostav.ru/publication/3456345-87570.html",
-      "summary": "«Учи.ру», FELETI, «Лужники», Oh!Dessert, SiMBL и другие проекты, в которых бренды пересобрали визуальный образ, запустили новые линейки или переосмыслили привычные элементы",
-      "date": "2026-10-08T19:00:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b80b55953156e9e92510",
@@ -49,7 +157,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "d20dbd70ae46fbb6c564",
@@ -61,7 +169,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "de888adb32da3710553d",
@@ -71,6 +179,18 @@
       "date": "2026-10-08T17:00:00+03:00",
       "source": "New Retail",
       "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "b7295c436cdf59d28a04",
+      "title": "Эмоциональный маркетинг - заставляем бренд вызывать чувства",
+      "link": "https://www.cossa.ru/trends/351500/",
+      "summary": "4 практических инструмента, которые работают на создание эмоциональной связи.",
+      "date": "2026-10-08T16:05:00+03:00",
+      "source": "Cossa",
+      "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
       "is_new": true
@@ -85,7 +205,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "2377eb4c6d22c76ea501",
@@ -97,43 +217,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": true
-    },
-    {
-      "hash": "338c36675dfa78e1c4b7",
-      "title": "45% маркетологов сталкиваются с трудностями при согласовании расходов на развитие бренда",
-      "link": "https://www.sostav.ru/publication/bolee-poloviny-b2b-kompanij-uvelichat-raskhody-na-razvitie-brenda-87564.html",
-      "summary": "Тем не менее, более половины B2B-компаний увеличат такие расходы",
-      "date": "2026-10-08T13:35:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "63b15107978a00ccb9f3",
-      "title": "В Россию вышли пять зарубежных брендов за девять месяцев 2026 года",
-      "link": "https://www.sostav.ru/publication/v-rossiyu-vyshli-pyat-zarubezhnykh-brendov-za-devyat-mesyatsev-2026-goda-87565.html",
-      "summary": "В частности, на рынке РФ заработали Zanier, IYKYK и Much Fun",
-      "date": "2026-10-08T13:15:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "129a0ce800fc0e9f9b9d",
-      "title": "NF GROUP: приток иностранных брендов сократился в пять раз | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/nf_group_pritok_inostrannykh_brendov_v_rossiyu_sokratilsya_v_pyat_raz/",
-      "summary": "За девять месяцев 2026 года на российский рынок вышли три международных бренда - в пять раз меньше, чем за весь 2025 год. Такие данные приводит NF GROUP.",
-      "date": "2026-10-08T12:50:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "4522537b4bc7793a5841",
@@ -145,19 +229,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "4810a188e95e2afcc489",
-      "title": "Бьюти-корнер: как бренду занять своё место в торговом зале и завоевать покупателя | New-Retail.ru",
-      "link": "https://new-retail.ru/business/byuti_korner_kak_brendu_zanyat_svoye_mesto_v_torgovom_zale_i_zavoevat_pokupatelya1579/",
-      "summary": "Корнер в мультибрендовом магазине - это не просто полка с логотипом, а мини-магазин внутри торгового зала. Разбираем, как бренду занять своё место, завоевать покупателя и не нарушить регламенты сети.",
-      "date": "2026-10-08T10:00:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "6af6bac47f7164509e18",
@@ -169,7 +241,7 @@
       "category": "print-on-demand",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "9f850c8851808046a4f7",
@@ -181,7 +253,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "eabc25ca68d8c4c2e45f",
@@ -253,7 +325,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e8a0550926c42fe6d6de",
@@ -265,7 +337,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e2996e62503fec3c1815",
@@ -277,7 +349,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "8f6b7387c4dc5bee0b15",
@@ -289,7 +361,7 @@
       "category": "marketing",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1b8deb72c5544d09769a",
@@ -350,30 +422,6 @@
       "lang": "ru",
       "score": 2,
       "is_new": false
-    },
-    {
-      "hash": "89aaaa01d973aec2f76b",
-      "title": "Why Custom Corporate Gifts Beat Off-the-Shelf Options",
-      "link": "https://www.contrado.com/blog/why-custom-corporate-gifts-beat-off-the-shelf-options/",
-      "summary": "In an age where brand loyalty often hinges on memorable experiences, the importance of thoughtful corporate gifting cannot be overstated. Unfortunately, too many businesses settle for forgettable, generic gifts that hardly leave an impression. Off-the-shelf corporate gifts tend to blend into the background, failing to resonate with clients or partners. This is where custom corporate [&#8230;] The post Why Custom Corporate Gifts Beat Off-the-Shelf Options appeared first on Contrado Blog .",
-      "date": "2026-10-06T09:09:36+00:00",
-      "source": "Contrado Blog",
-      "category": "print-on-demand",
-      "lang": "en",
-      "score": 5,
-      "is_new": true
-    },
-    {
-      "hash": "f4f50b47930104f560f6",
-      "title": "Google AI Overviews now appear for most major brands",
-      "link": "https://www.semrush.com/blog/ai-overviews-appearing-for-major-brands/",
-      "summary": "Google AI Overviews now appear for more than 80% of the branded queries DemandSphere tracks, up from 26% on Sept. 1. Google hasn‘t explained why.",
-      "date": "2026-10-06T09:06:00+00:00",
-      "source": "Semrush Blog",
-      "category": "seo-ai",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
     }
   ],
   "health": [
@@ -382,7 +430,7 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 2,
+      "fresh": 0,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -394,7 +442,7 @@
       "found": 10,
       "fresh": 9,
       "relevant": 8,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -425,7 +473,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 403"
     },
     {
       "name": "ScreenPrinting.com News",
@@ -434,7 +482,7 @@
       "found": 30,
       "fresh": 1,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -442,9 +490,9 @@
       "url": "https://www.screenprintingmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 4,
-      "relevant": 3,
-      "new": 3,
+      "fresh": 5,
+      "relevant": 4,
+      "new": 1,
       "error": ""
     },
     {
@@ -452,9 +500,9 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 3,
-      "relevant": 2,
-      "new": 2,
+      "fresh": 2,
+      "relevant": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -494,7 +542,7 @@
       "found": 20,
       "fresh": 8,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -533,8 +581,8 @@
       "status": "ok",
       "found": 20,
       "fresh": 3,
-      "relevant": 1,
-      "new": 1,
+      "relevant": 0,
+      "new": 0,
       "error": ""
     },
     {
@@ -612,9 +660,9 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 15,
-      "relevant": 2,
-      "new": 0,
+      "fresh": 17,
+      "relevant": 4,
+      "new": 2,
       "error": ""
     },
     {
@@ -623,7 +671,7 @@
       "status": "ok",
       "found": 30,
       "fresh": 30,
-      "relevant": 2,
+      "relevant": 4,
       "new": 2,
       "error": ""
     },
@@ -633,8 +681,8 @@
       "status": "ok",
       "found": 120,
       "fresh": 30,
-      "relevant": 6,
-      "new": 6,
+      "relevant": 7,
+      "new": 3,
       "error": ""
     },
     {
