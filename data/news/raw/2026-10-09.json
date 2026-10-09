@@ -1,8 +1,20 @@
 {
   "date": "2026-10-09",
-  "collected_at": "2026-10-09T11:01:19.576018+00:00",
+  "collected_at": "2026-10-09T11:56:27.145744+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "aaa518c43490e8e5d3ba",
+      "title": "Менее половины брендов уверены в эффективности спортивного спонсорства",
+      "link": "https://www.sostav.ru/publication/menee-poloviny-brendov-uvereny-v-effektivnosti-sportivnogo-sponsorstva-87601.html",
+      "summary": "17% компаний системно оценивают его эффективность",
+      "date": "2026-10-09T14:20:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "ede3c284f25588fad5cb",
       "title": "18% россиянок заявили, что производители полностью исключают их размер из линейки",
@@ -13,7 +25,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1d721c312bc2494523c2",
@@ -25,7 +37,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "ff80178739d2dfdf2c9d",
@@ -37,7 +49,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e316e23722533f4a5d1d",
@@ -49,7 +61,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "c8c7681ab47f45d5c20f",
@@ -61,7 +73,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "45bcb682ade2634a4ab9",
@@ -73,7 +85,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "0e00e2bb4d35b9ff5734",
@@ -85,7 +97,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "082154a9c3603bef2901",
@@ -97,7 +109,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "62b2d40e1aee79e45ac6",
@@ -109,7 +121,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "bffb1853b0e6944febdb",
@@ -121,7 +133,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "130c3f5e82bdb0e7d158",
@@ -133,7 +145,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "fd91ef4884f4bc3c6c72",
@@ -191,18 +203,6 @@
       "date": "2026-10-08T16:05:00+03:00",
       "source": "Cossa",
       "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "1fccf54015de8f2552ba",
-      "title": "«Снежная королева» обновила позиционирование | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/snezhnaya_koroleva_obnovila_pozitsionirovanie/",
-      "summary": "«Снежная королева» завершила 28-месячный проект по изменению восприятия бренда и обновлению позиционирования.",
-      "date": "2026-10-08T14:55:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
       "lang": "ru",
       "score": 2,
       "is_new": false
@@ -410,18 +410,6 @@
       "lang": "en",
       "score": 4,
       "is_new": false
-    },
-    {
-      "hash": "b85965b430b066ecff30",
-      "title": "Доверие как новый актив: почему бренды уже конкурируют не ценой и не рекламой",
-      "link": "https://www.cossa.ru/trends/351442/",
-      "summary": "Главная валюта рынка: доверие снижает чувствительность к цене, удерживает клиентов и создает преимущество, которое нельзя скопировать.",
-      "date": "2026-10-06T14:10:00+03:00",
-      "source": "Cossa",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
     }
   ],
   "health": [
@@ -473,7 +461,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 429"
     },
     {
       "name": "ScreenPrinting.com News",
@@ -492,7 +480,7 @@
       "found": 10,
       "fresh": 5,
       "relevant": 4,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -660,9 +648,9 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 17,
-      "relevant": 4,
-      "new": 2,
+      "fresh": 15,
+      "relevant": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -672,7 +660,7 @@
       "found": 30,
       "fresh": 30,
       "relevant": 4,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -681,8 +669,8 @@
       "status": "ok",
       "found": 120,
       "fresh": 30,
-      "relevant": 7,
-      "new": 3,
+      "relevant": 6,
+      "new": 0,
       "error": ""
     },
     {
@@ -691,8 +679,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 4,
-      "new": 4,
+      "relevant": 5,
+      "new": 1,
       "error": ""
     }
   ]
