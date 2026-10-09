@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "updated": "2026-10-07",
+  "note": "Проверено фетчем 2026-10-07. Мёртвые ленты исключены: Printify (сброс соединения), Printwear (436), Sostav напрямую (noindex-заглушка), AdIndex (404), Shopify blog (404), Promo Marketing (403), www.asicentral.com (403), Print Magazine (403), Printful Marketing Tips (404, рубрика есть в основной ленте). Sostav подключён через subscribe.ru. Статусы перепроверяются каждым прогоном, таблица здоровья попадает в дайджест.",
+  "sources": [
+    {
+      "name": "Printful Blog",
+      "url": "https://www.printful.com/blog/feed",
+      "lang": "en",
+      "category": "print-on-demand",
+      "note": "POD, мерч, маркетинг одежды. Главный референс отрасли.",
+      "limit": 15
+    },
+    {
+      "name": "PPAI",
+      "url": "https://www.ppai.org/feed/",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "Ассоциация промо-индустрии США, самая плотная отраслевая лента.",
+      "limit": 15
+    },
+    {
+      "name": "ASI Central",
+      "url": "https://asicentral.com/rss",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "Новости промо-индустрии, работает без www.",
+      "limit": 15
+    },
+    {
+      "name": "Impressions",
+      "url": "https://www.impressionsmag.com/feed",
+      "lang": "en",
+      "category": "decorating",
+      "note": "Декорирование текстиля: трафарет, вышивка, DTG.",
+      "limit": 15
+    },
+    {
+      "name": "Print Magazine",
+      "url": "https://www.printmag.com/feed/",
+      "lang": "en",
+      "category": "print-design",
+      "note": "Печать, дизайн, упаковка. Отдаёт 403 антиботу, помечена как необязательная: прогон не роняется.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/feeds/news/",
+      "lang": "en",
+      "category": "marketing",
+      "note": "Маркетинг крупных брендов, кампании.",
+      "limit": 20
+    },
+    {
+      "name": "Retail Dive",
+      "url": "https://www.retaildive.com/feeds/news/",
+      "lang": "en",
+      "category": "retail",
+      "note": "Ритейл: брендинг, упаковка, коллаборации.",
+      "limit": 20
+    },
+    {
+      "name": "Practical Ecommerce",
+      "url": "https://www.practicalecommerce.com/feed",
+      "lang": "en",
+      "category": "ecommerce",
+      "note": "E-commerce практика, часто про кастомизацию и подарки.",
+      "limit": 20
+    },
+    {
+      "name": "HubSpot Marketing Blog",
+      "url": "https://blog.hubspot.com/marketing/rss.xml",
+      "lang": "en",
+      "category": "marketing",
+      "note": "Общий маркетинг: AEO, GEO, кампании. Шумно, режет фильтр.",
+      "limit": 20
+    },
+    {
+      "name": "vc.ru",
+      "url": "https://vc.ru/rss",
+      "lang": "ru",
+      "category": "ru-business",
+      "note": "Русский бизнес и маркетинг, режется фильтром по мерчу и печати.",
+      "limit": 30
+    },
+    {
+      "name": "Cossa",
+      "url": "https://www.cossa.ru/rss/",
+      "lang": "ru",
+      "category": "ru-marketing",
+      "note": "Русский digital-маркетинг.",
+      "limit": 30
+    },
+    {
+      "name": "Retail.ru News",
+      "url": "https://www.retail.ru/rss/news/",
+      "lang": "ru",
+      "category": "ru-retail",
+      "note": "Ритейл РФ, режется фильтром.",
+      "limit": 30
+    },
+    {
+      "name": "New Retail",
+      "url": "https://new-retail.ru/rss/",
+      "lang": "ru",
+      "category": "ru-retail",
+      "note": "Ритейл и потребительский рынок РФ.",
+      "limit": 30
+    },
+    {
+      "name": "Sostav (через subscribe.ru)",
+      "url": "https://subscribe.ru/archive/ad.marketingnews/index.rss",
+      "lang": "ru",
+      "category": "ru-marketing",
+      "note": "Живая лента Sostav, KOI8-R. Прямой RSS платформа не отдаёт.",
+      "limit": 15
+    }
+  ]
+}

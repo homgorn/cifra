@@ -212,6 +212,18 @@ Services (10): мерч с логотипом, футболки с логоти�
 
 ---
 
+## 📰 News Radar (запущен 2026-10-07)
+
+Еженедельный автопилот мерч-новостей: `news/INDEX.md`, первый выпуск 2026-10-07
+(3 статьи + B2B-дайджест). Промпт: `prompts/content/merch_news_autopilot.md`.
+
+Архивы первоисточников по прогонам: `news/2026-10-08/` (разбор эталона
+Printful и файлы `sources/`) и `news/2026-10-09/` (5 файлов `sources/`
+и `sources.csv`). Готовые материалы живут в `brain/wiki/merch_news/`,
+индексы пересобирает `scripts/news/build_indexes.py`.
+
+---
+
 ## 📁 Files to Create in Project
 
 ```

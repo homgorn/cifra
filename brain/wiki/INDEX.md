@@ -55,6 +55,8 @@ brain/wiki/
 │   ├── INDEX.md                          # Индекс исследований
 │   ├── marketing_strategy.md             # Маркетинговая стратегия (AARRR, каналы, бюджет)
 │   ├── content_strategy.md               # Контент-стратегия (кластеры, план, GEO, SMM)
+│   ├── news_automation/                  # Рисёрч: автоматизация новостных пайплайнов
+│   │   └── README.md                     # GEO-структура, архитектуры, источники
 │   ├── competitors/
 │   │   ├── INDEX.md
 │   │   ├── deep_analysis.md              # Глубокий разбор (Tier 1 Local + Tier 2 Federal)
@@ -88,6 +90,13 @@ brain/wiki/
 │   ├── _scrape/                         # Выкачка каталога, генераторы, покрытие
 │   ├── build_all.py                     # Сборка всех лендингов одной командой
 │   └── validate_landing.py              # 27 гейтов собранного лендинга
+├── merch_news/                          # Мировые новости мерча: дайджесты, GEO-статьи, B2B
+│   ├── INDEX.md                         # Вход: счётчики, структура, цикл
+│   ├── sources.md                       # Реестр 14 лент со статусами
+│   ├── automation.md                    # Регламент и расписание
+│   ├── digests/                         # Зеркало data/news/digest/
+│   ├── articles/                        # GEO-статьи под цитирование ИИ
+│   └── b2b/                             # B2B-новости для российских компаний
 └── session_checkpoints/                  # Чекпоинты сессий
 ```
 

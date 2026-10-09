@@ -1,0 +1,257 @@
+{
+  "version": 2,
+  "updated": "2026-10-08",
+  "note": "v2: добавлено 13 лент, проверенных фактическим запросом 2026-10-08 (scripts/news/check_sources.py). Каждая новая лента выдала items>0 и релевантные заголовки. Принцип: секторные (печать/декор/POD) - обязательные, маркетинговые - optional, чтобы шум не давил релевантность. Print Magazine в этом прогоне ответил 200 (ранее 429), остаётся optional. Прежняя версия сохранена как sources.v1-2026-10-07.json, ничего не удалено.",
+  "sector_feeds_note": "Категория sector-* - прямые попадания в тему типографии и сувенирки. Категория marketing-* - общий маркетинг, нужен для GEO/AEO-контекста и цитируемости.",
+  "sources": [
+    {
+      "name": "Printful Blog",
+      "url": "https://www.printful.com/blog/feed",
+      "lang": "en",
+      "category": "print-on-demand",
+      "note": "POD, мерч, маркетинг одежды. Главный референс отрасли и эталон формата.",
+      "limit": 15
+    },
+    {
+      "name": "PPAI",
+      "url": "https://www.ppai.org/feed/",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "Ассоциация промо-индустрии США, самая плотная отраслевая лента. Исследования, выставки, цифры.",
+      "limit": 15
+    },
+    {
+      "name": "ASI Central",
+      "url": "https://asicentral.com/rss",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "Новости промо-индустрии, работает без www.",
+      "limit": 15
+    },
+    {
+      "name": "Impressions",
+      "url": "https://www.impressionsmag.com/feed",
+      "lang": "en",
+      "category": "decorating",
+      "note": "Декорирование текстиля: трафарет, вышивка, DTG.",
+      "limit": 15
+    },
+    {
+      "name": "Print Magazine",
+      "url": "https://www.printmag.com/feed/",
+      "lang": "en",
+      "category": "print-design",
+      "note": "Печать, дизайн, упаковка. Отдаёт антибот 403/429 нерегулярно, помечена optional: прогон не роняется.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "ScreenPrinting.com News",
+      "url": "https://screenprinting.com/blogs/news.atom",
+      "lang": "en",
+      "category": "decorating",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 30 записей, 21 релевантная, свежая 2026-10-07. Трафаретная печать, оборудование, техника нанесения.",
+      "limit": 25
+    },
+    {
+      "name": "ScreenPrinting Magazine",
+      "url": "https://www.screenprintingmag.com/feed",
+      "lang": "en",
+      "category": "decorating",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 11 записей, 9 релевантных. Отраслевой журнал, свежее 2026-09-24, лента негустая.",
+      "limit": 15
+    },
+    {
+      "name": "Contrado Blog",
+      "url": "https://www.contrado.com/blog/feed/",
+      "lang": "en",
+      "category": "print-on-demand",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 10 записей, 8 релевантных, свежая 2026-10-07. POD + брендирование, европейский ракурс.",
+      "limit": 15
+    },
+    {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/feeds/news/",
+      "lang": "en",
+      "category": "marketing",
+      "note": "Маркетинг крупных брендов, кампании.",
+      "limit": 20
+    },
+    {
+      "name": "MarketingWeek",
+      "url": "https://www.marketingweek.com/feed/",
+      "lang": "en",
+      "category": "marketing",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 41 запись, 27 релевантных, свежая 2026-10-08. Самая плотная из маркетинговых.",
+      "limit": 25,
+      "optional": true
+    },
+    {
+      "name": "Digiday",
+      "url": "https://digiday.com/feed/",
+      "lang": "en",
+      "category": "marketing",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 16 записей, 7 релевантных, свежая 2026-10-08. Медиа, креатив, AI в рекламе.",
+      "limit": 20,
+      "optional": true
+    },
+    {
+      "name": "Glossy",
+      "url": "https://www.glossy.co/feed",
+      "lang": "en",
+      "category": "marketing",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 21 запись, 7 релевантных, свежая 2026-10-08. Fashion и luxury маркетинг, бренд-опыт.",
+      "limit": 20,
+      "optional": true
+    },
+    {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/feed/",
+      "lang": "en",
+      "category": "marketing",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 11 записей, 2 релевантных. Шумный, берём изредка.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/feed",
+      "lang": "en",
+      "category": "seo-ai",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 20 записей, 8 релевантных, свежая 2026-10-07. Нужно для GEO/AEO-слоя.",
+      "limit": 20
+    },
+    {
+      "name": "Ahrefs Blog",
+      "url": "https://ahrefs.com/blog/feed",
+      "lang": "en",
+      "category": "seo-ai",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 10 записей, 8 релевантных, свежая 2026-10-06. Исследования по поиску и AI-видимости с цифрами.",
+      "limit": 15
+    },
+    {
+      "name": "Semrush Blog",
+      "url": "https://www.semrush.com/blog/feed/",
+      "lang": "en",
+      "category": "seo-ai",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 20 записей, 8 релевантных, свежая 2026-10-07.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Backlinko",
+      "url": "https://backlinko.com/feed",
+      "lang": "en",
+      "category": "seo-ai",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 7 записей, лента редкая (свежая 2026-09-09). Практика по ссылкам и GEO.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/feed/rss/",
+      "lang": "en",
+      "category": "ux-research",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 20 записей, свежая 2026-10-02. Исследования интерфейсов, полезно для структуры статей.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Retail Dive",
+      "url": "https://www.retaildive.com/feeds/news/",
+      "lang": "en",
+      "category": "retail",
+      "note": "Ритейл: брендинг, упаковка, коллаборации.",
+      "limit": 20
+    },
+    {
+      "name": "Practical Ecommerce",
+      "url": "https://www.practicalecommerce.com/feed",
+      "lang": "en",
+      "category": "ecommerce",
+      "note": "E-commerce практика, часто про кастомизацию и подарки.",
+      "limit": 20
+    },
+    {
+      "name": "HubSpot Marketing Blog",
+      "url": "https://blog.hubspot.com/marketing/rss.xml",
+      "lang": "en",
+      "category": "marketing",
+      "note": "Общий маркетинг: AEO, GEO, кампании. Шумно, режет фильтр.",
+      "limit": 20,
+      "optional": true
+    },
+    {
+      "name": "Hootsuite Blog",
+      "url": "https://blog.hootsuite.com/feed/",
+      "lang": "en",
+      "category": "social",
+      "note": "НОВОЕ v2. Проверено 2026-10-08: 11 записей, 2 релевантных, свежая 2026-10-07. Источник социал-статистики, которую цитируют в статьях.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "vc.ru",
+      "url": "https://vc.ru/rss",
+      "lang": "ru",
+      "category": "ru-business",
+      "note": "Русский бизнес и маркетинг, режется фильтром по мерчу и печати.",
+      "limit": 30
+    },
+    {
+      "name": "Cossa",
+      "url": "https://www.cossa.ru/rss/",
+      "lang": "ru",
+      "category": "ru-marketing",
+      "note": "Русский digital-маркетинг, есть рубрика про GEO.",
+      "limit": 30
+    },
+    {
+      "name": "Retail.ru News",
+      "url": "https://www.retail.ru/rss/news/",
+      "lang": "ru",
+      "category": "ru-retail",
+      "note": "Ритейл РФ, режется фильтром.",
+      "limit": 30
+    },
+    {
+      "name": "New Retail",
+      "url": "https://new-retail.ru/rss/",
+      "lang": "ru",
+      "category": "ru-retail",
+      "note": "Ритейл и потребительский рынок РФ, анонсы выставок и POPAI. Даёт B2B-новости по РФ.",
+      "limit": 30
+    },
+    {
+      "name": "Sostav",
+      "url": "https://www.sostav.ru/rss",
+      "lang": "ru",
+      "category": "ru-marketing",
+      "note": "v2: переключились с subscribe.ru на прямую ленту. Проверено 2026-10-08: 101 запись, свежая 2026-10-08. Русский маркетинг и реклама.",
+      "limit": 20
+    }
+  ],
+  "dead_feeds_2026-10-08": [
+    {"url": "https://www.printandpromo.com/rss", "reason": "200, но отдаёт HTML-заглушку, не лента"},
+    {"url": "https://printandpromo.com/feed", "reason": "то же"},
+    {"url": "https://www.printingimpressions.com/feed/", "reason": "то же"},
+    {"url": "https://www.sourcingjournal.com/feed", "reason": "то же"},
+    {"url": "https://bof.com/rss", "reason": "то же"},
+    {"url": "https://www.wearablesmag.com/rss", "reason": "connection reset (10054)"},
+    {"url": "https://www.promonews.co.uk/feed", "reason": "HTTP 522"},
+    {"url": "https://www.printweek.com/rss", "reason": "HTTP 403"},
+    {"url": "https://searchengineland.com/feed", "reason": "HTTP 403"},
+    {"url": "https://developers.google.com/search/blog/rss/", "reason": "HTTP 404, у Google нет такой ленты"},
+    {"url": "https://www.gelato.com/blog/rss", "reason": "HTTP 403"},
+    {"url": "https://printify.com/blog/feed/", "reason": "HTTP 404"},
+    {"url": "https://merch100.ru/rss", "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"},
+    {"url": "https://www.adverstyle.ru/rss", "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"}
+  ],
+  "calendar_2027": [
+    {"event": "PPAI Expo 2027 (конференция)", "date": "2027-01-11", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
+    {"event": "PPAI Expo 2027 (выставка)", "date": "2027-01-12/2027-01-14", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
+    {"event": "Printech 2027 (печать и реклама)", "date": "2027-06-15/2027-06-18", "place": "Москва, Крокус Экспо", "url": "https://www.prgtevent.tech/event-scout/events/printech-2027"},
+    {"event": "Automate & Elevate 2026 (AI-саммит промо)", "date": "2026-11-12", "place": "онлайн", "url": "https://impressionsmagazine.com/uncategorized/automate-elevate-2026-ai-automation-apparel-summit/170749/"},
+    {"event": "Реклама-2026", "date": "2026-10-27/2026-10-29", "place": "Москва, МВЦ Крокус Экспо", "url": "https://new-retail.ru/novosti/company/tri_dnya_dlya_riteyla_tehnologii_merch_i_brending_na_reklame_2026/"}
+  ]
+}

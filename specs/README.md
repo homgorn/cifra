@@ -30,6 +30,23 @@ spec.md → plan.md → tasks.md → implement → validate → done
 | 009 | `009-metrica-counters/` — разделение счётчиков сайта и карточки, пересборка вики и отчёта | done |
 | 010 | `010-serp-beta-export/` — годовые показы, клики и позиции через beta-инструмент Вебмастера | done |
 | 011 | `011-verify-and-plan3m/` — проверка цифр, кластеризация запросов, план на 3 месяца, пакет Topvisor | done |
+| 012 | `012-merch-news-autopilot/` — сбор и синтез мерч-новостей в вики, B2B-дайджест, промпт автопилота | in progress |
+| 013 | `013-merch-news-pipeline/` — инженерный слой: скрипты фетча RSS, валидатор, состояние, расписание | in progress |
+| 014 | `014-news-pipeline-hardening/` — разбор пробелов исходного таска, GEO-контракт v2, локальная дата, сезонность | in progress |
+| 015 | `015-news-distribution/` — экспорт и публикация статей (WP/Битрикс/соцсети), статус approved, оркестратор | proposed (ждёт доступ к сайту) |
+| 016 | `016-news-story-dedup/` — семантический дедуп сюжетов между лентами, кластеры в дайджесте | proposed |
+| 017 | `017-news-citability-metrics/` — замер цитируемости статей ИИ (связка с geo_baseline), раз в 2 недели | proposed |
+| 018 | `018-news-ru-industry-sources/` — HTML-парсинг российских отраслевых площадок сувенирки без RSS | proposed |
+| 019 | `019-news-pipeline-v3/` — единая точка входа, draft-гейт, локальная дата | done |
+| 020 | `020-news-pipeline-v2/` — исправленный таск: 27 лент, автогенерация индексов, health-check, календарь как запасной источник | implemented |
+| 021 | `021-evergreen-guides/` — вечнозелёный слой гайдов-мастеров (листикл-формат) рядом с новостями | proposed |
+| 022 | `022-export-for-publish/` — экспорт статей в HTML + JSON-LD + очередь на утверждение, без доступа к сайту | proposed |
+| 023 | `023-source-archive/` — архив первоисточников, честность цитирования, защита от мёртвых ссылок | proposed |
+| 024 | `024-news-run-verification/` — верификационный прогон, журнал здоровья, тренд по прогонам | proposed |
+| 025 | `025-news-contract-hard-gates/` — R2, R6, R10, R11, R14 и `confidence` как FAIL в валидаторе | proposed |
+| 026 | `026-news-hub-publish/` — новостной хаб на gh-pages, JSON-LD, llms.txt, гейт `approved` | proposed |
+| 027 | `027-evergreen-guides-layer/` — вечнозелёные гайды в формате Printful, активирует 021 | proposed |
+| 028 | `028-news-citability-loop/` — замер цитируемости пятью контрольными вопросами, активирует 017 | proposed |
 
 ## Definition of Done (общий)
 

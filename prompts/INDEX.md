@@ -26,6 +26,7 @@ prompts/
 │   ├── merge_prompt.md           # Объединение нескольких статей в одну
 │   ├── programmatic_template_prompt.md # Шаблон для программатик генерации
 │   ├── faq_generator_prompt.md   # Генерация FAQ из контента статьи
+│   ├── merch_news_autopilot.md    # Еженедельный автопилот мерч-новостей (A/B/C варианты)
 │   ├── comparison_table_prompt.md # Генерация таблиц сравнения
 │   ├── case_study_prompt.md      # Написание кейса из сырых данных
 │   ├── material_page_prompt.md   # Страница материала (справочник)
@@ -52,6 +53,23 @@ prompts/
     ├── content_gap_analysis_prompt.md  # Анализ пропусков по seo-page-sections
     ├── internal_linking_strategy_prompt.md # Стратегия перелинковки
     └── schema_mapping_prompt.md        # Маппинг страниц -> Schema.org типы
+news/                             # Пайплайн мировых новостей мерча
+├── run_pipeline_v5.md            # АКТУАЛЬНЫЙ ЦИКЛ: фетч -> отбор -> синтез ->
+│                                 # индексы -> валидация -> отчёт (спека 020)
+├── synthesize_world_article.md   # GEO-статья из дайджеста (контракт v2)
+├── generate_b2b_news.md          # B2B-новость для российской аудитории
+├── tasks/                        # Готовые промпты задач OpenChamber
+│   ├── INDEX.md                  # Состав, каденс, порядок внедрения
+│   ├── daily_cycle.md            # Основной ежедневный цикл
+│   ├── verify_cycle.md           # Верификация после прогона
+│   ├── sources_weekly.md         # Еженедельное здоровье лент
+│   ├── evergreen_guides.md       # Вечнозелёные гайды (спека 027)
+│   ├── news_hub.md               # Сборка и публикация хаба (спека 026)
+│   └── citability.md             # Замер цитируемости в ИИ (спека 028)
+├── run_pipeline.md               # v1, superseded
+├── run_pipeline_v3.md            # v3, superseded
+├── run_pipeline_v4.md            # v4, superseded (индексы правились руками)
+└── (устаревшие версии сохранены как исторические спецификации)
 ```
 
 ---
