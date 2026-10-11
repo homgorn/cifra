@@ -1,8 +1,20 @@
 {
   "date": "2026-10-11",
-  "collected_at": "2026-10-11T03:01:15.311708+00:00",
+  "collected_at": "2026-10-11T11:01:02.339339+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "475079f0aadd8c166d00",
+      "title": "Retail Media’s Opportunity Cost",
+      "link": "https://www.practicalecommerce.com/retail-medias-opportunity-cost",
+      "summary": "Where does merchandising end and media begin when shoppers search a retail site? The post Retail Media&#8217;s Opportunity Cost appeared first on Practical Ecommerce .",
+      "date": "2026-10-11T09:00:07+00:00",
+      "source": "Practical Ecommerce",
+      "category": "ecommerce",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "0594a6c64b1eec15fda3",
       "title": "От капустных масок до бобров в зеркальном кубе: чем бренды удивляли в сентябре",
@@ -21,18 +33,6 @@
       "link": "https://vc.ru/food/3185552-fas-vozbudila-delo-protiv-rostagrokompleksa?from=rss",
       "summary": "Служба предупреждала, чтобы компания не распространяла ложную информацию.",
       "date": "2026-10-09T17:22:50+03:00",
-      "source": "vc.ru",
-      "category": "ru-business",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "0a533508b6939cffdd1a",
-      "title": "Производство машин под российским брендом Tenet в Калуге приостановили из-за падения обломков беспилотников",
-      "link": "https://vc.ru/transport/3185504-priostanovka-proizvodstva-tenet-kaluga?from=rss",
-      "summary": "9 октября 2026 года «Яндекс» рассказал, что в Калуге после атаки пострадала часть инфраструктуры его дата-центра.",
-      "date": "2026-10-09T16:38:14+03:00",
       "source": "vc.ru",
       "category": "ru-business",
       "lang": "ru",
@@ -208,18 +208,6 @@
       "is_new": false
     },
     {
-      "hash": "fd91ef4884f4bc3c6c72",
-      "title": "«Снежная Королева» обновила позиционирование бренда",
-      "link": "https://www.retail.ru/news/snezhnaya-koroleva-obnovila-pozitsionirovanie-brenda-8-oktyabrya-2026-283121/",
-      "summary": "",
-      "date": "2026-10-08T21:08:42+03:00",
-      "source": "Retail.ru News",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
       "hash": "b7295c436cdf59d28a04",
       "title": "Эмоциональный маркетинг - заставляем бренд вызывать чувства",
       "link": "https://www.cossa.ru/trends/351500/",
@@ -241,30 +229,6 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": false
-    },
-    {
-      "hash": "6af6bac47f7164509e18",
-      "title": "Custom Printed Bandanas for Events: From Your Design to Finished Merchandise",
-      "link": "https://www.contrado.com/blog/custom-printed-bandanas-for-events-from-your-design-to-finished-merchandise/",
-      "summary": "Introduction As a merchandise buyer for festivals, music venues, sports clubs, or hospitality teams, sourcing distinctive and compelling merchandise is a fundamental challenge. You want products that are not only memorable but also arrive ready for distribution, ensuring a seamless experience for your team and guests. When considering custom printed bandanas, it&#8217;s essential to differentiate between [&#8230;] The post Custom Printed Bandanas for Events: From Your Design to Finished Merchand",
-      "date": "2026-10-08T09:20:37+00:00",
-      "source": "Contrado Blog",
-      "category": "print-on-demand",
-      "lang": "en",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "9f850c8851808046a4f7",
-      "title": "Photo Gallery: Women In Screen Printing Winners Celebrated in Las Vegas",
-      "link": "https://screenprintingmag.com/photo-gallery-women-in-screen-printing-winners-celebrated-in-las-vegas/",
-      "summary": "Screen Printing honored the 2026 class at its seventh annual awards ceremony during PRINTING United.",
-      "date": "2026-10-08T06:55:18+00:00",
-      "source": "ScreenPrinting Magazine",
-      "category": "decorating",
-      "lang": "en",
-      "score": 2,
       "is_new": false
     }
   ],
@@ -312,12 +276,12 @@
     {
       "name": "Print Magazine",
       "url": "https://www.printmag.com/feed/",
-      "status": "http",
-      "found": 0,
-      "fresh": 0,
+      "status": "ok",
+      "found": 40,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 429"
+      "error": ""
     },
     {
       "name": "ScreenPrinting.com News",
@@ -334,8 +298,8 @@
       "url": "https://www.screenprintingmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 2,
-      "relevant": 2,
+      "fresh": 1,
+      "relevant": 1,
       "new": 0,
       "error": ""
     },
@@ -344,8 +308,8 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
-      "relevant": 1,
+      "fresh": 0,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -364,7 +328,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 7,
+      "fresh": 5,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -374,7 +338,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 11,
+      "fresh": 4,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -384,7 +348,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 5,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -404,7 +368,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 11,
+      "fresh": 10,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -465,8 +429,8 @@
       "status": "ok",
       "found": 30,
       "fresh": 2,
-      "relevant": 0,
-      "new": 0,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -495,7 +459,7 @@
       "status": "ok",
       "found": 12,
       "fresh": 12,
-      "relevant": 2,
+      "relevant": 1,
       "new": 0,
       "error": ""
     },
@@ -504,7 +468,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 9,
+      "fresh": 8,
       "relevant": 2,
       "new": 0,
       "error": ""
@@ -515,7 +479,7 @@
       "status": "ok",
       "found": 30,
       "fresh": 30,
-      "relevant": 3,
+      "relevant": 2,
       "new": 0,
       "error": ""
     },
