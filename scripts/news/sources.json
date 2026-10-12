@@ -250,8 +250,8 @@
   "calendar_2027": [
     {"event": "PPAI Expo 2027 (конференция)", "date": "2027-01-11", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
     {"event": "PPAI Expo 2027 (выставка)", "date": "2027-01-12/2027-01-14", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
-    {"event": "Printech 2027 (печать и реклама)", "date": "2027-06-15/2027-06-18", "place": "Москва, Крокус Экспо", "url": "https://www.prgtevent.tech/event-scout/events/printech-2027"},
+    {"event": "Printech 2027 (печать и реклама)", "date": "2027-06-15/2027-06-18", "place": "Москва, Крокус Экспо", "url": "https://printech-expo.ru/ru/"},
     {"event": "Automate & Elevate 2026 (AI-саммит промо)", "date": "2026-11-12", "place": "онлайн", "url": "https://impressionsmagazine.com/uncategorized/automate-elevate-2026-ai-automation-apparel-summit/170749/"},
-    {"event": "Реклама-2026", "date": "2026-10-27/2026-10-29", "place": "Москва, МВЦ Крокус Экспо", "url": "https://new-retail.ru/novosti/company/tri_dnya_dlya_riteyla_tehnologii_merch_i_brending_na_reklame_2026/"}
+    {"event": "Реклама-2026", "date": "2026-10-27/2026-10-29", "place": "Москва, МВЦ Крокус Экспо", "url": "https://www.reklama-expo.ru/ru/"}
   ]
 }
