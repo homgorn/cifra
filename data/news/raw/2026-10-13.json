@@ -1,8 +1,104 @@
 {
   "date": "2026-10-13",
-  "collected_at": "2026-10-13T03:01:35.195245+00:00",
+  "collected_at": "2026-10-13T11:01:19.054665+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "29684f26b161262419fe",
+      "title": "ITMS объявила о ребрендинге",
+      "link": "https://www.retail.ru/news/itms-obyavila-o-rebrendinge-13-oktyabrya-2026-283233/",
+      "summary": "",
+      "date": "2026-10-13T13:56:34+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 4,
+      "is_new": true
+    },
+    {
+      "hash": "0fd4f444f7f9998be817",
+      "title": "Стратегия бьюти-бизнеса 2027 | New Retail",
+      "link": "https://new-retail.ru/novosti/company/strategiya_byuti_biznesa_2027/",
+      "summary": "Сейчас у бьюти-бизнеса вопросов больше, чем ответов. Что продавать? Кому? Где искать рост и маржу? Как запустить новый бренд и понять, что будет востребовано в 2027 году?",
+      "date": "2026-10-13T11:35:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "6644ebfd0f34b1f289a5",
+      "title": "Суд лишил Sephora прав на бренд Golden Hour в России",
+      "link": "https://www.sostav.ru/publication/sud-lishil-sephora-prav-na-brend-golden-hour-v-rossii-87662.html",
+      "summary": "«Вектор Дистрибьюшн» доказал собственную заинтересованность в обозначении",
+      "date": "2026-10-13T10:45:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "edacdf204f7c5e276588",
+      "title": "Givenchy и Yves Saint Laurent закрепили права на товарные знаки в России | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/givenchy_i_yves_saint_laurent_zakrepili_prava_na_tovarnye_znaki_v_rossii/",
+      "summary": "Французские люксовые бренды Givenchy и Yves Saint Laurent оформили регистрацию товарных знаков на российском рынке - соответствующие сведения зафиксированы в базе Роспатента.",
+      "date": "2026-10-13T10:20:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "c3eda111a82a8476da9c",
+      "title": "Бывшее подразделение Samsonite в России полностью перешло к «Робинзон Логистикс» | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/byvshee_podrazdelenie_samsonite_v_rossii_polnostyu_pereshlo_k_robinzon_logistiks/",
+      "summary": "Компания «Робинзон Логистикс», принадлежащая Вячеславу Шикулову, завершила консолидацию 100% долей в ООО «Чемодан Про» - бывшем российском подразделении бренда Samsonite, специализирующемся на продаже сумок и чемоданов.",
+      "date": "2026-10-13T09:55:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "59cfb66448c22bd3a230",
+      "title": "Маркетплейсы заблокировали 37% карточек товаров Chanel по итогам проверок | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/marketpleysy_zablokirovali_37_kartochek_tovarov_chanel_po_itogam_proverok/",
+      "summary": "Роспотребнадзор провёл проверки продавцов парфюмерно‑косметической продукции бренда Chanel - мероприятия стали следствием мониторинга, организованного в июле 2026 года Международной ассоциацией «Антиконтрафакт» на площадках Ozon и Wildberries.",
+      "date": "2026-10-13T09:30:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "e7697fd2556e64b5ba01",
+      "title": "Компания «Юнифрост» подала заявку на регистрацию бренда на китайском языке",
+      "link": "https://www.retail.ru/news/yunifrost-podala-zayavku-na-registratsiyu-brenda-na-kitayskom-yazyke-13-oktyabrya-2026-283216/",
+      "summary": "",
+      "date": "2026-10-13T07:18:44+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "354f3770fd036f29cc28",
+      "title": "15 Successful print-on-demand stores and what you can learn from them",
+      "link": "https://www.printful.com/blog/successful-print-on-demand-stores",
+      "summary": "Read the stories of these 15 successful print-on-demand stores and draw inspiration for your custom products and marketing strategies.",
+      "date": "2026-10-13T03:08:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "cedd08f4c0bbc8d2fb81",
       "title": "Суд по интеллектуальным правам не разрешил отменить охрану брендов Tommy Hilfiger",
@@ -13,7 +109,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1ca5d250a3d528a6854c",
@@ -25,7 +121,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "7d66a61cabec2709c447",
@@ -37,7 +133,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "3298356cce47d5b0f070",
@@ -49,7 +145,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "7d64788cf29ca338b92f",
@@ -61,7 +157,7 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "00900d56c7eb16aae202",
@@ -73,31 +169,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "ddb7cc94b9a748fe6c37",
-      "title": "Melke и UM увеличили подсказанное знание бренда",
-      "link": "https://www.sostav.ru/publication/melke-i-um-uvelichili-podskazannoe-znanie-brenda-na-87282.html",
-      "summary": "Как российский производитель оконных систем смог вырасти на падающем рынке",
-      "date": "2026-10-12T15:40:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "ffffc8f91c41e4a8e58f",
-      "title": "78% посетителей бьюти-мероприятий сохранили или улучшили мнение о брендах",
-      "link": "https://www.sostav.ru/publication/78-posetitelej-byuti-meropriyatij-sokhranili-ili-uluchshili-mnenie-o-brendakh-87639.html",
-      "summary": "Там бренды могут познакомить потребителей с продуктом через личный опыт",
-      "date": "2026-10-12T13:50:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "5649952e7622ada4c0c9",
@@ -109,19 +181,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "5b03344d3f498c6ea7fd",
-      "title": "Аналитики POIZON рассказали, какие бренды чаще всего подделывают | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/analitiki_poizon_rasskazali_kakie_brendy_chashche_vsego_poddelyvayut_/",
-      "summary": "В первом полугодии 2026 года пользователи POIZON (ДЭВУ) отправили на онлайн-аутентификацию около 748 тыс. товаров, из которых 307,5 тыс., или 41,1%, не прошли проверку из-за признаков подделки.",
-      "date": "2026-10-12T13:15:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "8284f4bce97b3bbe7ae0",
@@ -133,7 +193,7 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "475079f0aadd8c166d00",
@@ -154,9 +214,9 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 1,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 2,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -166,7 +226,7 @@
       "found": 10,
       "fresh": 3,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -186,7 +246,7 @@
       "found": 10,
       "fresh": 1,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -206,7 +266,7 @@
       "found": 30,
       "fresh": 1,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -214,7 +274,7 @@
       "url": "https://www.screenprintingmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -224,7 +284,7 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -244,7 +304,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 3,
+      "fresh": 5,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -254,7 +314,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 5,
+      "fresh": 9,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -264,7 +324,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 2,
+      "fresh": 4,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -334,7 +394,7 @@
       "url": "https://www.retaildive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 8,
+      "fresh": 9,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -344,7 +404,7 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 2,
+      "fresh": 3,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -376,7 +436,7 @@
       "found": 12,
       "fresh": 12,
       "relevant": 2,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -384,7 +444,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 2,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -394,9 +454,9 @@
       "url": "https://www.retail.ru/rss/news/",
       "status": "ok",
       "found": 30,
-      "fresh": 28,
-      "relevant": 1,
-      "new": 1,
+      "fresh": 30,
+      "relevant": 3,
+      "new": 2,
       "error": ""
     },
     {
@@ -405,8 +465,8 @@
       "status": "ok",
       "found": 120,
       "fresh": 30,
-      "relevant": 3,
-      "new": 3,
+      "relevant": 6,
+      "new": 4,
       "error": ""
     },
     {
@@ -415,8 +475,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 2,
-      "new": 2,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     }
   ]
