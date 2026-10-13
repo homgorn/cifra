@@ -1,8 +1,32 @@
 {
   "date": "2026-10-12",
-  "collected_at": "2026-10-12T03:02:31.361994+00:00",
+  "collected_at": "2026-10-12T11:02:14.435106+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "5b03344d3f498c6ea7fd",
+      "title": "Аналитики POIZON рассказали, какие бренды чаще всего подделывают | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/analitiki_poizon_rasskazali_kakie_brendy_chashche_vsego_poddelyvayut_/",
+      "summary": "В первом полугодии 2026 года пользователи POIZON (ДЭВУ) отправили на онлайн-аутентификацию около 748 тыс. товаров, из которых 307,5 тыс., или 41,1%, не прошли проверку из-за признаков подделки.",
+      "date": "2026-10-12T13:15:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "8284f4bce97b3bbe7ae0",
+      "title": "Астрология, ИИ и никакого 996: как на развалинах древней цивилизации живёт китайская деревня вайбкодеров и стартаперов",
+      "link": "https://vc.ru/story/3185525-lyanchzhu-kitajskaya-derevnya-startaperov-i-astrologov?from=rss",
+      "summary": "Молодежь, уставшая от изнурительной корпоративной ИТ-культуры, перебирается в Лянчжу - тихий микрорайон на окраине Ханчжоу. Помешать её техноутопии могут благие намерения властей.",
+      "date": "2026-10-12T12:54:49+03:00",
+      "source": "vc.ru",
+      "category": "ru-business",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "475079f0aadd8c166d00",
       "title": "Retail Media’s Opportunity Cost",
@@ -12,18 +36,6 @@
       "source": "Practical Ecommerce",
       "category": "ecommerce",
       "lang": "en",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "0594a6c64b1eec15fda3",
-      "title": "От капустных масок до бобров в зеркальном кубе: чем бренды удивляли в сентябре",
-      "link": "https://www.sostav.ru/publication/424564434222223-87599.html",
-      "summary": "Как компании экспериментировали с рекламой, искусством и необычными форматами взаимодействия с аудиторией",
-      "date": "2026-10-09T19:10:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
       "score": 2,
       "is_new": false
     },
@@ -52,42 +64,6 @@
       "is_new": false
     },
     {
-      "hash": "aaa518c43490e8e5d3ba",
-      "title": "Менее половины брендов уверены в эффективности спортивного спонсорства",
-      "link": "https://www.sostav.ru/publication/menee-poloviny-brendov-uvereny-v-effektivnosti-sportivnogo-sponsorstva-87601.html",
-      "summary": "17% компаний системно оценивают его эффективность",
-      "date": "2026-10-09T14:20:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "ff80178739d2dfdf2c9d",
-      "title": "В сентябре покупатели активнее выбирали яйца в больших упаковках | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/v_sentyabre_pokupateli_aktivnee_vybirali_yaytsa_v_bolshikh_upakovkakh/",
-      "summary": "Ко Всемирному дню яйца, который традиционно приходится на вторую пятницу октября, сеть «ВкусВилл» представила анализ динамики продаж яичной категории за сентябрь 2026 года в сопоставлении с аналогичным месяцем предыдущего года.",
-      "date": "2026-10-09T12:25:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "e316e23722533f4a5d1d",
-      "title": "Алиса AI активно встраивается в «коммерческий» поиск Яндекса, а коммерция ― в Алису AI",
-      "link": "https://www.cossa.ru/news/351523/",
-      "summary": "Доля товарных запросов, для которых в результатах поиска показывается ИИ-блок, выросла до 15%",
-      "date": "2026-10-09T11:58:00+03:00",
-      "source": "Cossa",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
       "hash": "cef63e0b17b99f61d8fd",
       "title": "Bloomingdale’s merchant jumps to Bluemercury",
       "link": "https://www.retaildive.com/news/bloomingdales-merchant-bluemercury/832597/",
@@ -96,18 +72,6 @@
       "source": "Retail Dive",
       "category": "retail",
       "lang": "en",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "c8c7681ab47f45d5c20f",
-      "title": "«ВкусВилл» зафиксировал рост спроса на большие упаковки яиц и нишевые категории",
-      "link": "https://www.retail.ru/news/vkusvill-zafiksiroval-rost-sprosa-na-bolshie-upakovki-yaits-i-nishevye-kategorii-9-oktyabrya-2026-283138/",
-      "summary": "",
-      "date": "2026-10-09T11:11:43+03:00",
-      "source": "Retail.ru News",
-      "category": "ru-retail",
-      "lang": "ru",
       "score": 2,
       "is_new": false
     },
@@ -121,54 +85,6 @@
       "category": "marketing",
       "lang": "en",
       "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "0e00e2bb4d35b9ff5734",
-      "title": "В «Снежной королеве» отказались от СТМ | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/snezhnaya_koroleva_sdelala_vybor_v_polzu_osnovnogo_brenda/",
-      "summary": "Снежная Королева отказывается от всех СТМ, оставит только бренд \"Снежная Королева\" и лимитированные премиум коллекции.",
-      "date": "2026-10-09T10:20:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "082154a9c3603bef2901",
-      "title": "Говорить на одном языке: особенности построения Tone of Voice техподдержки | New-Retail.ru",
-      "link": "https://new-retail.ru/business/govorit_na_odnom_yazyke_osobennosti_postroeniya_tone_of_voice_tekhpodderzhki/",
-      "summary": "Один оператор пишет официально, другой - ласково, третий - сухо по скрипту. Разный тон в техподдержке разрушает доверие к бренду. Разбираем, зачем нужны регламенты ToV и что можно перепоручить ИИ.",
-      "date": "2026-10-09T10:00:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "bffb1853b0e6944febdb",
-      "title": "Ассортимент ноутбуков ушедших из РФ брендов начал сокращаться",
-      "link": "https://www.retail.ru/news/assortiment-noutbukov-ushedshikh-iz-rf-brendov-nachal-sokrashchatsya-9-oktyabrya-2026-283124/",
-      "summary": "",
-      "date": "2026-10-09T07:23:55+03:00",
-      "source": "Retail.ru News",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "130c3f5e82bdb0e7d158",
-      "title": "Imperial and Smylie Kaufman Drop Limited-Edition Golf Rope Hat Collection via Sportsman Cap & Bag",
-      "link": "https://screenprintingmag.com/imperial-and-smylie-kaufman-drop-limited-edition-golf-rope-hat-collection-via-sportsman-cap-bag/",
-      "summary": "The four-style line is available through distributors nationwide for the promotional products industry.",
-      "date": "2026-10-09T05:28:23+00:00",
-      "source": "ScreenPrinting Magazine",
-      "category": "decorating",
-      "lang": "en",
-      "score": 4,
       "is_new": false
     }
   ],
@@ -216,12 +132,12 @@
     {
       "name": "Print Magazine",
       "url": "https://www.printmag.com/feed/",
-      "status": "http",
-      "found": 0,
-      "fresh": 0,
+      "status": "ok",
+      "found": 40,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 429"
+      "error": ""
     },
     {
       "name": "ScreenPrinting.com News",
@@ -239,7 +155,7 @@
       "status": "ok",
       "found": 10,
       "fresh": 1,
-      "relevant": 1,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -248,7 +164,7 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -258,7 +174,7 @@
       "url": "https://www.marketingdive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 3,
+      "fresh": 5,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -278,7 +194,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 3,
+      "fresh": 5,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -288,7 +204,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 3,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -308,7 +224,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 7,
+      "fresh": 6,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -318,7 +234,7 @@
       "url": "https://ahrefs.com/blog/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -358,7 +274,7 @@
       "url": "https://www.retaildive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 5,
+      "fresh": 6,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -368,7 +284,7 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 3,
+      "fresh": 2,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -399,8 +315,8 @@
       "status": "ok",
       "found": 12,
       "fresh": 12,
-      "relevant": 0,
-      "new": 0,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -408,8 +324,8 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 4,
-      "relevant": 1,
+      "fresh": 1,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -418,8 +334,8 @@
       "url": "https://www.retail.ru/rss/news/",
       "status": "ok",
       "found": 30,
-      "fresh": 30,
-      "relevant": 2,
+      "fresh": 28,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -429,19 +345,19 @@
       "status": "ok",
       "found": 120,
       "fresh": 25,
-      "relevant": 4,
-      "new": 0,
+      "relevant": 2,
+      "new": 1,
       "error": ""
     },
     {
       "name": "Sostav",
       "url": "https://www.sostav.ru/rss",
-      "status": "ok",
-      "found": 100,
-      "fresh": 20,
-      "relevant": 2,
+      "status": "error",
+      "found": 0,
+      "fresh": 0,
+      "relevant": 0,
       "new": 0,
-      "error": ""
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.sostav.ru', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sostav.ru', port=443) at 0x235a673ede"
     }
   ]
 }
