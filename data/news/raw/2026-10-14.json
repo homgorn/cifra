@@ -1,8 +1,56 @@
 {
   "date": "2026-10-14",
-  "collected_at": "2026-10-14T03:01:29.382943+00:00",
+  "collected_at": "2026-10-14T11:01:11.800531+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "fc91df6491c2636fc63e",
+      "title": "«Карат» купил Павловский молочный завод | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/karat_kupil_pavlovskiy_molochnyy_zavod/",
+      "summary": "Московский производитель сыров «Карат» купил Павловский молочный завод в Нижегородской области, выпускающий продукцию под брендом «Эго». Сделка позволит компании расширить ассортимент и увеличить производственные мощности.",
+      "date": "2026-10-14T13:15:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "5a0bf6b3d4cee261ef51",
+      "title": "Европейские люксовые бренды потеряли $350 млрд рыночной стоимости с начала года",
+      "link": "https://www.sostav.ru/publication/evropejskie-lyuksovye-brendy-poteryali-350-mlrd-rynochnoj-stoimosti-s-nachala-goda-87711.html",
+      "summary": "Снижение спроса в Китае продолжает влиять на рынок предметов роскоши в Европе",
+      "date": "2026-10-14T12:40:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "0324a09f8371e7a6802d",
+      "title": "Спрос на имитированную икру увеличился на 14% | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/spros_na_imitirovannuyu_ikru_uvelichilsya_na_14/",
+      "summary": "В январе-сентябре 2026 года россияне стали на 14% чаще покупать имитированную красную икру, а средняя стоимость покупки увеличилась на 10%, до 595 руб. за упаковку.",
+      "date": "2026-10-14T12:25:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "7e66b092ac1f165623e9",
+      "title": "Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill",
+      "link": "https://www.contrado.com/blog/custom-printed-tins-for-corporate-gifts-and-artisan-brands-branded-finished-and-ready-to-fill/",
+      "summary": "Introduction In a world where first impressions matter, making a gift feel personal and thoughtful right from the outset is essential. Corporate gifting teams, hamper curators, and small food or retail brands face the challenge of creating a memorable presentation that resonates with recipients. Enter custom-printed tins-these versatile vessels can carry original artwork or brand [&#8230;] The post Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill ap",
+      "date": "2026-10-14T06:02:59+00:00",
+      "source": "Contrado Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 7,
+      "is_new": true
+    },
     {
       "hash": "e71efed97942c73d24a0",
       "title": "«Авито»: вещи российских fashion-брендов стали покупать на 18% чаще",
@@ -13,7 +61,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "a814051269d8f6de32e8",
@@ -25,7 +73,7 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "85e8eaebfc065ccbc7fb",
@@ -37,19 +85,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "36783f3a74dc1969f6ef",
-      "title": "Изготовители упаковки попросили отложить повышение коэффициентов экосбора",
-      "link": "https://www.sostav.ru/publication/izgotoviteli-upakovki-poprosili-otlozhit-povyshenie-koeffitsientov-ekosbora-87688.html",
-      "summary": "Они сообщили о критической для отрасли ситуации",
-      "date": "2026-10-13T19:00:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "63eaac255f6ab379a6d1",
@@ -61,31 +97,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 4,
-      "is_new": true
-    },
-    {
-      "hash": "d1e05142a838c4e243ea",
-      "title": "Что не так с нейрорекламой: почему ИИ-ролики выглядят одинаково уныло и как этого избежать",
-      "link": "https://www.sostav.ru/publication/chto-ne-tak-s-nejroreklamoj-pochemu-ii-roliki-brendov-vyglyadyat-odinakovo-unylo-i-kak-etogo-izbezhat-87684.html",
-      "summary": "Что исследования говорят о провалах нейророликов Coca-Cola и McDonald's и какой бриф защищает бренд от шаблона",
-      "date": "2026-10-13T17:23:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "de9e9b04e52421e565ff",
-      "title": "Экономить и гордиться: как брендам работать с новой потребительской нормой",
-      "link": "https://www.sostav.ru/publication/estetika-ekonomii-v-krizisnye-vremena-87675.html",
-      "summary": "Демонстративная бережливость меняет сценарии покупок и подходы к позиционированию, ценообразованию и коммуникации",
-      "date": "2026-10-13T16:27:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "661a0504a8c1d9285505",
@@ -97,7 +109,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "5e5ac6369192ec266d96",
@@ -109,19 +121,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": true
-    },
-    {
-      "hash": "b11ad7f5250980d904fd",
-      "title": "Positive Technologies выходит на рынок корпоративных платформ данных",
-      "link": "https://www.sostav.ru/publication/positive-technologies-vykhodit-na-rynok-korporativnykh-platform-dannykh-87677.html",
-      "summary": "Инвестиции в продукт могли составить до 600 млн рублей",
-      "date": "2026-10-13T14:10:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "29684f26b161262419fe",
@@ -136,54 +136,6 @@
       "is_new": false
     },
     {
-      "hash": "0fd4f444f7f9998be817",
-      "title": "Стратегия бьюти-бизнеса 2027 | New Retail",
-      "link": "https://new-retail.ru/novosti/company/strategiya_byuti_biznesa_2027/",
-      "summary": "Сейчас у бьюти-бизнеса вопросов больше, чем ответов. Что продавать? Кому? Где искать рост и маржу? Как запустить новый бренд и понять, что будет востребовано в 2027 году?",
-      "date": "2026-10-13T11:35:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "edacdf204f7c5e276588",
-      "title": "Givenchy и Yves Saint Laurent закрепили права на товарные знаки в России | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/givenchy_i_yves_saint_laurent_zakrepili_prava_na_tovarnye_znaki_v_rossii/",
-      "summary": "Французские люксовые бренды Givenchy и Yves Saint Laurent оформили регистрацию товарных знаков на российском рынке - соответствующие сведения зафиксированы в базе Роспатента.",
-      "date": "2026-10-13T10:20:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "c3eda111a82a8476da9c",
-      "title": "Бывшее подразделение Samsonite в России полностью перешло к «Робинзон Логистикс» | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/byvshee_podrazdelenie_samsonite_v_rossii_polnostyu_pereshlo_k_robinzon_logistiks/",
-      "summary": "Компания «Робинзон Логистикс», принадлежащая Вячеславу Шикулову, завершила консолидацию 100% долей в ООО «Чемодан Про» - бывшем российском подразделении бренда Samsonite, специализирующемся на продаже сумок и чемоданов.",
-      "date": "2026-10-13T09:55:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "59cfb66448c22bd3a230",
-      "title": "Маркетплейсы заблокировали 37% карточек товаров Chanel по итогам проверок | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/marketpleysy_zablokirovali_37_kartochek_tovarov_chanel_po_itogam_proverok/",
-      "summary": "Роспотребнадзор провёл проверки продавцов парфюмерно‑косметической продукции бренда Chanel - мероприятия стали следствием мониторинга, организованного в июле 2026 года Международной ассоциацией «Антиконтрафакт» на площадках Ozon и Wildberries.",
-      "date": "2026-10-13T09:30:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
       "hash": "d4303556364bcf77b78c",
       "title": "Pringles Offers One Die-Hard Fan a Final Resting Place in a Branded Urn",
       "link": "https://www.adweek.com/creativity/pringles-offers-one-die-hard-fan-a-final-resting-place-in-a-branded-urn/",
@@ -193,7 +145,7 @@
       "category": "marketing",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e7697fd2556e64b5ba01",
@@ -216,18 +168,6 @@
       "source": "Printful Blog",
       "category": "print-on-demand",
       "lang": "en",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "cedd08f4c0bbc8d2fb81",
-      "title": "Суд по интеллектуальным правам не разрешил отменить охрану брендов Tommy Hilfiger",
-      "link": "https://www.retail.ru/news/sud-po-intellektualnym-pravam-ne-razreshil-otmenit-okhranu-brendov-tommy-hilfige-12-oktyabrya-2026-283214/",
-      "summary": "",
-      "date": "2026-10-12T20:23:26+03:00",
-      "source": "Retail.ru News",
-      "category": "ru-retail",
-      "lang": "ru",
       "score": 2,
       "is_new": false
     },
@@ -266,18 +206,6 @@
       "lang": "en",
       "score": 2,
       "is_new": false
-    },
-    {
-      "hash": "475079f0aadd8c166d00",
-      "title": "Retail Media’s Opportunity Cost",
-      "link": "https://www.practicalecommerce.com/retail-medias-opportunity-cost",
-      "summary": "Where does merchandising end and retail media begin? The post Retail Media&#8217;s Opportunity Cost appeared first on Practical Ecommerce .",
-      "date": "2026-10-11T09:00:07+00:00",
-      "source": "Practical Ecommerce",
-      "category": "ecommerce",
-      "lang": "en",
-      "score": 2,
-      "is_new": false
     }
   ],
   "health": [
@@ -298,7 +226,7 @@
       "found": 10,
       "fresh": 6,
       "relevant": 3,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -324,12 +252,12 @@
     {
       "name": "Print Magazine",
       "url": "https://www.printmag.com/feed/",
-      "status": "ok",
-      "found": 40,
-      "fresh": 2,
+      "status": "http",
+      "found": 0,
+      "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": ""
+      "error": "HTTP 429"
     },
     {
       "name": "ScreenPrinting.com News",
@@ -356,9 +284,9 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 2,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 3,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -376,7 +304,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 6,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -386,7 +314,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 11,
+      "fresh": 14,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -396,7 +324,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 4,
+      "fresh": 7,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -408,7 +336,7 @@
       "found": 10,
       "fresh": 10,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -416,7 +344,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 15,
+      "fresh": 18,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -477,7 +405,7 @@
       "status": "ok",
       "found": 30,
       "fresh": 3,
-      "relevant": 1,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -508,7 +436,7 @@
       "found": 12,
       "fresh": 12,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -516,7 +444,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 7,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -527,8 +455,8 @@
       "status": "ok",
       "found": 30,
       "fresh": 30,
-      "relevant": 4,
-      "new": 1,
+      "relevant": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -537,7 +465,7 @@
       "status": "ok",
       "found": 120,
       "fresh": 30,
-      "relevant": 6,
+      "relevant": 4,
       "new": 2,
       "error": ""
     },
@@ -547,8 +475,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 4,
-      "new": 4,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     }
   ]
