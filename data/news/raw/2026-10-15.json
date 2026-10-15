@@ -1,8 +1,128 @@
 {
   "date": "2026-10-15",
-  "collected_at": "2026-10-15T03:01:03.669638+00:00",
+  "collected_at": "2026-10-15T11:02:02.824182+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "133abc3500b11d28b347",
+      "title": "Бренды маскируют рекламу под мини-сериалы для зумеров",
+      "link": "https://www.sostav.ru/publication/brendy-maskiruyut-reklamu-pod-mini-serialy-dlya-zumerov-87754.html",
+      "summary": "Компании нашли способ, чтобы молодая аудитория не пролистывала рекламу",
+      "date": "2026-10-15T13:30:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "cc2cffc323f39efb7e20",
+      "title": "«Балтика»: большая часть объемов премиального пива в России приходится на произведенные в РФ бренды",
+      "link": "https://www.retail.ru/news/baltika-bolshaya-chast-obemov-premialnogo-piva-v-rossii-prikhoditsya-na-proizved-15-oktyabrya-2026-283329/",
+      "summary": "",
+      "date": "2026-10-15T13:19:00+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "66255fbaf42ada75e8d7",
+      "title": "WPP Media: брендам придется убеждать не только людей, но и ИИ",
+      "link": "https://www.sostav.ru/publication/wpp-media-brendam-pridetsya-ubezhdat-ne-tolko-lyudej-no-i-ii-87748.html",
+      "summary": "Маркетологам нужно адаптировать контент и цифровые каналы для рекомендаций искусственного интеллект",
+      "date": "2026-10-15T12:30:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "d0308d7960ce85dad7fe",
+      "title": "Автобренды увеличили рекламные бюджеты | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/avtobrendy_uvelichili_reklamnye_byudzhety/",
+      "summary": "Совокупные расходы 15 крупнейших автомобильных марок на рекламу в России по итогам 2025 года увеличились на 54%, до 15,2 млрд руб. Основным каналом продвижения стал интернет, на который пришлось 72% бюджетов.",
+      "date": "2026-10-15T12:25:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "954a551882f3e7ce384f",
+      "title": "Поп-ап в случайной Сосновке: Marc O’Polo запустил вертикальный сериал",
+      "link": "https://www.sostav.ru/publication/pop-ap-v-sluchajnoj-sosnovke-marc-o-polo-zapustil-vertikalnyj-serial-87746.html",
+      "summary": "Так бренд выстраивает эмоциональный диалог с аудиторией и знакомит ее со своими ценностями",
+      "date": "2026-10-15T12:11:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "3a123731dbcbe9c7926b",
+      "title": "«Яндекс Реклама» восстановила часть сервисов после атак на дата-центры",
+      "link": "https://www.sostav.ru/publication/yandeks-reklama-vosstanovila-chast-servisov-posle-atak-na-data-tsentry-87749.html",
+      "summary": "Рекламодателям снова доступны пополнение баланса в «Директе», статистика «ПромоСтраниц» и запуск цифровой наружной рекламы",
+      "date": "2026-10-15T12:02:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "3bb6935da78237c328ba",
+      "title": "«Радио Sostav»: Benetton - бренд, который превратил рекламу в общественное высказывание",
+      "link": "https://www.sostav.ru/publication/radio-sostav-benetton-brend-kotoryj-prevratil-reklamu-v-obshchestvennoe-vyskazyvanie-87722.html",
+      "summary": "История маркетинга в лицах",
+      "date": "2026-10-15T10:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "f871a0c4cb823653f0d0",
+      "title": "Calvin Klein продлил правовую защиту бренда в России | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/calvin_klein_prodlil_pravovuyu_zashchitu_brenda_v_rossii/",
+      "summary": "Calvin Klein Trademark Trust, владеющая правами на бренд Calvin Klein, зарегистрировала товарный знак в России по девяти классам Международной классификации товаров и услуг (МКТУ).",
+      "date": "2026-10-15T09:30:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "9739038b0fa775b9e1af",
+      "title": "Commerce Data as Credit Data",
+      "link": "https://www.practicalecommerce.com/commerce-data-as-credit-data",
+      "summary": "Sales, fulfillment, and shipping are becoming part of a merchant's potential borrowing capacity. The post Commerce Data as Credit Data appeared first on Practical Ecommerce .",
+      "date": "2026-10-15T09:00:20+00:00",
+      "source": "Practical Ecommerce",
+      "category": "ecommerce",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "7beb09f109c0c5469a42",
+      "title": "Geltek приобрел бренд детской косметики Nomi",
+      "link": "https://www.sostav.ru/publication/geltek-priobrel-brend-detskoj-kosmetiki-nomi-87737.html",
+      "summary": "Компания решила выйти в новый сегмент рынка",
+      "date": "2026-10-15T09:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "492fc4f7faeb08a65e9b",
       "title": "Большинство мужчин считают покупку средств женской гигиены нормальной | New Retail",
@@ -13,7 +133,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "d6d6747c8eb15cc0f857",
@@ -25,19 +145,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "ab4d00d07c0f2fda06c6",
-      "title": "Platforma зафиксировала рост интереса к перераспределению рекламных бюджетов",
-      "link": "https://www.sostav.ru/publication/platforma-zafiksirovala-rost-interesa-k-pereraspredelenie-reklamnykh-byudzhetov-87727.html",
-      "summary": "Бренды хотят сохранить гибкость медиапланирования и контроль над ходом кампаний",
-      "date": "2026-10-14T18:05:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "8ed1d2afbdb6724fb199",
@@ -49,7 +157,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "ba6915f51a1794ce4c6c",
@@ -61,7 +169,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "cb91b2c5b14935ef3c9c",
@@ -73,19 +181,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "91606cf7633359beb698",
-      "title": "Почему спорт - недооцененная территория для брендов",
-      "link": "https://www.sostav.ru/publication/40-mln-podpischikov-i-342-mln-vizitov-v-mesyats-87633.html",
-      "summary": "Исследование российского спортивного рынка",
-      "date": "2026-10-14T16:10:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "239f168cd5c51e1350d8",
@@ -93,42 +189,6 @@
       "link": "https://new-retail.ru/novosti/retail/oborot_kategorii_chasov_v_m_video_vyros_na_243_6/",
       "summary": "Покупатели маркетплейса «М.Видео» стали чаще выбирать часы из ценового сегмента со средним чеком выше 10 тыс. руб. По итогам января-сентября 2026 года на такие бренды пришлось около 88% продаж категории в штуках и более 91% оборота.",
       "date": "2026-10-14T14:55:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "60230bf7826d302852eb",
-      "title": "Кейс Berёsta и «Гофромира»: упаковка как продолжение продукта",
-      "link": "https://www.sostav.ru/publication/kejs-ber-sta-i-gofromira-upakovka-kak-prodolzhenie-produkta-87628.html",
-      "summary": "Почему унификация упаковки стала оптимальным способом сократить затраты при расширении ассортимента",
-      "date": "2026-10-14T14:10:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "fc91df6491c2636fc63e",
-      "title": "«Карат» купил Павловский молочный завод | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/karat_kupil_pavlovskiy_molochnyy_zavod/",
-      "summary": "Московский производитель сыров «Карат» купил Павловский молочный завод в Нижегородской области, выпускающий продукцию под брендом «Эго». Сделка позволит компании расширить ассортимент и увеличить производственные мощности.",
-      "date": "2026-10-14T13:15:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "0324a09f8371e7a6802d",
-      "title": "Спрос на имитированную икру увеличился на 14% | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/spros_na_imitirovannuyu_ikru_uvelichilsya_na_14/",
-      "summary": "В январе-сентябре 2026 года россияне стали на 14% чаще покупать имитированную красную икру, а средняя стоимость покупки увеличилась на 10%, до 595 руб. за упаковку.",
-      "date": "2026-10-14T12:25:00+03:00",
       "source": "New Retail",
       "category": "ru-retail",
       "lang": "ru",
@@ -145,30 +205,6 @@
       "category": "print-on-demand",
       "lang": "en",
       "score": 7,
-      "is_new": false
-    },
-    {
-      "hash": "e71efed97942c73d24a0",
-      "title": "«Авито»: вещи российских fashion-брендов стали покупать на 18% чаще",
-      "link": "https://www.retail.ru/news/avito-veshchi-rossiyskikh-fashion-brendov-stali-pokupat-na-18-chashche-13-oktyabrya-2026-283255/",
-      "summary": "",
-      "date": "2026-10-13T20:10:12+03:00",
-      "source": "Retail.ru News",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "a814051269d8f6de32e8",
-      "title": "По стопам изобретателя банки Pringles: бренд разыграет «пожизненный» запас чипсов среди тех, кто согласится на похороны в «культовой банке»",
-      "link": "https://vc.ru/marketing/3192932-priz-ot-pringles-pozhiznennyy-zapas-chipsov?from=rss",
-      "summary": "Шуточную кампанию запустили в честь Хэллоуина.",
-      "date": "2026-10-13T19:27:36+03:00",
-      "source": "vc.ru",
-      "category": "ru-business",
-      "lang": "ru",
-      "score": 2,
       "is_new": false
     },
     {
@@ -250,7 +286,7 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 2,
+      "fresh": 1,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -293,7 +329,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 429"
     },
     {
       "name": "ScreenPrinting.com News",
@@ -310,7 +346,7 @@
       "url": "https://www.screenprintingmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 2,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -330,7 +366,7 @@
       "url": "https://www.marketingdive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 10,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -340,7 +376,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 15,
+      "fresh": 14,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -360,7 +396,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 7,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -390,7 +426,7 @@
       "url": "https://ahrefs.com/blog/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
+      "fresh": 0,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -400,7 +436,7 @@
       "url": "https://www.semrush.com/blog/feed/",
       "status": "ok",
       "found": 20,
-      "fresh": 1,
+      "fresh": 0,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -440,9 +476,9 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 2,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 3,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -471,7 +507,7 @@
       "status": "ok",
       "found": 12,
       "fresh": 12,
-      "relevant": 1,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -480,7 +516,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 8,
+      "fresh": 10,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -492,7 +528,7 @@
       "found": 30,
       "fresh": 30,
       "relevant": 1,
-      "new": 0,
+      "new": 1,
       "error": ""
     },
     {
@@ -502,7 +538,7 @@
       "found": 120,
       "fresh": 30,
       "relevant": 8,
-      "new": 6,
+      "new": 2,
       "error": ""
     },
     {
@@ -511,8 +547,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 3,
-      "new": 3,
+      "relevant": 6,
+      "new": 6,
       "error": ""
     }
   ]
