@@ -1,0 +1,435 @@
+{
+  "date": "2026-10-16",
+  "collected_at": "2026-10-16T11:01:16.364012+00:00",
+  "window_days": 3,
+  "items": [
+    {
+      "hash": "84a36a4bd08a14acad48",
+      "title": "WSJ: OpenAI начала проводить для сотрудников тренинги по защите от корпоративного шпионажа - работникам рекомендуют не носить одежду с логотипом компании за пределами офиса",
+      "link": "https://vc.ru/hr/3198434-wsj-openai-nachala-provodit-dlya-sotrudnikov-treningi-po-zashite-ot-korporativnogo-shpionazha-rabotnikam-rekomenduyut-ne-nosit-odezhdu-s-logotipom-kompanii-za-predelami-ofisa?from=rss",
+      "summary": "Аналогичные предупреждения получили сотрудники Anthropic и Google.",
+      "date": "2026-10-16T13:51:31+03:00",
+      "source": "vc.ru",
+      "category": "ru-business",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "d17d20ff05a38eba771e",
+      "title": "Видеообзоры и подборки помогают выбирать подарки | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/47_rossiyan_sovershali_nezaplanirovannye_pokupki_posle_prosmotra_obzorov/",
+      "summary": "Почти половина россиян хотя бы раз покупали товары спонтанно после просмотра видеообзора. При выборе подарка потребителям чаще всего помогают подробные характеристики товара, демонстрационные видео и готовые подборки подарков.",
+      "date": "2026-10-16T13:40:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "72ce3ce6449eb31fd3ca",
+      "title": "«ВкусВилл»: какие подарки выбирают на День отца | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/vkusvill_kakie_podarki_vybirayut_na_den_ottsa6351/",
+      "summary": "В День отца покупатели «ВкусВилла» чаще приобретают не только средства для бритья, но и продукты для семейного ужина и сладости.",
+      "date": "2026-10-16T12:50:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "003e362c351f2f1b0b19",
+      "title": "Корпоративное волонтёрство с результатом - сотрудники GRASS и Fix Price высадили 3 500 елей в Московской области | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/korporativnoe_volontyerstvo_s_rezultatom_sotrudniki_grass_i_fix_price_vysadili_3_500_eley_v_moskovsk/",
+      "summary": "8 октября 2026 года GRASS и Fix Price провели уже шестую совместную акцию по восстановлению леса. На этот раз посадка прошла в Московской области - на территории Хорошевского лесничества городского округа Коломна. К акции присоединились сотрудники обеих компаний.",
+      "date": "2026-10-16T10:20:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "f20484b2588b4606d8cb",
+      "title": "Доля российских брендов в премиальном сегменте пива превысила 85% | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/dolya_rossiyskikh_brendov_v_premialnom_segmente_piva_prevysila_85/",
+      "summary": "Согласно отраслевой аналитике компании «Балтика», опирающейся на данные системы «Честный знак» и исследования Ромир, российские бренды занимают свыше 85% объёма премиального сегмента пивного рынка.",
+      "date": "2026-10-15T16:10:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "504b982301d32a6bf0cc",
+      "title": "PromoWire (10/13-10/14): News And Notes From Around The Industry",
+      "link": "https://www.ppai.org/media-hub/promowire-10-13-10-14-news-and-notes-from-around-the-industry/",
+      "summary": "The post PromoWire (10/13-10/14): News And Notes From Around The Industry appeared first on PPAI - Promotional Products Association International .",
+      "date": "2026-10-15T15:00:56+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 4,
+      "is_new": false
+    },
+    {
+      "hash": "cf63be808a84c1ffa290",
+      "title": "Собственные бренды «Пятёрочки» завоевали 19 наград по итогам потребительского голосования",
+      "link": "https://www.cossa.ru/news/351666/",
+      "summary": "Профессиональная оценка и открытое голосование.",
+      "date": "2026-10-15T14:49:00+03:00",
+      "source": "Cossa",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "cc2cffc323f39efb7e20",
+      "title": "«Балтика»: большая часть объемов премиального пива в России приходится на произведенные в РФ бренды",
+      "link": "https://www.retail.ru/news/baltika-bolshaya-chast-obemov-premialnogo-piva-v-rossii-prikhoditsya-na-proizved-15-oktyabrya-2026-283329/",
+      "summary": "",
+      "date": "2026-10-15T13:19:00+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "900110d1990fd8f85d19",
+      "title": "Why Branded Entertainment Goes Unwatched and What To Do About It",
+      "link": "https://www.adweek.com/creativity/why-brand-entertainment-goes-unwatched-and-what-to-do-about-it/",
+      "summary": "Many branded entertainment projects go nowhere. Here's what to ask before attempting to create entertainment.",
+      "date": "2026-10-15T12:42:37+00:00",
+      "source": "Adweek",
+      "category": "marketing",
+      "lang": "en",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "9739038b0fa775b9e1af",
+      "title": "Commerce Data as Credit Data",
+      "link": "https://www.practicalecommerce.com/commerce-data-as-credit-data",
+      "summary": "Sales, fulfillment, and shipping are becoming part of a merchant's potential borrowing capacity. The post Commerce Data as Credit Data appeared first on Practical Ecommerce .",
+      "date": "2026-10-15T09:00:20+00:00",
+      "source": "Practical Ecommerce",
+      "category": "ecommerce",
+      "lang": "en",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "7e66b092ac1f165623e9",
+      "title": "Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill",
+      "link": "https://www.contrado.com/blog/custom-printed-tins-for-corporate-gifts-and-artisan-brands-branded-finished-and-ready-to-fill/",
+      "summary": "Introduction In a world where first impressions matter, making a gift feel personal and thoughtful right from the outset is essential. Corporate gifting teams, hamper curators, and small food or retail brands face the challenge of creating a memorable presentation that resonates with recipients. Enter custom-printed tins-these versatile vessels can carry original artwork or brand [&#8230;] The post Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill ap",
+      "date": "2026-10-14T06:02:59+00:00",
+      "source": "Contrado Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 7,
+      "is_new": false
+    },
+    {
+      "hash": "661a0504a8c1d9285505",
+      "title": "A Year Of Opportunity Starts At The PPAI Expo 2027",
+      "link": "https://www.ppai.org/media-hub/a-year-of-opportunity-starts-at-the-ppai-expo-2027/",
+      "summary": "Nothing matches The PPAI Expo - the largest and longest-running trade show in the branded merchandise industry - for a first look at the products, suppliers and trends poised to define the year ahead. Each January, the show floor of the Mandalay Bay Convention Center buzzes with hundreds of thousands of products and countless conversations, [&#8230;] The post A Year Of Opportunity Starts At The PPAI Expo 2027 appeared first on PPAI - Promotional Products Association International .",
+      "date": "2026-10-13T14:27:38+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 6,
+      "is_new": false
+    },
+    {
+      "hash": "5e5ac6369192ec266d96",
+      "title": "PromoWire (10/8-10/12): News And Notes From Around The Industry",
+      "link": "https://www.ppai.org/media-hub/promowire-10-8-10-12-news-and-notes-from-around-the-industry/",
+      "summary": "The post PromoWire (10/8-10/12): News And Notes From Around The Industry appeared first on PPAI - Promotional Products Association International .",
+      "date": "2026-10-13T14:25:34+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 4,
+      "is_new": false
+    }
+  ],
+  "health": [
+    {
+      "name": "Printful Blog",
+      "url": "https://www.printful.com/blog/feed",
+      "status": "ok",
+      "found": 5,
+      "fresh": 1,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "PPAI",
+      "url": "https://www.ppai.org/feed/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 10,
+      "relevant": 3,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "ASI Central",
+      "url": "https://asicentral.com/rss",
+      "status": "ok",
+      "found": 10,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Impressions",
+      "url": "https://www.impressionsmag.com/feed",
+      "status": "ok",
+      "found": 10,
+      "fresh": 4,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Print Magazine",
+      "url": "https://www.printmag.com/feed/",
+      "status": "http",
+      "found": 0,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "name": "ScreenPrinting.com News",
+      "url": "https://screenprinting.com/blogs/news.atom",
+      "status": "ok",
+      "found": 30,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "ScreenPrinting Magazine",
+      "url": "https://www.screenprintingmag.com/feed",
+      "status": "ok",
+      "found": 10,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Contrado Blog",
+      "url": "https://www.contrado.com/blog/feed/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 3,
+      "relevant": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Marketing Dive",
+      "url": "https://www.marketingdive.com/feeds/news/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 10,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "MarketingWeek",
+      "url": "https://www.marketingweek.com/feed/",
+      "status": "ok",
+      "found": 40,
+      "fresh": 18,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Digiday",
+      "url": "https://digiday.com/feed/",
+      "status": "ok",
+      "found": 15,
+      "fresh": 15,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Glossy",
+      "url": "https://www.glossy.co/feed",
+      "status": "ok",
+      "found": 20,
+      "fresh": 11,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Adweek",
+      "url": "https://www.adweek.com/feed/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 10,
+      "relevant": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/feed",
+      "status": "ok",
+      "found": 20,
+      "fresh": 20,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Ahrefs Blog",
+      "url": "https://ahrefs.com/blog/feed",
+      "status": "ok",
+      "found": 10,
+      "fresh": 1,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Semrush Blog",
+      "url": "https://www.semrush.com/blog/feed/",
+      "status": "ok",
+      "found": 20,
+      "fresh": 1,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Backlinko",
+      "url": "https://backlinko.com/feed",
+      "status": "ok",
+      "found": 6,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/feed/rss/",
+      "status": "ok",
+      "found": 20,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Retail Dive",
+      "url": "https://www.retaildive.com/feeds/news/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 10,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Practical Ecommerce",
+      "url": "https://www.practicalecommerce.com/feed",
+      "status": "ok",
+      "found": 30,
+      "fresh": 3,
+      "relevant": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "HubSpot Marketing Blog",
+      "url": "https://blog.hubspot.com/marketing/rss.xml",
+      "status": "ok",
+      "found": 50,
+      "fresh": 3,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Hootsuite Blog",
+      "url": "https://blog.hootsuite.com/feed/",
+      "status": "ok",
+      "found": 10,
+      "fresh": 4,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "vc.ru",
+      "url": "https://vc.ru/rss",
+      "status": "ok",
+      "found": 12,
+      "fresh": 12,
+      "relevant": 1,
+      "new": 1,
+      "error": ""
+    },
+    {
+      "name": "Cossa",
+      "url": "https://www.cossa.ru/rss/",
+      "status": "ok",
+      "found": 20,
+      "fresh": 7,
+      "relevant": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Retail.ru News",
+      "url": "https://www.retail.ru/rss/news/",
+      "status": "ok",
+      "found": 30,
+      "fresh": 30,
+      "relevant": 1,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "New Retail",
+      "url": "https://new-retail.ru/rss/",
+      "status": "ok",
+      "found": 120,
+      "fresh": 30,
+      "relevant": 4,
+      "new": 3,
+      "error": ""
+    },
+    {
+      "name": "Sostav",
+      "url": "https://www.sostav.ru/rss",
+      "status": "ok",
+      "found": 100,
+      "fresh": 20,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    }
+  ]
+}
