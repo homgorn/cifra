@@ -1,6 +1,6 @@
 {
   "date": "2026-10-17",
-  "collected_at": "2026-10-17T03:01:17.462143+00:00",
+  "collected_at": "2026-10-17T11:01:14.686874+00:00",
   "window_days": 3,
   "items": [
     {
@@ -13,7 +13,7 @@
       "category": "marketing",
       "lang": "en",
       "score": 3,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "cf4dcf4313289b939a83",
@@ -25,7 +25,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "9215a51dc4eaacdea6a8",
@@ -37,7 +37,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "918d7ab7685e122ce4d8",
@@ -49,7 +49,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b4d121839e0c42eb2a2d",
@@ -61,7 +61,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "cfa91860636a04e4e2d1",
@@ -73,7 +73,7 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "d17d20ff05a38eba771e",
@@ -97,7 +97,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "72ce3ce6449eb31fd3ca",
@@ -121,7 +121,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "003e362c351f2f1b0b19",
@@ -145,7 +145,7 @@
       "category": "social",
       "lang": "en",
       "score": 1,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "504b982301d32a6bf0cc",
@@ -181,18 +181,6 @@
       "category": "ecommerce",
       "lang": "en",
       "score": 2,
-      "is_new": false
-    },
-    {
-      "hash": "7e66b092ac1f165623e9",
-      "title": "Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill",
-      "link": "https://www.contrado.com/blog/custom-printed-tins-for-corporate-gifts-and-artisan-brands-branded-finished-and-ready-to-fill/",
-      "summary": "Introduction In a world where first impressions matter, making a gift feel personal and thoughtful right from the outset is essential. Corporate gifting teams, hamper curators, and small food or retail brands face the challenge of creating a memorable presentation that resonates with recipients. Enter custom-printed tins-these versatile vessels can carry original artwork or brand [&#8230;] The post Custom Printed Tins for Corporate Gifts and Artisan Brands: Branded, Finished and Ready to Fill ap",
-      "date": "2026-10-14T06:02:59+00:00",
-      "source": "Contrado Blog",
-      "category": "print-on-demand",
-      "lang": "en",
-      "score": 7,
       "is_new": false
     }
   ],
@@ -234,7 +222,7 @@
       "found": 10,
       "fresh": 7,
       "relevant": 2,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -272,8 +260,8 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 3,
-      "relevant": 1,
+      "fresh": 2,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -292,7 +280,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 19,
+      "fresh": 17,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -302,7 +290,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 14,
+      "fresh": 12,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -312,9 +300,9 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 12,
+      "fresh": 9,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -332,7 +320,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 19,
+      "fresh": 16,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -392,7 +380,7 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 3,
+      "fresh": 2,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -414,7 +402,7 @@
       "found": 10,
       "fresh": 2,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -424,7 +412,7 @@
       "found": 12,
       "fresh": 12,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -432,9 +420,9 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 13,
+      "fresh": 12,
       "relevant": 2,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -454,7 +442,7 @@
       "found": 120,
       "fresh": 30,
       "relevant": 5,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -464,7 +452,7 @@
       "found": 100,
       "fresh": 20,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     }
   ]
