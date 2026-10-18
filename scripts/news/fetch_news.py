@@ -56,6 +56,14 @@ UA = (
 )
 
 # Сильные маркеры: хватает одного.
+# Правка 2026-10-18 измерением, а не догадкой: в окне 2026-10-15/16 фильтр
+# выбросил четыре тематических материала из PPAI и Impressions, потому что
+# отраслевая лексика отсутствовала в списке. Реальные пропуски:
+#   - "screen print" не ловит написание через дефис "screen-printing";
+#   - не было "decorated apparel" и "blank apparel", базовые термины лент;
+#   - не было регуляторной лексики "producer responsibility" (SB 707);
+#   - не было "patch" и "emblem" (нашивки, шевроны);
+#   - не было "recycled content" (сырьё с переработкой).
 STRONG_EN = [
     "merch", "promotional product", "promotional products", "corporate gift",
     "corporate gifts", "branded merchandise", "custom apparel", "swag",
@@ -63,6 +71,11 @@ STRONG_EN = [
     "giveaway", "branded", "souvenir", "apparel decoration", "promo industry",
     "custom t-shirt", "custom hoodie", "drinkware", "tote bag", "gift box",
     "packaging", "personalization", "personalisation", "dtg", "dtf",
+    # добавлено 2026-10-18, каждый термин закрывает измеренный пропуск
+    "screen-printing", "screenprinting", "decorated apparel", "blank apparel",
+    "patch", "patches", "emblem", "producer responsibility", "textile epr",
+    "recovery act", "recycled content", "recycled fiber", "recycled fabric",
+    "sublimation", "decal",
 ]
 STRONG_RU = [
     "мерч", "мерча", "мерчу", "сувенир", "сувенирк", "корпоративн",
