@@ -1,6 +1,6 @@
 {
   "date": "2026-10-18",
-  "collected_at": "2026-10-18T03:04:30.066940+00:00",
+  "collected_at": "2026-10-18T11:01:17.268845+00:00",
   "window_days": 3,
   "items": [
     {
@@ -73,7 +73,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "cfa91860636a04e4e2d1",
@@ -133,7 +133,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b2a755a835be6cdf106f",
@@ -181,7 +181,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "eb06b7d98aec8d49a77a",
@@ -193,7 +193,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "504b982301d32a6bf0cc",
@@ -218,18 +218,6 @@
       "lang": "ru",
       "score": 2,
       "is_new": false
-    },
-    {
-      "hash": "9739038b0fa775b9e1af",
-      "title": "Commerce Data as Credit Data",
-      "link": "https://www.practicalecommerce.com/commerce-data-as-credit-data",
-      "summary": "Sales, fulfillment, and shipping are becoming part of a merchant's potential borrowing capacity. The post Commerce Data as Credit Data appeared first on Practical Ecommerce .",
-      "date": "2026-10-15T09:00:20+00:00",
-      "source": "Practical Ecommerce",
-      "category": "ecommerce",
-      "lang": "en",
-      "score": 2,
-      "is_new": false
     }
   ],
   "health": [
@@ -250,7 +238,7 @@
       "found": 10,
       "fresh": 2,
       "relevant": 2,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -270,7 +258,7 @@
       "found": 10,
       "fresh": 6,
       "relevant": 5,
-      "new": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -308,7 +296,7 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 2,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -328,7 +316,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 10,
+      "fresh": 9,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -338,7 +326,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 10,
+      "fresh": 5,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -348,7 +336,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 9,
+      "fresh": 6,
       "relevant": 1,
       "new": 0,
       "error": ""
@@ -428,8 +416,8 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 2,
-      "relevant": 1,
+      "fresh": 1,
+      "relevant": 0,
       "new": 0,
       "error": ""
     },
@@ -468,7 +456,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 12,
+      "fresh": 10,
       "relevant": 2,
       "new": 0,
       "error": ""
