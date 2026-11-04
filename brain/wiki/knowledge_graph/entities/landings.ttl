@@ -95,6 +95,22 @@
       ]
     },
     {
+      "@id": "cifra:landing_magnity_vinilovye",
+      "@type": "cifra:Landing",
+      "schema:name": "Магниты с нанесением",
+      "cifra:slug": "magnity-vinilovye",
+      "cifra:groupCount": "2",
+      "cifra:itemCount": "2",
+      "cifra:status": "cifra:landing_status_not_published",
+      "cifra:builtOn": "2026-10-04",
+      "rdfs:comment": "Метрика 50863157, срез 2026-10-04: 41 визит по запросам про магниты (изготовление магнитов Ижевск, магниты на заказ Ижевск, магнитные закладки).",
+      "cifra:coversSubsection": [
+        {
+          "@id": "cifra:service_suvenirnaya_magnity_vinilovye"
+        }
+      ]
+    },
+    {
       "@id": "cifra:landing_melenie_suvenery",
       "@type": "cifra:Landing",
       "schema:name": "Мелкие сувениры с нанесением",
@@ -304,6 +320,25 @@
         },
         {
           "@id": "cifra:service_interer_postery"
+        }
+      ]
+    },
+    {
+      "@id": "cifra:landing_shokolad_s_logotipom",
+      "@type": "cifra:Landing",
+      "schema:name": "Шоколад с логотипом",
+      "cifra:slug": "shokolad-s-logotipom",
+      "cifra:groupCount": "3",
+      "cifra:itemCount": "4",
+      "cifra:status": "cifra:landing_status_not_published",
+      "cifra:builtOn": "2026-10-04",
+      "rdfs:comment": "Метрика 50863157, срез 2026-10-04: 50 визитов по запросам про шоколад с логотипом, шоколад с печатью, съедобный мерч. Дополнительный спрос на магниты: 41 визит (изготовление магнитов, на заказ).",
+      "cifra:coversSubsection": [
+        {
+          "@id": "cifra:service_suvenirnaya_shokolad"
+        },
+        {
+          "@id": "cifra:service_suvenirnaya_korporativnye_podarki"
         }
       ]
     },
