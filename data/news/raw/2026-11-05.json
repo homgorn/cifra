@@ -1,8 +1,140 @@
 {
   "date": "2026-11-05",
-  "collected_at": "2026-11-05T03:02:00.575362+00:00",
+  "collected_at": "2026-11-05T11:01:09.249008+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "05e73f543e13142cf11e",
+      "title": "Не переключайтесь. Как поведенческая экономика объясняет выбор телеканала",
+      "link": "https://www.sostav.ru/publication/pochemu-zriteli-vybirayut-telekanaly-neratsionalno-chemu-televidenie-mozhet-nauchitsya-u-povedencheskoj-ekonomiki-88251.html",
+      "summary": "Как работают сигналы бренда на телевидении и почему зритель выбирает телеканал еще до начала просмотра?",
+      "date": "2026-11-05T13:23:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "5870fa1e3815b4b63742",
+      "title": "Подборка активаций октября: от городских галерей до пилатеса среди круассанов",
+      "link": "https://www.sostav.ru/publication/252354235-88281.html",
+      "summary": "Бренды превратили заборы в арт-пространства, познакомили аудиторию с продуктами через эксперименты и выпустили лимитки",
+      "date": "2026-11-05T13:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "25b891bbc91a2ea1e07b",
+      "title": "Корейская косметика уступает российской по популярности в сегменте ухода | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/koreyskaya_kosmetika_ustupaet_rossiyskoy_po_populyarnosti_v_segmente_ukhoda/",
+      "summary": "Российские марки лидируют по популярности среди покупателей косметики для ухода за лицом, телом и волосами. Отечественные бренды выбирают 50% опрошенных в категории средств для лица, 40% - для тела и 41% - для волос.",
+      "date": "2026-11-05T12:50:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "922dd96ec03fef6604a1",
+      "title": "Еда за татуировку: зачем бренду клиент с логотипом на теле",
+      "link": "https://www.sostav.ru/publication/eda-za-tatuirovku-zachem-brendu-klient-s-logotipom-na-tele-88275.html",
+      "summary": "",
+      "date": "2026-11-05T11:27:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "0625d8f2a53382d0c6f6",
+      "title": "11 Embroidery trends for 2026: styles worth putting on product",
+      "link": "https://www.printful.com/blog/custom-embroidery-trend",
+      "summary": "Discover 11 embroidery trends shaping modern fashion in 2026, from 3D puff to tone-on-tone and metallic thread, plus how to sell them with no inventory risk.",
+      "date": "2026-11-05T09:13:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "f9949749e584ab6a32d4",
+      "title": "Custom Ink alternatives: 10 Options for group orders and merch",
+      "link": "https://www.printful.com/blog/custom-ink-alternatives",
+      "summary": "Compare 10 alternatives to Custom Ink for group orders and selling merch online, with pricing, minimums, and print methods side by side.",
+      "date": "2026-11-05T08:32:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "8a6736d4eb42908ea7cb",
+      "title": "11 Best-selling t-shirt designs for 2026",
+      "link": "https://www.printful.com/blog/best-selling-t-shirt-designs",
+      "summary": "Discover the best-selling t-shirt designs for 2026, from art and text combos to Y2K revivals, plus printing tips to sell them with Printful.",
+      "date": "2026-11-05T07:57:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 1,
+      "is_new": true
+    },
+    {
+      "hash": "cd1fabfd47fb6b3038f9",
+      "title": "Top 10 Printify alternatives for your print-on-demand needs",
+      "link": "https://www.printful.com/blog/printify-alternatives",
+      "summary": "Discover top Printify alternatives like Printful, Gooten, Gelato, Redbubble, and more. Compare prices, production models, and features.",
+      "date": "2026-11-05T07:34:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "452feeaf768a6faff39a",
+      "title": "Kraft Heinz продаст часть кофейного бизнеса",
+      "link": "https://www.sostav.ru/publication/kraft-heinz-prodast-chast-kofejnogo-biznesa-88290.html",
+      "summary": "В сделку войдут бренды Maxwell House и Gevalia",
+      "date": "2026-11-05T07:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "dd9cf7d6f2ac257ae66e",
+      "title": "On-Demand Manufacturing vs. Traditional Bulk Stock: The Future of Sustainable Fashion",
+      "link": "https://www.contrado.com/blog/on-demand-manufacturing-vs-traditional-bulk-stock-the-future-of-sustainable-fashion/",
+      "summary": "Introduction In the ever-evolving landscape of fashion, designers are continually seeking methods that align creativity with sustainability. The shift from traditional bulk stock to print-on-demand UK manufacturing presents a pivotal opportunity to transform this narrative. Contrado, a leader in ethical manufacturing, stands at the forefront of this revolution, empowering independent artists and designers to minimise waste and mitigate [&#8230;] The post On-Demand Manufacturing vs. Traditional B",
+      "date": "2026-11-05T06:27:35+00:00",
+      "source": "Contrado Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "1ae93dd15bf2b4cebf85",
+      "title": "Google Brings UCP Direct Checkout To AI Mode In Canada via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-brings-ucp-direct-checkout-to-ai-mode-in-canada/595882/",
+      "summary": "Google is expanding UCP-powered direct checkout in AI Mode and the Gemini app to Canadian shoppers, with a Merchant Center integration planned for next year. The post Google Brings UCP Direct Checkout To AI Mode In Canada appeared first on Search Engine Journal .",
+      "date": "2026-11-05T03:38:11+00:00",
+      "source": "Search Engine Journal",
+      "category": "seo-ai",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "598954cf2b4276922ba2",
       "title": "Lawson Workhorse Group to Host DTF Automation Open House Nov. 6",
@@ -13,19 +145,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "5d2e5fbc4aa720b03984",
-      "title": "In my solo era: как вокруг solomaxxing сложился брендинг без бренда",
-      "link": "https://www.sostav.ru/publication/in-my-solo-era-88274.html",
-      "summary": "Как время наедине с собой превращается в самостоятельный сценарий жизни со своим языком и визуальным кодом",
-      "date": "2026-11-04T10:30:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "65ed3d0b66ef01689879",
@@ -37,19 +157,7 @@
       "category": "marketing",
       "lang": "en",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "d104e4db8d329fdb9aee",
-      "title": "Matt Marcotte & Jared on AI Tools for Print Shops | Shirt Show",
-      "link": "https://www.screenprinting.com/blogs/news/matt-marcotte-jared-on-ai-tools-for-print-shops-shirt-show",
-      "summary": "In Episode 334 of Shirt Show, Dylan connects with Matt Marcotte of Marcotte.Ink and Jared from AKT Enterprises to break down the reality of artificial intelligence inside active apparel decoration facilities. The panel explores practical agent automations across inbox triage and quoting, automated simulated process color separations, AI art cleanup boundaries, and using technology as an operational pressure release valve rather than a forced productivity sprint. More",
-      "date": "2026-11-04T08:04:48-08:00",
-      "source": "ScreenPrinting.com News",
-      "category": "decorating",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "a284d1f87dab2b371344",
@@ -61,19 +169,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "03e66a4c9df58f8b4640",
-      "title": "Любовь Аксенова стала лицом рекламной кампании нового бренда «Сбера»",
-      "link": "https://www.sostav.ru/publication/lyubov-aksenova-stala-litsom-reklamnoj-kampanii-novogo-brenda-sbera-88282.html",
-      "summary": "«Селлви Бизнес» запущен для селлеров",
-      "date": "2026-11-03T19:00:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "7498b797ddeea51f849c",
@@ -85,19 +181,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "9aca97324283026e3b2e",
-      "title": "Три стороны одного партнерства: как Lassie продвигала бренд в низкий сезон",
-      "link": "https://www.sostav.ru/publication/tri-storony-odnogo-partnerstva-kak-lassie-prodvigala-brend-v-nizkij-sezon-88262.html",
-      "summary": "Бренд показал технологичную одежду через истории о семейном отдыхе, походах и детских приключениях",
-      "date": "2026-11-03T17:17:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e791476dccfaa69d4aef",
@@ -109,7 +193,7 @@
       "category": "ecommerce",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b2f284c0b06bd1acab24",
@@ -121,19 +205,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "2b314fca10264dcabc64",
-      "title": "Онлайн vs офлайн: где сопутствующие товары реально работают | New-Retail.ru",
-      "link": "https://new-retail.ru/marketing/onlayn_vs_oflayn_gde_soputstvuyushchie_tovary_realno_rabotayut/",
-      "summary": "Омниканальность давно стала стандартом для fashion-брендов, но за единой витриной и общей корзиной часто скрывается ловушка: промо-механики, которые отлично работают в одном канале, при переносе в другой могут не просто не дать результата, а нанести прямой ущерб марже.",
-      "date": "2026-11-03T10:00:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "eece4c246f1e50dc98f6",
@@ -145,31 +217,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": true
-    },
-    {
-      "hash": "3ee294791ee496781a27",
-      "title": "Суды трёх инстанций оставили без рассмотрения иск Cartier к Sunlight | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/sudy_tryekh_instantsiy_ostavili_bez_rassmotreniya_isk_cartier_k_sunlight/",
-      "summary": "Суд по интеллектуальным правам подтвердил правомерность решений нижестоящих инстанций, оставивших без рассмотрения иск французского бренда Cartier к российской ювелирной сети Sunlight.",
-      "date": "2026-11-02T19:55:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "5b2ce1d6ca7ac69508a6",
-      "title": "SOKOLOV: 14% россиян рассчитывают на скидки в «Чёрную пятницу» при выборе новогодних подарков | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/sokolov_14_rossiyan_rasschityvayut_na_skidki_v_chyernuyu_pyatnitsu_pri_vybore_novogodnikh_podarkov/",
-      "summary": "Аналитики бренда SOKOLOV представили результаты исследования о подходах россиян к покупке новогодних подарков и ожиданиях от презентов.",
-      "date": "2026-11-02T19:30:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "fdb079ded2db29662f5a",
@@ -181,7 +229,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "4a81f112ce4abc131bd2",
@@ -193,7 +241,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "701c7b99626498da0e5c",
@@ -205,31 +253,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "3822b26c2d2a3c1cbcbd",
-      "title": "‘Holiday timing is a moving target’: Nordstrom aims to cut through the noise with an unexpected campaign",
-      "link": "https://www.glossy.co/fashion/holiday-timing-is-a-moving-target-nordstrom-aims-to-cut-through-the-noise-with-an-unexpected-campaign/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-      "summary": "With the holiday season so important, one challenge retailers like Nordstrom face is staggering their holiday campaigns and merchandising when Halloween, Thanksgiving, Black Friday, Christmas, New Year's and other winter holidays are all packed into a tight window of time.",
-      "date": "2026-11-02T05:00:00+00:00",
-      "source": "Glossy",
-      "category": "marketing",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "1a814c12ab448efd9bfa",
-      "title": "Automate & Elevate 2026 Announces 3 Panel Discussions on AI Business Results for Decorators",
-      "link": "https://screenprintingmag.com/automate-elevate-2026-announces-3-panel-discussions-on-ai-business-results-for-decorators/",
-      "summary": "Branded Merch Network will host three AI panels featuring leaders from print, promotional products, apparel decoration and technology at its free online summit on Nov. 12.",
-      "date": "2026-11-02T03:40:25+00:00",
-      "source": "ScreenPrinting Magazine",
-      "category": "decorating",
-      "lang": "en",
-      "score": 10,
-      "is_new": true
+      "is_new": false
     }
   ],
   "health": [
@@ -238,9 +262,9 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 5,
+      "relevant": 4,
+      "new": 4,
       "error": ""
     },
     {
@@ -250,7 +274,7 @@
       "found": 10,
       "fresh": 5,
       "relevant": 2,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -270,7 +294,7 @@
       "found": 10,
       "fresh": 7,
       "relevant": 3,
-      "new": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -286,16 +310,26 @@
     {
       "name": "ScreenPrinting.com News",
       "url": "https://screenprinting.com/blogs/news.atom",
-      "status": "ok",
-      "found": 30,
-      "fresh": 1,
-      "relevant": 1,
-      "new": 1,
-      "error": ""
+      "status": "http",
+      "found": 0,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": "HTTP 429"
     },
     {
       "name": "ScreenPrinting Magazine",
       "url": "https://www.screenprintingmag.com/feed",
+      "status": "ok",
+      "found": 10,
+      "fresh": 1,
+      "relevant": 0,
+      "new": 0,
+      "error": ""
+    },
+    {
+      "name": "Contrado Blog",
+      "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
       "fresh": 3,
@@ -304,21 +338,11 @@
       "error": ""
     },
     {
-      "name": "Contrado Blog",
-      "url": "https://www.contrado.com/blog/feed/",
-      "status": "ok",
-      "found": 10,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
-      "error": ""
-    },
-    {
       "name": "Marketing Dive",
       "url": "https://www.marketingdive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 10,
+      "fresh": 9,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -328,7 +352,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 14,
+      "fresh": 16,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -348,9 +372,9 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 7,
-      "relevant": 1,
-      "new": 1,
+      "fresh": 8,
+      "relevant": 0,
+      "new": 0,
       "error": ""
     },
     {
@@ -360,7 +384,7 @@
       "found": 10,
       "fresh": 10,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -369,8 +393,8 @@
       "status": "ok",
       "found": 20,
       "fresh": 20,
-      "relevant": 0,
-      "new": 0,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -430,7 +454,7 @@
       "found": 30,
       "fresh": 3,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -468,9 +492,9 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 8,
+      "fresh": 12,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -480,7 +504,7 @@
       "found": 30,
       "fresh": 30,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -489,8 +513,8 @@
       "status": "ok",
       "found": 120,
       "fresh": 30,
-      "relevant": 4,
-      "new": 4,
+      "relevant": 2,
+      "new": 1,
       "error": ""
     },
     {
@@ -499,8 +523,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 3,
-      "new": 3,
+      "relevant": 4,
+      "new": 4,
       "error": ""
     }
   ]

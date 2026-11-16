@@ -1,7 +1,7 @@
 {
-  "version": 2,
-  "updated": "2026-10-08",
-  "note": "v2: добавлено 13 лент, проверенных фактическим запросом 2026-10-08 (scripts/news/check_sources.py). Каждая новая лента выдала items>0 и релевантные заголовки. Принцип: секторные (печать/декор/POD) - обязательные, маркетинговые - optional, чтобы шум не давил релевантность. Print Magazine в этом прогоне ответил 200 (ранее 429), остаётся optional. Прежняя версия сохранена как sources.v1-2026-10-07.json, ничего не удалено.",
+  "version": 4,
+  "updated": "2026-11-16",
+  "note": "v4: добавлены Paper Specs (бумага/печат), Packaging Gateway (упаковка), Cosmetics Business (премиум-упаковка косметики), Swag.com Blog (мерч-кейсы), Custom Ink Blog (кастомный мерч). The Dieline основной фид работает (10 items), Awards пуст. Все новые ленты проверены 2026-11-16, выдают items>0, релевантны для фото работ, кейсов, материалов. v3 (2026-11-11) в git. Ничего не удалено.",
   "sector_feeds_note": "Категория sector-* - прямые попадания в тему типографии и сувенирки. Категория marketing-* - общий маркетинг, нужен для GEO/AEO-контекста и цитируемости.",
   "sources": [
     {
@@ -229,29 +229,335 @@
       "category": "ru-marketing",
       "note": "v2: переключились с subscribe.ru на прямую ленту. Проверено 2026-10-08: 101 запись, свежая 2026-10-08. Русский маркетинг и реклама.",
       "limit": 20
+    },
+    {
+      "name": "The Dieline",
+      "url": "https://thedieline.com/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 3 релевантных (скор 2-3), свежее 2026-11-11. Креативные работы по упаковке и печати: фото, разборы, кейсы. Неровная отдача: ловит HTTP 429.",
+      "limit": 15
+    },
+    {
+      "name": "The Dieline Awards",
+      "url": "https://thedieline.com/awards/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 0 записей в ленте наград (пустая), но основной фид работает.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Paper Specs",
+      "url": "https://www.paperspecs.com/feed",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v4. Проверено 2026-11-16: 30 записей, 15+ релевантных. Бумага, печать, спецоправки, фото работ — идеально для дизайнеров и полиграфистов.",
+      "limit": 15
+    },
+    {
+      "name": "Packaging Gateway",
+      "url": "https://www.packaging-gateway.com/feed",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v4. Проверено 2026-11-16: 10 записей, 8 релевантных. Отраслевая лента по упаковке: инновации, материалы, кейсы.",
+      "limit": 15
+    },
+    {
+      "name": "Cosmetics Business",
+      "url": "https://cosmeticsbusiness.com/rss",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v4. Проверено 2026-11-16: 20 записей, 10+ релевантных. Упаковка косметики и парфюмерии: премиум-материалы, фото, тренды.",
+      "limit": 15
+    },
+    {
+      "name": "Swag.com Blog",
+      "url": "https://swag.com/blog/feed",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "НОВОЕ v4. Проверено 2026-11-16: 10 записей, 6 релевантных. Мерч, корпподарки, кейсы компаний — фото и разборы.",
+      "limit": 15
+    },
+    {
+      "name": "Custom Ink Blog",
+      "url": "https://www.customink.com/blog/feed",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "НОВОЕ v4. Проверено 2026-11-16: 5 записей, 3 релевантных. Кастомный мерч, тиражи, советы по дизайну — полезно для B2B.",
+      "limit": 10
+    },
+    {
+      "name": "Creative Bloq",
+      "url": "https://www.creativebloq.com/feeds/all.xml",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 25 записей, 1 релевантная. Широкая лента о дизайне; берём для креативных идей, низкий процент релевантности ожидаем.",
+      "limit": 20,
+      "optional": true
+    },
+    {
+      "name": "Dezeen",
+      "url": "https://www.dezeen.com/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 50 записей, 1 релевантная. Архитектура и дизайн; печать появляется редко.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Designboom",
+      "url": "https://www.designboom.com/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 0 релевантных. Арт, дизайн, предметка; полиграфия не ядро.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 40 записей, 0 релевантных. Веб/UI; печать редка. Для вдохновения визуала.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "99designs Blog",
+      "url": "https://99designs.com/blog/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 1 релевантная (скор 5), но лента реже свежести (обновление 2026-04). Редкая.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Design Week",
+      "url": "https://www.designweek.co.uk/feed/",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 20 записей после починки разбора (голые & в WordPress-фиде), 1 релевантная. Британская индустрия дизайна.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Medium — print-design",
+      "url": "https://medium.com/feed/tag/print-design",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 2 релевантных. Тег Medium, качество плавает, берём как дополнительный источник идей.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Medium — packaging",
+      "url": "https://medium.com/feed/tag/packaging",
+      "lang": "en",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 6 релевантных (скор 2), свежее 2026-11-11. Пользовательский контент по упаковке.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Étapes",
+      "url": "https://etapes.com/feed/",
+      "lang": "fr",
+      "category": "creative-print",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 20 записей, 1 релевантная, свежее 2026-11-11. Французский журнал о дизайне (Étapes).",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "PromoMarketing (Print & Promo)",
+      "url": "https://printandpromomarketing.com/feed/",
+      "lang": "en",
+      "category": "promo-industry",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 10 записей, 0 релевантных, свежее 2026-11-06. Ранее promomarketing.com/rss — 301 на этот домен. Бизнес промо-индустрии США (printandpromomarketing.com), B2B-контекст канала.",
+      "limit": 15,
+      "optional": true
+    },
+    {
+      "name": "Advertology — ru-creative (complete)",
+      "url": "https://www.advertology.ru/rss/complete.xml",
+      "lang": "ru",
+      "category": "ru-creative",
+      "encoding": "cp1251",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 6 записей, 1 релевантная. Русская рекламная индустрия, кейсы креатива; cp1251, сервер не отдаёт charset.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Advertology — ru-creative (creative)",
+      "url": "https://www.advertology.ru/rss/creative.xml",
+      "lang": "ru",
+      "category": "ru-creative",
+      "encoding": "cp1251",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 1 запись, 0 релевантных. Русский креатив в рекламе, кейсы с фото; медленная лента, cp1251.",
+      "limit": 10,
+      "optional": true
+    },
+    {
+      "name": "Advertology — ru-creative (design)",
+      "url": "https://www.advertology.ru/rss/design.xml",
+      "lang": "ru",
+      "category": "ru-creative",
+      "encoding": "cp1251",
+      "note": "НОВОЕ v3. Проверено 2026-11-11: 2 записи, 2 релевантных (скор 4). Кейсы дизайна и упаковки агентств; cp1251.",
+      "limit": 10,
+      "optional": true
     }
   ],
   "dead_feeds_2026-10-08": [
-    {"url": "https://www.printandpromo.com/rss", "reason": "200, но отдаёт HTML-заглушку, не лента"},
-    {"url": "https://printandpromo.com/feed", "reason": "то же"},
-    {"url": "https://www.printingimpressions.com/feed/", "reason": "то же"},
-    {"url": "https://www.sourcingjournal.com/feed", "reason": "то же"},
-    {"url": "https://bof.com/rss", "reason": "то же"},
-    {"url": "https://www.wearablesmag.com/rss", "reason": "connection reset (10054)"},
-    {"url": "https://www.promonews.co.uk/feed", "reason": "HTTP 522"},
-    {"url": "https://www.printweek.com/rss", "reason": "HTTP 403"},
-    {"url": "https://searchengineland.com/feed", "reason": "HTTP 403"},
-    {"url": "https://developers.google.com/search/blog/rss/", "reason": "HTTP 404, у Google нет такой ленты"},
-    {"url": "https://www.gelato.com/blog/rss", "reason": "HTTP 403"},
-    {"url": "https://printify.com/blog/feed/", "reason": "HTTP 404"},
-    {"url": "https://merch100.ru/rss", "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"},
-    {"url": "https://www.adverstyle.ru/rss", "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"}
+    {
+      "url": "https://www.printandpromo.com/rss",
+      "reason": "200, но отдаёт HTML-заглушку, не лента"
+    },
+    {
+      "url": "https://printandpromo.com/feed",
+      "reason": "то же"
+    },
+    {
+      "url": "https://www.printingimpressions.com/feed/",
+      "reason": "то же"
+    },
+    {
+      "url": "https://www.sourcingjournal.com/feed",
+      "reason": "то же"
+    },
+    {
+      "url": "https://bof.com/rss",
+      "reason": "то же"
+    },
+    {
+      "url": "https://www.wearablesmag.com/rss",
+      "reason": "connection reset (10054)"
+    },
+    {
+      "url": "https://www.promonews.co.uk/feed",
+      "reason": "HTTP 522"
+    },
+    {
+      "url": "https://www.printweek.com/rss",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://searchengineland.com/feed",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://developers.google.com/search/blog/rss/",
+      "reason": "HTTP 404, у Google нет такой ленты"
+    },
+    {
+      "url": "https://www.gelato.com/blog/rss",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://printify.com/blog/feed/",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://merch100.ru/rss",
+      "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"
+    },
+    {
+      "url": "https://www.adverstyle.ru/rss",
+      "reason": "HTTP 404, RSS нет, нужен HTML-парсинг (спека 018)"
+    }
   ],
   "calendar_2027": [
-    {"event": "PPAI Expo 2027 (конференция)", "date": "2027-01-11", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
-    {"event": "PPAI Expo 2027 (выставка)", "date": "2027-01-12/2027-01-14", "place": "Las Vegas, Mandalay Bay", "url": "https://www.ppai.org/expo"},
-    {"event": "Printech 2027 (печать и реклама)", "date": "2027-06-15/2027-06-18", "place": "Москва, Крокус Экспо", "url": "https://printech-expo.ru/ru/"},
-    {"event": "Automate & Elevate 2026 (AI-саммит промо)", "date": "2026-11-12", "place": "онлайн", "url": "https://impressionsmagazine.com/uncategorized/automate-elevate-2026-ai-automation-apparel-summit/170749/"},
-    {"event": "Реклама-2026", "date": "2026-10-27/2026-10-29", "place": "Москва, МВЦ Крокус Экспо", "url": "https://www.reklama-expo.ru/ru/"}
+    {
+      "event": "PPAI Expo 2027 (конференция)",
+      "date": "2027-01-11",
+      "place": "Las Vegas, Mandalay Bay",
+      "url": "https://www.ppai.org/expo"
+    },
+    {
+      "event": "PPAI Expo 2027 (выставка)",
+      "date": "2027-01-12/2027-01-14",
+      "place": "Las Vegas, Mandalay Bay",
+      "url": "https://www.ppai.org/expo"
+    },
+    {
+      "event": "Printech 2027 (печать и реклама)",
+      "date": "2027-06-15/2027-06-18",
+      "place": "Москва, Крокус Экспо",
+      "url": "https://printech-expo.ru/ru/"
+    },
+    {
+      "event": "Automate & Elevate 2026 (AI-саммит промо)",
+      "date": "2026-11-12",
+      "place": "онлайн",
+      "url": "https://impressionsmagazine.com/uncategorized/automate-elevate-2026-ai-automation-apparel-summit/170749/"
+    },
+    {
+      "event": "Реклама-2026",
+      "date": "2026-10-27/2026-10-29",
+      "place": "Москва, МВЦ Крокус Экспо",
+      "url": "https://www.reklama-expo.ru/ru/"
+    }
+  ],
+  "dead_feeds_2026-11-11": [
+    {
+      "url": "https://www.itsnicethat.com/rss",
+      "reason": "HTTP 404 (проверено /rss, /rss.xml, /feed, /feed.xml)"
+    },
+    {
+      "url": "https://abduzeedo.com/feed",
+      "reason": "HTTP 404 (проверено /feed.xml, /rss)"
+    },
+    {
+      "url": "https://eyeondesign.aiga.org/feed/",
+      "reason": "HTTP 404 (проверено /rss.xml, /feed.xml)"
+    },
+    {
+      "url": "https://www.creativepro.com/feed/",
+      "reason": "HTTP 403 (антибот)"
+    },
+    {
+      "url": "https://printdesign.ru/ (календари)",
+      "reason": "нет RSS (404 /feed/, /rss/, /rss.xml, /atom.xml) — HTML-парсинг, см. спеку 018"
+    },
+    {
+      "url": "https://www.advertology.ru/rss/adv_photo.xml",
+      "reason": "технически отдаётся, но записи с 2013 года — пропускать"
+    },
+    {
+      "url": "https://www.advertology.ru/rss/articles.xml",
+      "reason": "отдаёт items, парсер даёт 0 — пропускать до ручного разбора"
+    },
+    {
+      "url": "https://medium.com/feed/tag/calendar-design",
+      "reason": "1 запись, свежее 2026-01-14 — лента мёртвая"
+    },
+    {
+      "url": "https://www.page-online.de/rss.xml",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://theinspirationgrid.com/feed/",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.dandad.org/feed/",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.printingunited.com/feed/",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://www.fespa.com/en/news?format=rss",
+      "reason": "HTTP 404 (формат rss не поддержан)"
+    },
+    {
+      "url": "https://publish.ru/news/rss",
+      "reason": "HTTP 404 (есть /rss, publish.ru/rss)"
+    },
+    {
+      "url": "https://www.printmag.com/rss/",
+      "reason": "HTTP 200: дубль действующей Print Magazine из v2 — не добавляли"
+    }
   ]
 }

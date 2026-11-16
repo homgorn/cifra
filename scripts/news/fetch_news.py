@@ -76,19 +76,33 @@ STRONG_EN = [
     "patch", "patches", "emblem", "producer responsibility", "textile epr",
     "recovery act", "recycled content", "recycled fiber", "recycled fabric",
     "sublimation", "decal",
+    # добавлено 2026-11-11: сильные маркеры для креативных лент (дизайн упаковки,
+    # креатив в печати, печатные календари). Каждый термин закрывает измеренный
+    # пропуск ядра «мерч/полиграфия» в креативных заголовках:
+    "packaging design", "print design", "packaging illustration",
+    "calendar design", "desk calendar", "wall calendar", "stand calendar",
+    "printed calendar", "print calendar", "branded calendar", "unusual calendar",
+    "limited edition packaging", "paper design", "promotional calendar",
 ]
 STRONG_RU = [
     "мерч", "мерча", "мерчу", "сувенир", "сувенирк", "корпоративн",
     "подарк", "брендирован", "брендировани", "бренд", "брендинг",
     "фирменн", "айдентик", "промо", "печать на", "футболк", "худи",
-    "кружк", "шоппер", "блокнот", "логотип на", "спецодежд", "упаковк",
+    "кружк", "шоппер", "блокнот", "логотип на", "спецодежд", "упаков",
     "полиграф", "типограф", "бейдж", "значк", "брелок", "термокружк",
     "стикерпак",
+    # добавлено 2026-11-11: RU-лексика креатива и печатных календарей
+    # (измеренный пропуск: креативные заголовки Advertology без этих слов якорились в ноль)
+    "креатив", "дизайн календаря", "макет календаря", "печать календар",
+    "корпоративный календарь", "печатный календарь", "календарь на заказ",
+    "календарная продукция", "брендированный календарь", "наружная реклама",
 ]
 
 # Слабые маркеры: только в паре с контекстом.
-WEAK_EN = ["printing", "packaging", "brand", "gift", "tshirt", "t-shirt"]
-WEAK_RU = ["печат", "подарочн", "аксессуар", "наклейк"]
+WEAK_EN = ["printing", "packaging", "brand", "gift", "tshirt", "t-shirt",
+           # добавлено 2026-11-11: календарь как слабый контекст-маркер (нужен парный второй)
+           "calendar"]
+WEAK_RU = ["печат", "подарочн", "аксессуар", "наклейк", "календар"]
 
 
 def parse_args() -> argparse.Namespace:
@@ -202,13 +216,41 @@ def local_name(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
 
 
+def _replace_wp_entities(text: str) -> str:
+    """Заменяет именованные HTML-сущности на числовые/юникод.
+
+    WordPress-ленты отдают &rsquo;, &ndash; и т.п. вне CDATA, что роняет строгий
+    разбор XML. Измерено 2026-11-11: лента Design Week падала на undefined entity.
+    Неизвестные/чужие сущности не трогаем."""
+    import html.entities
+
+    text = re.sub(r"^<\?xml[^>]*\?>", "", text)
+
+    def repl(m):
+        name = m.group(1)
+        code = html.entities.html5.get(name + ";")
+        if not code:
+            return m.group(0)
+        return code
+
+    text = re.sub(r"&([A-Za-z][A-Za-z0-9]*);", repl, text)
+    # голые & вне валидных сущностей — экранируем (измерено на Design Week:
+    # «Pentagram creates paired identities...brand identity & ...»)
+    text = re.sub(r"&(?!(?:amp|lt|gt|quot|apos);|#[0-9]+;|#x[0-9a-fA-F]+;)", "&amp;", text)
+    return text
+
+
 def parse_feed(body: bytes, encoding_hint: str | None) -> list[dict]:
     """Разбирает RSS 2.0 и Atom без внешних зависимостей."""
     items: list[dict] = []
     try:
         root = ET.fromstring(body)
     except ET.ParseError:
-        return items
+        # WordPress-сущности вне CDATA — частый случай; чиним точечно и пробуем ещё раз.
+        try:
+            root = ET.fromstring(_replace_wp_entities(body.decode("utf-8", "replace")))
+        except ET.ParseError:
+            return items
 
     for node in root.iter():
         name = local_name(node.tag)
@@ -237,7 +279,13 @@ def parse_feed(body: bytes, encoding_hint: str | None) -> list[dict]:
     return items
 
 
-def decode_body(resp: requests.Response, url: str) -> bytes:
+def decode_body(resp: requests.Response, url: str, encoding_hint: str | None = None) -> bytes:
+    if encoding_hint:
+        # явная кодировка в sources.json (например, cp1251 у Advertology) — только
+        # маркировка доверия к ленте: байты отдаём парсеру как есть, XML-объявление
+        # windows-1251 разбирается ElementTree нативно (проверено 2026-11-11).
+        _ = encoding_hint
+        return resp.content
     if resp.encoding is None or resp.encoding.lower() in ("iso-8859-1", "ascii"):
         # requests часто угадывает неверно; берём charset из заголовка или UTF-8.
         ctype = resp.headers.get("Content-Type", "")
@@ -282,7 +330,7 @@ def fetch_source(src: dict, seen: set[str], processed: set[str], cutoff: datetim
             health["status"] = "http"
             health["error"] = f"HTTP {resp.status_code}"
             return out, health
-        body = decode_body(resp, src["url"])
+        body = decode_body(resp, src["url"], src.get("encoding"))
         items = parse_feed(body, src.get("encoding"))
         health["found"] = len(items)
         limit = int(src.get("limit", 15))
@@ -357,6 +405,9 @@ def build_digest(date_str: str, items: list[dict], healths: list[dict], window: 
         ("promo-industry", "Промо-индустрия и сувенирка"),
         ("decorating", "Декорирование текстиля"),
         ("print-design", "Печать и дизайн"),
+        ("creative-print", "Креатив: упаковка, календари, необычные работы"),
+        ("ru-creative", "Русский креатив и реклама"),
+        ("ru-print-design", "Русская полиграфия и дизайн"),
         ("marketing", "Маркетинг"),
         ("retail", "Ритейл"),
         ("ecommerce", "E-commerce"),
