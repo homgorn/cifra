@@ -1,17 +1,125 @@
 {
   "date": "2026-11-16",
-  "collected_at": "2026-11-16T03:17:46.172160+00:00",
-  "window_days": 1,
+  "collected_at": "2026-11-16T11:02:50.629256+00:00",
+  "window_days": 3,
   "items": [
     {
-      "hash": "f134acdf3f6dd2539222",
-      "title": "«Магнит» и «Пятерочку» обвинили в завышении наценок на российские сладости",
-      "link": "https://www.sostav.ru/publication/magnit-i-pyaterochku-obvinili-v-zavyshenii-natsenok-na-rossijskie-sladosti-88571.html",
-      "summary": "Наценки на продукцию отечественных кондитерских брендов могут быть в два раза выше, чем на зарубежные аналоги",
-      "date": "2026-11-16T05:30:00+03:00",
+      "hash": "28c16fbd0a2333d87e8f",
+      "title": "Как бренды учатся читать мысли",
+      "link": "https://www.sostav.ru/publication/kak-brendy-uchatsya-chitat-mysli-88567.html",
+      "summary": "И на что способен нейромаркетинг",
+      "date": "2026-11-16T14:00:00+03:00",
       "source": "Sostav",
       "category": "ru-marketing",
       "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "d8d0cdd20f510c91482d",
+      "title": "В России продажи коллагена за девять месяцев увеличились на 68,6% | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/v_rossii_prodazhi_kollagena_za_devyat_mesyatsev_uvelichilis_na_68_6/",
+      "summary": "Продажи коллагена в России за девять месяцев 2026 года продемонстрировали заметный рост: объём реализации достиг 3,49 миллиона упаковок - это в 1,7 раза больше, чем за аналогичный период 2025 года.",
+      "date": "2026-11-16T13:15:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "39a83464b6419328a1d5",
+      "title": "Ты узнаешь ее из тысячи: поможет ли наружка брендам в эпоху нейросетей",
+      "link": "https://www.sostav.ru/publication/ty-uznaesh-ee-iz-tysyachi-pomozhet-li-naruzhka-brendam-v-epokhu-nejrosetej-88552.html",
+      "summary": "Как ИИ-поиск меняет путь к покупке и роль наружной рекламы в выборе бренда",
+      "date": "2026-11-16T12:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "eb08c5b65ab38d8204e8",
+      "title": "АСИ поможет российским брендам продвигать товары в Китае через блогеров",
+      "link": "https://www.sostav.ru/publication/asi-pomozhet-rossijskim-brendam-prodvigat-tovary-v-kitae-cherez-blogerov-88589.html",
+      "summary": "Агентство готово взять на себя организацию работы с китайскими инфлюенсерами",
+      "date": "2026-11-16T11:55:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "ffb5846ab0284cbc106b",
+      "title": "Михаил Сорокин назначен операционным директором Vitamin.Tools",
+      "link": "https://www.sostav.ru/publication/mikhail-sorokin-naznachen-operatsionnym-direktorom-vitamin-tools-88587.html",
+      "summary": "Ранее он занимал должность коммерческого директора компании",
+      "date": "2026-11-16T11:30:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "15f03ded4934b6bfefbe",
+      "title": "Суд отказал в регистрации бренда «ЧЕТКО и ТОЧКА»",
+      "link": "https://www.sostav.ru/publication/sud-otkazal-v-registratsii-brenda-chetko-i-tochka-88586.html",
+      "summary": "Суд отметил сходство с другими товарными знаками",
+      "date": "2026-11-16T11:15:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "38406907c256aec98d8a",
+      "title": "Benefits of Custom Printed Polybags for Brand Packaging",
+      "link": "https://medium.com/@truederpackagingindustries/benefits-of-custom-printed-polybags-for-brand-packaging-0906c9743a28?source=rss------packaging-5",
+      "summary": "How custom printed polybags help businesses improve brand recognition, product presentation, packaging security and customer experience. Continue reading on Medium »",
+      "date": "2026-11-16T10:38:08+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 3,
+      "is_new": true
+    },
+    {
+      "hash": "f6480d237ed69e7298d2",
+      "title": "Точка контакта: какую роль офлайн-магазины играют в развитии региональных брендов | New-Retail.ru",
+      "link": "https://new-retail.ru/marketing/tochka_kontakta_kakuyu_rol_oflayn_magaziny_igrayut_v_razvitii_regionalnykh_brendov/",
+      "summary": "Мультибрендовый офлайн-магазин может стать для локальных производителей «региональным маркетплейсом» - местом, где продукт регулярно встречается с покупателем. Рассказываем, как собрать товары разных авторов в одном пространстве и проверить спрос.",
+      "date": "2026-11-16T10:00:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "46b3d69e2fc41cf010b2",
+      "title": "Why Dispatch's creators said no to '10,000 endings'",
+      "link": "https://www.creativebloq.com/features/why-dispatchs-creators-said-no-to-10-000-endings",
+      "summary": "Every interactive story faces the same temptation: give the player more. More branches, more endings, more ways to bend the script until it snaps. Dispatch, AdHoc Studio's episodic superhero workplace comedy, went the other way. It stars Breaking Bad's Aaron Paul as former hero Robert Robertson, who now sends a team of reformed villains out on call-outs. As the breakout indie game celebrates its one-year anniversary with the Dispatch Deluxe Edition , which lets you play the storyboard art, I cau",
+      "date": "2026-11-16T10:00:00+00:00",
+      "source": "Creative Bloq",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "4b802c930730a828484a",
+      "title": "Laminated Tubes: Packaging That Protects, Performs & Drives Sales!",
+      "link": "https://medium.com/@printotech47/laminated-tubes-packaging-that-protects-performs-drives-sales-18374b78a83b?source=rss------packaging-5",
+      "summary": "In today&#x2019;s competitive marketplace, packaging is more than just a container &#x2014; it&#x2019;s a powerful tool to attract customers and increase sales. Continue reading on Medium »",
+      "date": "2026-11-16T03:51:40+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
       "score": 2,
       "is_new": true
     },
@@ -88,15 +196,195 @@
       "is_new": true
     },
     {
-      "hash": "e0b88300b1ffdf4608ca",
-      "title": "Wrap Your Brand in Something Memorable",
-      "link": "https://medium.com/@muzacopackaging_44507/wrap-your-brand-in-something-memorable-c0f818792c63?source=rss------packaging-5",
-      "summary": "How branded tissue paper turns ordinary packaging into an unboxing experience customers love Continue reading on Medium »",
-      "date": "2026-11-15T08:09:34+00:00",
-      "source": "Medium — packaging",
+      "hash": "177c21a6f7b3154b1479",
+      "title": "How AdHoc made Dispatch feel like an animated TV series",
+      "link": "https://www.creativebloq.com/features/how-adhoc-made-dispatch-feel-like-an-animated-tv-series",
+      "summary": "Dispatch looks, sounds, and plays like an animated TV show, and that was deliberate: AdHoc wanted it to be a no-barrier entry point for people who don't usually play games. A year after its launch on 22 October 2025, the episodic superhero workplace comedy has more than five million players, and the new Dispatch Deluxe Edition offers new ways to play, including replacing its graphics with storyboard art. The game stars Breaking Bad's Aaron Paul as Robert Robertson, a former hero turned dispatche",
+      "date": "2026-11-14T14:00:00+00:00",
+      "source": "Creative Bloq",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "12620bb0a920339be0f3",
+      "title": "Packaging Design for Small Brands: From Brief to Printed Box, Step by Step",
+      "link": "https://medium.com/@customboxdepotseo/packaging-design-for-small-brands-from-brief-to-printed-box-step-by-step-2774750ff6ad?source=rss------print_design-5",
+      "summary": "Nine steps from a blank page to an approved proof: the brief, the structure, the panel plan, the file setup, color, finishes, preflight&#x2026; Continue reading on Medium »",
+      "date": "2026-11-14T11:27:23+00:00",
+      "source": "Medium — print-design",
       "category": "creative-print",
       "lang": "en",
       "score": 5,
+      "is_new": true
+    },
+    {
+      "hash": "c107139660c063d9f64d",
+      "title": "SwampButt Underwear Launches Interactive Gift-O-Matic Shopping Tool",
+      "link": "https://impressionsmagazine.com/news/swampbutt-underwear-gift-o-matic-shopping-tool/171028/",
+      "summary": "The Texas-based performance underwear brand introduces a virtual vending machine designed to make holiday gift shopping more entertaining The post SwampButt Underwear Launches Interactive Gift-O-Matic Shopping Tool appeared first on Impressions .",
+      "date": "2026-11-13T18:33:03+00:00",
+      "source": "Impressions",
+      "category": "decorating",
+      "lang": "en",
+      "score": 1,
+      "is_new": true
+    },
+    {
+      "hash": "2f5d93c560a17a0af07f",
+      "title": "The All-new “How Do I?” Decorated Apparel Podcast - An Introduction",
+      "link": "https://impressionsmagazine.com/news/new-how-do-i-decorated-apparel-podcast-with-impressions-magazine-introduction/171016/",
+      "summary": "Episode 1, featuring decorated apparel management expert Mark Coudray, to officially launch Wednesday, Oct. 18 A new episode of the “How Do I?” podcast to be released the first and third Wednesday of each month Although the new “How Do I?” decorated apparel podcast with Impressions magazine doesn’t officially launch until Wednesday, Nov. 18, decorated [&#8230;] The post The All-new “How Do I?” Decorated Apparel Podcast &#8211; An Introduction appeared first on Impressions .",
+      "date": "2026-11-13T18:26:16+00:00",
+      "source": "Impressions",
+      "category": "decorating",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "07f54ac951c394c91ac0",
+      "title": "SUNLIGHT: треть россиян планируют покупать в «Чёрную пятницу» подарки для родных и друзей | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/sunlight_tret_rossiyan_planiruyut_pokupat_v_chyernuyu_pyatnitsu_podarki_dlya_rodnykh_i_druzey/",
+      "summary": "Федеральная ювелирная сеть SUNLIGHT представила результаты опроса о планах россиян на «Чёрную пятницу»: исследование охватило свыше 1 200 респондентов старше 18 лет из 17 крупнейших городов страны.",
+      "date": "2026-11-13T18:15:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "69906ffe5390d859f76a",
+      "title": "AI: From Adoption To Advantage",
+      "link": "https://www.ppai.org/media-hub/ai-from-adoption-to-advantage/",
+      "summary": "Artificial intelligence is moving beyond experimentation in the promotional products industry as distributors and suppliers focus on turning adoption into measurable business value. Explore the findings, industry benchmarks and key leadership considerations shaping AI strategies for 2027 below. For additional insights into AI&#8217;s evolving role in the industry, read Alok Bhat&#8217;s Beyond Automation: What&#8217;s Next [&#8230;] The post AI: From Adoption To Advantage appeared first on PPAI ",
+      "date": "2026-11-13T17:44:56+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 4,
+      "is_new": true
+    },
+    {
+      "hash": "31cf71018c51eb9d0f0b",
+      "title": "«Авито»: россияне потратят на новогодние подарки в среднем 11 000 рублей",
+      "link": "https://www.retail.ru/news/avito-rossiyane-potratyat-na-novogodnie-podarki-v-srednem-11-000-rubley-13-noyabrya-2026-284436/",
+      "summary": "",
+      "date": "2026-11-13T17:32:33+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "8eeb66a0b948d714b9f1",
+      "title": "55% родителей стали выбирать новые бренды по совету детей - результаты опроса | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/55_roditeley_stali_vybirat_novye_brendy_po_sovetu_detey_rezultaty_oprosa/",
+      "summary": "Исследование коммуникационного агентства «Дела PR» показало, что дети существенно корректируют покупательское поведение семей: порядка 55% родителей стали приобретать товары брендов, о которых узнали от своих детей, а 17% взрослых отказывались от покупок, если продукт не нравился ребёнку.",
+      "date": "2026-11-13T17:25:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "ef35c408bed557feded7",
+      "title": "На рынок РФ в 2026 году пришли три бренда из стран БРИКС | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/na_rynok_rf_v_2026_godu_prishli_tri_brenda_iz_stran_briks/",
+      "summary": "С начала 2026 года на российский ритейл‑рынок вышли три бренда из стран‑участниц и партнёров БРИКС.",
+      "date": "2026-11-13T16:35:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "6c3cff8566a44c2866f2",
+      "title": "What’s New In Branded Merch?",
+      "link": "https://www.ppai.org/media-hub/whats-new-in-branded-merch/",
+      "summary": "Madison Warran Sales Executive Perfect Promotions PPAI 318936, Standard-Plus Lee’s Summit, Missouri Branded merchandise is designed to grab attention, create lasting connections and provide a tangible reminder of a company or experience. Staying on the cutting edge of what’s new is a great way to keep clients engaged and interested. Giving items that are in style [&#8230;] The post What&#8217;s New In Branded Merch? appeared first on PPAI - Promotional Products Association International .",
+      "date": "2026-11-13T15:37:35+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 6,
+      "is_new": true
+    },
+    {
+      "hash": "1a1c3091303991700778",
+      "title": "Флагманский магазин «Снежной Королевы» в «Европейском» заработал в обновлённой концепции | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/flagmanskiy_magazin_snezhnoy_korolevy_v_evropeyskom_zarabotal_v_obnovlyennoy_kontseptsii/",
+      "summary": "В ноябре 2026 года сеть «Снежная Королева» реализовала этап масштабного обновления розничной сети: бренд разделил пространства под женскую и мужскую линии, закрепив новую концепцию в ключевых локациях.",
+      "date": "2026-11-13T14:55:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "6b83ae83a709a711057a",
+      "title": "Dayly Drops A Banger Diwali Gift Set",
+      "link": "https://thedieline.com/dayly-drops-a-banger-diwali-gift-set/",
+      "summary": "Body care brand Dayly is commemorating Diwali this year with a special gift pack called “Dhamaka,” which is Hindi for “bang,” that includes a bottle of its Vanilla Sponge Cake body wash and wash-and-shave foam, as well as a bottle of its SPF 50 Hot Stuff Protection body sunscreen, plus a set of mystery stickers. The post Dayly Drops A Banger Diwali Gift Set appeared first on DIELINE .",
+      "date": "2026-11-13T14:19:07+00:00",
+      "source": "The Dieline",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 1,
+      "is_new": true
+    },
+    {
+      "hash": "c9ce7a2cf91eb3203dd8",
+      "title": "How to sell Print on Demand on Etsy: A step-by-step guide for 2026",
+      "link": "https://www.printful.com/blog/how-to-sell-printful-products-on-etsy",
+      "summary": "Learn how to sell Print on Demand on Etsy in 2026. Open your shop, connect Printful, add your production partner, and price around Etsy fees.",
+      "date": "2026-11-13T14:10:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "e140d64618a1f54a8d24",
+      "title": "26-27 ноября в Москве пройдет «Катмания.ПРО» - продвинутая программа для коммерческих специалистов производителей и торговых сетей | New Retail",
+      "link": "https://new-retail.ru/novosti/company/26_27_noyabrya_v_moskve_proydet_katmaniya_pro_prodvinutaya_programma_dlya_kommercheskikh_spetsialist/",
+      "summary": "За два дня участники разработают стратегию развития товарной категории и последовательно реализуют ее в бизнес-симуляции на протяжении нескольких виртуальных кварталов, разберут реакцию рынка на свои решения, оценят последствия и скорректируют действия.",
+      "date": "2026-11-13T14:05:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "c710d0100e1687d58281",
+      "title": "9 Threadless alternatives for your merch business in 2026",
+      "link": "https://www.printful.com/blog/threadless-alternatives",
+      "summary": "Compare 9 Threadless alternatives for storefronts, pricing, branding, and artist earnings, and find the right place to sell your designs and grow your brand.",
+      "date": "2026-11-13T13:46:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "6932b9879ade1a9b70b0",
+      "title": "Bonfire alternatives: Where to run your next merch fundraiser or store in 2027",
+      "link": "https://www.printful.com/blog/bonfire-alternatives",
+      "summary": "Compare Bonfire alternatives for nonprofits, schools, teams, and creators - fees, payouts, and fulfillment from Custom Ink to Printful.",
+      "date": "2026-11-13T13:21:00+00:00",
+      "source": "Printful Blog",
+      "category": "print-on-demand",
+      "lang": "en",
+      "score": 2,
       "is_new": true
     }
   ],
@@ -106,9 +394,9 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 5,
+      "relevant": 3,
+      "new": 3,
       "error": ""
     },
     {
@@ -116,9 +404,9 @@
       "url": "https://www.ppai.org/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 3,
+      "relevant": 2,
+      "new": 2,
       "error": ""
     },
     {
@@ -136,9 +424,9 @@
       "url": "https://www.impressionsmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 3,
+      "relevant": 2,
+      "new": 2,
       "error": ""
     },
     {
@@ -176,7 +464,7 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -186,7 +474,7 @@
       "url": "https://www.marketingdive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 4,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -196,7 +484,7 @@
       "url": "https://www.marketingweek.com/feed/",
       "status": "ok",
       "found": 40,
-      "fresh": 0,
+      "fresh": 4,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -206,7 +494,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 0,
+      "fresh": 7,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -216,7 +504,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -226,7 +514,7 @@
       "url": "https://www.adweek.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 6,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -236,7 +524,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 2,
+      "fresh": 10,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -256,7 +544,7 @@
       "url": "https://www.semrush.com/blog/feed/",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -276,7 +564,7 @@
       "url": "https://www.nngroup.com/feed/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -286,7 +574,7 @@
       "url": "https://www.retaildive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 7,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -296,7 +584,7 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 1,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -306,7 +594,7 @@
       "url": "https://blog.hubspot.com/marketing/rss.xml",
       "status": "ok",
       "found": 50,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -316,7 +604,7 @@
       "url": "https://blog.hootsuite.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -326,7 +614,7 @@
       "url": "https://vc.ru/rss",
       "status": "ok",
       "found": 12,
-      "fresh": 5,
+      "fresh": 12,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -336,7 +624,7 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -346,9 +634,9 @@
       "url": "https://www.retail.ru/rss/news/",
       "status": "ok",
       "found": 30,
-      "fresh": 5,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 30,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -356,9 +644,9 @@
       "url": "https://new-retail.ru/rss/",
       "status": "ok",
       "found": 120,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 25,
+      "relevant": 7,
+      "new": 7,
       "error": ""
     },
     {
@@ -366,9 +654,9 @@
       "url": "https://www.sostav.ru/rss",
       "status": "ok",
       "found": 100,
-      "fresh": 7,
-      "relevant": 1,
-      "new": 1,
+      "fresh": 20,
+      "relevant": 5,
+      "new": 5,
       "error": ""
     },
     {
@@ -376,9 +664,9 @@
       "url": "https://thedieline.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 5,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -416,7 +704,7 @@
       "url": "https://cosmeticsbusiness.com/rss",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 7,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -436,7 +724,7 @@
       "url": "https://www.customink.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -446,9 +734,9 @@
       "url": "https://www.creativebloq.com/feeds/all.xml",
       "status": "ok",
       "found": 25,
-      "fresh": 6,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 17,
+      "relevant": 2,
+      "new": 2,
       "error": ""
     },
     {
@@ -456,7 +744,7 @@
       "url": "https://www.dezeen.com/feed/",
       "status": "ok",
       "found": 50,
-      "fresh": 4,
+      "fresh": 10,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -466,7 +754,7 @@
       "url": "https://www.designboom.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 3,
+      "fresh": 10,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -496,7 +784,7 @@
       "url": "https://www.designweek.co.uk/feed/",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -506,9 +794,9 @@
       "url": "https://medium.com/feed/tag/print-design",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 2,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -516,9 +804,9 @@
       "url": "https://medium.com/feed/tag/packaging",
       "status": "ok",
       "found": 10,
-      "fresh": 6,
-      "relevant": 3,
-      "new": 3,
+      "fresh": 10,
+      "relevant": 4,
+      "new": 4,
       "error": ""
     },
     {
@@ -526,7 +814,7 @@
       "url": "https://etapes.com/feed/",
       "status": "ok",
       "found": 20,
-      "fresh": 0,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
