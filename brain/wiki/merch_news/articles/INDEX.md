@@ -1,6 +1,6 @@
 # Индекс GEO-статей: мерч, промо, сувенирка
 
-**Обновлён:** 2026-11-19 · **Всего:** 53
+**Обновлён:** 2026-11-29 · **Всего:** 69
 
 Статьи структурированы под цитирование нейросетями: answer-first абзацы
 40-80 слов, блок «Коротко», заголовки-вопросы, таблицы цифр со ссылками,
@@ -11,6 +11,22 @@ FAQ под поисковые запросы, раздел «Источники�
 
 | Дата | Статья | Источник | Теги |
 |---|---|---|---|
+| 2026-11-29 | [Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике](2026-11-29-mark-formelle-rebrand-multiply-fashion.md) | Advertology | брендинг, ребрендинг, логотип, дизайн-система |
+| 2026-11-25 | [X5 Tech Stand at CodeFest 2026: Expert Hub Format Beats Merch - 30.6% Audience Engagement](2026-11-25-x5-tech-expert-hub-stand.md) | Sostav | мерч, промо, ивенты, employer branding |
+| 2026-11-25 | [PE vs OPP Bag Sealing Tape: 5-Check Selection Framework for Packaging Buyers - Adhesion, Liner, Process, Climate](2026-11-25-pe-vs-opp-bag-sealing-tape-selection.md) | Medium - packaging | упаковка, скотч, pe, opp |
+| 2026-11-25 | [Print-Ready Packaging Artwork: 12 Checks Before Production - Bleed, Traps, Spot Colors, Die-Lines](2026-11-25-packaging-artwork-12-checks.md) | Medium - print-design | упаковка, полиграфия, препресс, чек-лист |
+| 2026-11-25 | [Okkam Creative HR Project 'Important Figure': Modular Figurine Constructor for Employee Milestones](2026-11-25-okkam-hr-figurine-constructor.md) | Advertology - ru-creative (creative) | hr, мерч, корпоративные подарки, геймификация |
+| 2026-11-25 | [Case: 'Nemolchat' Brand for Domestic Violence Support Chat - 5x Growth in Help Requests](2026-11-25-nemolchat-brand-case-domestic-violence.md) | Sostav | брендинг, соцпроекты, нетворкинг, кейс |
+| 2026-11-25 | [Miami DTG Shop Scales Print-on-Demand to 400 Listings/Day with Kornit Atlas Max Plus + GelatoConnect](2026-11-25-miami-dtg-kornit-gelato-scale.md) | ScreenPrinting Magazine | мерч, промо, dtg, print-on-demand |
+| 2026-11-25 | [Liene PixCut S1 vs Cricut StickerPix: D2T2 Dye-Sub Thermal Transfer at 300dpi Beats Cricut on Cut Accuracy](2026-11-25-liene-pixcut-s1-vs-cricut-stickerpix.md) | Creative Bloq | наклейки, стикеры, принтеры, dye-sublimation |
+| 2026-11-25 | [Hybrid Metaverse Invites Brands to Minecraft Christmas Fair Dec 20 - Virtual Pop-Ups, Billboards, Digital Gifts](2026-11-25-hybrid-metaverse-minecraft-christmas-fair.md) | Cossa | маркетинг, метавселенная, minecraft, hybrid metaverse |
+| 2026-11-25 | [EU PFAS Restriction: SEAC Final Opinion (Nov 19, 2026) - What Changes for Paper Food Packaging](2026-11-25-eu-pfas-restriction-paper-packaging.md) | Medium - packaging | упаковка, регуляция, pfas, eu |
+| 2026-11-25 | [Demis Group Launches NeuroRank: AI Brand Visibility Measurement Service Tracking LLM Mentions](2026-11-25-demisa-neurobrand-ai-visibility.md) | Cossa | маркетинг, ai, geo, нейросети |
+| 2026-11-25 | [Demand Architecture: How Brand Awareness Cuts CPL - 2.86x Conversion at 60% Awareness (TikTok x Tracksuit)](2026-11-25-demand-architecture-brand-awareness-cpl.md) | Sostav | маркетинг, брендинг, перформанс, cpl |
+| 2026-11-25 | [Change Order Management with Chinese Factories: 7-Step Process from Version Fix to Batch Confirmation](2026-11-25-change-orders-chinese-factory-process.md) | New Retail | производство, китай, закупки, управление изменениями |
+| 2026-11-20 | [Трамповы тарифы снова в суде: как новые пошлины бьют по закупкам мерча в 2026 году](2026-11-20-trump-tariffs-court-challenges-merch.md) | PPAI Media | мерч, тарифы, закупки, торговля |
+| 2026-11-20 | [PPAI запустил 3 новые профессиональные сообщества: почему дистрибьюторы и поставщики объединяются по ролям](2026-11-20-ppai-expands-communities-initiative.md) | PPAI Media | мерч, промо, PPAI, профессиональные сообщества |
+| 2026-11-20 | [Overture приобрёл Total Merchandise Group: $30 млн выручки и доминирование на UK-рынке](2026-11-20-overture-uk-acquisition-total-merchandise.md) | PPAI Media | мерч, промо, M&A, UK |
 | 2026-11-19 | [ПСБ обновил брендбук: концепция рассвета, 4 ценности и система из 50 градиентов](2026-11-19-psb-rebrand-dawn-concept.md) | Sostav | брендинг, ребрендинг, брендбук, дизайн-система |
 | 2026-11-05 | [SOKOLOV: 14% россиян ждут скидки Чёрной пятницы на новогодние подарки](2026-11-05-sokolov-ny-gifts-research.md) | New Retail | мерч, корпоративные подарки, новогодний сезон, ритейл |
 | 2026-11-05 | [Онлайн vs офлайн: где промо-механики для сопутствующих товаров работают и где убивают маржу](2026-11-05-online-offline-promo-mechanics.md) | New Retail | мерч, омниканальность, промо, ритейл |

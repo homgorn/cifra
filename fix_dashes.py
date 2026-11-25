@@ -1,35 +1,13 @@
 import re
+from pathlib import Path
 
-# Fix 2026-11-14 wiki digest
-with open('brain/wiki/merch_news/digests/2026-11-14.md', 'r', encoding='utf-8') as f:
-    content = f.read()
-
-# Replace all em-dashes in the content
-content = content.replace('\u2014', '-')
-
-with open('brain/wiki/merch_news/digests/2026-11-14.md', 'w', encoding='utf-8') as f:
-    f.write(content)
-
-print("Fixed 2026-11-14 wiki digest")
-
-# Fix 2026-11-13 wiki digest
-with open('brain/wiki/merch_news/digests/2026-11-13.md', 'r', encoding='utf-8') as f:
-    content = f.read()
-
-content = content.replace('\u2014', '-')
-
-with open('brain/wiki/merch_news/digests/2026-11-13.md', 'w', encoding='utf-8') as f:
-    f.write(content)
-
-print("Fixed 2026-11-13 wiki digest")
-
-# Also fix data/news/digest files
-for fname in ['2026-11-13.md', '2026-11-14.md']:
-    with open(f'data/news/digest/{fname}', 'r', encoding='utf-8') as f:
-        content = f.read()
-    content = content.replace('\u2014', '-')
-    with open(f'data/news/digest/{fname}', 'w', encoding='utf-8') as f:
-        f.write(content)
-    print(f"Fixed data/news/digest/{fname}")
-
-print("All done")
+# Fix em/en dashes in all new articles
+for folder in ['brain/wiki/merch_news/articles', 'brain/wiki/merch_news/b2b']:
+    for f in Path(folder).glob('2026-11-25-*.md'):
+        text = f.read_text(encoding='utf-8')
+        # Replace em dash and en dash with hyphen
+        text = text.replace('—', '-')
+        text = text.replace('–', '-')
+        f.write_text(text, encoding='utf-8')
+        print(f'Fixed dashes in {f}')
+print('Done fixing dashes')

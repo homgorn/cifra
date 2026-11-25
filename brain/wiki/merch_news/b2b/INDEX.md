@@ -1,6 +1,6 @@
 # Индекс B2B-новостей
 
-**Обновлён:** 2026-11-19 · **Всего:** 60
+**Обновлён:** 2026-11-29 · **Всего:** 77
 
 Короткие новости (300-600 слов) для закупщиков мерча, промо-менеджеров,
 HR и декораторов. Формат: суть, факты со ссылками, что сделать, ограничения.
@@ -9,6 +9,23 @@ HR и декораторов. Формат: суть, факты со ссылк
 
 | Дата | Новость | Источник | Статус |
 |---|---|---|---|
+| 2026-11-29 | [Mark Formelle перевёл айдентику на ризографию: 150+ магазинов, 6 стран, 2 месяца на внедрение](2026-11-29-mark-formelle-rebrand-b2b.md) | Advertology | draft |
+| 2026-11-25 | [Стенд без мерча на CodeFest: X5 Tech привлекло 30% аудитории экспертным хабом - формат для HR-брендов](2026-11-25-x5-tech-expert-hub-b2b.md) | Sostav | draft |
+| 2026-11-25 | [PE или OPP лента для замыкания пакетов: 5 проверок перед заказом - не спрашивайте «дайте PE 12мм», описывайте применение](2026-11-25-pe-vs-opp-tape-b2b.md) | Medium packaging | draft |
+| 2026-11-25 | [12 проверок препресса упаковки: чек-лист перед отправкой в печать - bleed, трапы, споты, die-line](2026-11-25-packaging-artwork-12-checks-b2b.md) | Medium print-design | draft |
+| 2026-11-25 | [HR-мерч как конструктор: Okkam Creative дал сотрудникам собирать уникальные фигурки за стаж - геймификация признания](2026-11-25-okkam-hr-figurine-b2b.md) | Advertology | draft |
+| 2026-11-25 | [Брендинг соц-проекта «Немолчат»: 5x рост обращений в чат помощи за 14 месяцев - кейс для НКО и госзаказов](2026-11-25-nemolchat-brand-b2b.md) | Sostav | draft |
+| 2026-11-25 | [Как сократить команду листингов POD в 6 раз: кейс Imperial Custom Apparel (Miami) - Kornit Atlas Max Plus + GelatoConnect](2026-11-25-miami-dtg-kornit-gelato-b2b.md) | ScreenPrinting Magazine | draft |
+| 2026-11-25 | [Liene PixCut S1 vs Cricut StickerPix: D2T2 dye-sub + ламинация in-line - альтернатива без vendor lock-in для малого бизнеса по стикерам](2026-11-25-liene-pixcut-s1-b2b.md) | Creative Bloq | draft |
+| 2026-11-25 | [Новогодняя ярмарка брендов в Minecraft 20 декабря - виртуальные поп-апы, цифровой мерч, QR-мост в офлайн](2026-11-25-hybrid-metaverse-minecraft-b2b.md) | Cossa | draft |
+| 2026-11-25 | [ЕС ужесточает PFAS в фуд-упаковке: три параллельных режима - PPWR, REACH entry 79, грядущее универсальное ограничение](2026-11-25-eu-pfas-restriction-b2b.md) | Medium packaging | draft |
+| 2026-11-25 | [Demis Group запустила NeuroRank - сервис замера видимости бренда в ответах ИИ (GEO-аналитика). Что проверить сейчас](2026-11-25-demisa-neurobrand-b2b.md) | Cossa | draft |
+| 2026-11-25 | [Почему перформанс не масштабируется без бренда: TikTok x Tracksuit - при 60% awareness конверсия в 2,86x выше](2026-11-25-demand-architecture-b2b.md) | Sostav | draft |
+| 2026-11-25 | [Как не потерять партию при правках с китайской фабрикой: 7-этапный процесс Change Order от UGL Consulting](2026-11-25-change-orders-china-b2b.md) | New Retail | draft |
+| 2026-11-20 | [Трамповы тарифы снова в суде: закладывайте 10-15% буфер в смету на мерч Q4 2026](2026-11-20-trump-tariffs-b2b.md) | PPAI Media | draft |
+| 2026-11-20 | [PPAI запустил 3 профессиональных клуба по ролям: модель для внутреннего обмена опытом в типографии](2026-11-20-ppai-communities-b2b.md) | PPAI Media | draft |
+| 2026-11-20 | [Overture купил UK-дистрибьютора за $30 млн: что это значит для закупки мерча в международных компаниях](2026-11-20-overture-uk-acquisition-b2b.md) | PPAI Media | draft |
+| 2026-11-20 | [Ветеран декорирования Джеймс Ортолани перешёл в First Edition: сигнал роста DTF-рынка и кадровой гонки](2026-11-20-james-ortolani-first-edition-b2b.md) | Impressions Magazine | draft |
 | 2026-11-19 | [ПСБ запустил брендбук с промптами для ИИ: 50 градиентов, свой шрифт и 4 под-бренда](2026-11-19-psb-rebrand-b2b.md) | Sostav | draft |
 | 2026-11-05 | [PPAI PromoWire: Koozie Group запустил MCP-коннектор Kai Link, InkIQ интегрировал S&S ZeroTouch, SEDDI открыл API](2026-11-05-promowire-industry-roundup.md) | PPAI | draft |
 | 2026-11-05 | [Matt Marcotte и Jared: AI как клапан разгрузки для принтшопов - сепарации за 90 сек, vibe coding своих инструментов](2026-11-05-marcotte-ai-print-shops.md) | ScreenPrinting.com | draft |

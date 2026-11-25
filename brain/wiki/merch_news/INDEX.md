@@ -21,18 +21,18 @@ brain/wiki/merch_news/
 
 | Что | Сколько |
 |---|---|
-| GEO-статей | 53 |
-| B2B-новостей | 60 |
-| Дайджестов | 29 |
+| GEO-статей | 69 |
+| B2B-новостей | 77 |
+| Дайджестов | 34 |
 | Лент в реестре | 47 |
 
 ## Последние GEO-статьи
 
-- 2026-11-19 · ПСБ обновил брендбук: концепция рассвета, 4 ценности и система из 50 градиентов (Sostav)
-- 2026-11-05 · SOKOLOV: 14% россиян ждут скидки Чёрной пятницы на новогодние подарки (New Retail)
-- 2026-11-05 · Онлайн vs офлайн: где промо-механики для сопутствующих товаров работают и где убивают маржу (New Retail)
-- 2026-11-05 · Automate & Elevate 2026: три AI-панели для декораторов 12 ноября (Screen Printing Magazine)
-- 2026-11-01 · Зендаия и надувные шумелки BamBams: как простой мерч за 25 лет получил миллионы показов (PPAI Media)
+- 2026-11-29 · Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике (Advertology)
+- 2026-11-25 · X5 Tech Stand at CodeFest 2026: Expert Hub Format Beats Merch - 30.6% Audience Engagement (Sostav)
+- 2026-11-25 · PE vs OPP Bag Sealing Tape: 5-Check Selection Framework for Packaging Buyers - Adhesion, Liner, Process, Climate (Medium - packaging)
+- 2026-11-25 · Print-Ready Packaging Artwork: 12 Checks Before Production - Bleed, Traps, Spot Colors, Die-Lines (Medium - print-design)
+- 2026-11-25 · Okkam Creative HR Project 'Important Figure': Modular Figurine Constructor for Employee Milestones (Advertology - ru-creative (creative))
 
 ## Как это работает
 
