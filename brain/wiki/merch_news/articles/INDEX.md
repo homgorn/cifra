@@ -1,6 +1,6 @@
 # Индекс GEO-статей: мерч, промо, сувенирка
 
-**Обновлён:** 2026-11-29 · **Всего:** 69
+**Обновлён:** 2026-11-29 · **Всего:** 83
 
 Статьи структурированы под цитирование нейросетями: answer-first абзацы
 40-80 слов, блок «Коротко», заголовки-вопросы, таблицы цифр со ссылками,
@@ -12,6 +12,20 @@ FAQ под поисковые запросы, раздел «Источники�
 | Дата | Статья | Источник | Теги |
 |---|---|---|---|
 | 2026-11-29 | [Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике](2026-11-29-mark-formelle-rebrand-multiply-fashion.md) | Advertology | брендинг, ребрендинг, логотип, дизайн-система |
+| 2026-11-26 | [Россияне ждут от общепита конкретных действий с упаковкой, а не эко-отчётов, исследование E+ Change & Better by Okkam](2026-11-26-restaurant-packaging-consumer-research-eco-actions.md) | Retail.ru News | общепит, упаковка, устойчивое-развитие, эко-тренды |
+| 2026-11-26 | [Print-ready упаковка: 12 обязательных проверок перед передачей в производство, чек-лист от GraphicDigits](2026-11-26-print-ready-packaging-artwork-12-checks.md) | Medium, print-design (GraphicDigits) | упаковка, пре-пресс, дайлайн, пре-пресс |
+| 2026-11-26 | [Otvetdesign × Farforite × ресторан «Блок»: процесс коллаборации по фарфору , архитектурные орнаменты северного модерна в современной эстетике](2026-11-26-otvetdesign-porcelain-collaboration-process.md) | Advertology, ru-creative (design) | коллаборация, фарфор, дизайн, otvetdesign |
+| 2026-11-26 | [Okkam HR-платформа «Важная фигура»: сотрудники собирают фигурку из конструктора, механика engagement от R&D+HR](2026-11-26-okkam-hr-important-figure-platform.md) | Advertology, ru-creative (creative) | hr, engagement, okkam, геймификация |
+| 2026-11-26 | [Miami DTG-мастерская масштабирует POD на Kornit Atlas Max Plus + GelatoConnect: 300-400 листингов в день командой из 3 человек](2026-11-26-miami-dtg-kornit-gelato-pod-scale.md) | ScreenPrinting Magazine | поди, dtg, автоматизация, корнит |
+| 2026-11-26 | [Бизнес-модель membership-мастерской скринпринтинга: Their Space (Феникс, Аризона), $50/мес за 9 часов, разделение DIY и коммерции, масштабирование до 14k sq ft](2026-11-26-membership-screen-print-studio-business-model.md) | ScreenPrinting.com News (Shirt Show Episode 337) | скринпринтинг, membership-модель, makerspace, бизнес-модель |
+| 2026-11-26 | [«Лента PRO» выявила тренды офисных закупок за 9 месяцев 2026: кофе 80% горячих напитков, порционная еда +75%, онлайн-чек в 2.6 раза выше](2026-11-26-lenta-pro-office-procurement-trends.md) | New Retail | b2b, офисные-закупки, lenta-pro, корпоративные-клиенты |
+| 2026-11-26 | [Hybrid Metaverse запускает новогоднюю ярмарку брендов в Minecraft: 15 млн MAU, 5 мин сессии, порталы в миры брендов](2026-11-26-hybrid-metaverse-minecraft-new-year-fair.md) | Cossa | метавселенные, minecraft, гейминг-маркетинг, активации |
+| 2026-11-26 | [Горячее тиснение фольей: 14 типовых дефектов и как их избежать, чек-лист от завода жестких коробок](2026-11-26-hot-foil-stamping-troubleshooting-guide.md) | Medium, packaging (Topvisio Packaging) | упаковка, тиснение, фольга, пре-пресс |
+| 2026-11-26 | [HIGHLIGHT MEDIA: методика разработки брендбука на базе существующего логотипа, расширение символики с сохранением узнаваемости](2026-11-26-highlight-media-brandbook-methodology.md) | Advertology, ru-creative (design) | брендинг, брендбук, логотип, highlight-media |
+| 2026-11-26 | [Как бренды играли на ожидании GTA 6: 6 механик активации для игровых релизов , от мем-форматов до коллекционных подарков](2026-11-26-gta-6-brand-activations-six-mechanics.md) | Sostav | гейминг-маркетинг, активации, gta-6, коллаборации |
+| 2026-11-26 | [Demis Group запустила NeuroRank , сервис замера видимости бренда в ответах ИИ: как работает методика и зачем это бизнесу](2026-11-26-dem-group-neurorank-ai-visibility.md) | Cossa | гео, ai-поиск, видимость-бренда, нейросети |
+| 2026-11-26 | [Как согласовывать изменения заказа с китайской фабрикой: процесс change management от UGL Consulting](2026-11-26-change-management-chinese-factory-process.md) | New Retail | китай, производство, закупки, change-management |
+| 2026-11-26 | [Биоразлагаемый пластик в Индии: нулевые сертификаты CPCB и как не потерять инвестиции, гайд по комплаенсу](2026-11-26-biodegradable-plastic-india-cpcb-certification.md) | Medium, packaging (Real Enviro Solutions Pvt. Ltd.) | упаковка, биоразлагаемый-пластик, индия, сертификация |
 | 2026-11-25 | [X5 Tech Stand at CodeFest 2026: Expert Hub Format Beats Merch - 30.6% Audience Engagement](2026-11-25-x5-tech-expert-hub-stand.md) | Sostav | мерч, промо, ивенты, employer branding |
 | 2026-11-25 | [PE vs OPP Bag Sealing Tape: 5-Check Selection Framework for Packaging Buyers - Adhesion, Liner, Process, Climate](2026-11-25-pe-vs-opp-bag-sealing-tape-selection.md) | Medium - packaging | упаковка, скотч, pe, opp |
 | 2026-11-25 | [Print-Ready Packaging Artwork: 12 Checks Before Production - Bleed, Traps, Spot Colors, Die-Lines](2026-11-25-packaging-artwork-12-checks.md) | Medium - print-design | упаковка, полиграфия, препресс, чек-лист |

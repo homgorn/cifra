@@ -21,18 +21,18 @@ brain/wiki/merch_news/
 
 | Что | Сколько |
 |---|---|
-| GEO-статей | 69 |
-| B2B-новостей | 77 |
-| Дайджестов | 34 |
+| GEO-статей | 83 |
+| B2B-новостей | 91 |
+| Дайджестов | 35 |
 | Лент в реестре | 47 |
 
 ## Последние GEO-статьи
 
 - 2026-11-29 · Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике (Advertology)
-- 2026-11-25 · X5 Tech Stand at CodeFest 2026: Expert Hub Format Beats Merch - 30.6% Audience Engagement (Sostav)
-- 2026-11-25 · PE vs OPP Bag Sealing Tape: 5-Check Selection Framework for Packaging Buyers - Adhesion, Liner, Process, Climate (Medium - packaging)
-- 2026-11-25 · Print-Ready Packaging Artwork: 12 Checks Before Production - Bleed, Traps, Spot Colors, Die-Lines (Medium - print-design)
-- 2026-11-25 · Okkam Creative HR Project 'Important Figure': Modular Figurine Constructor for Employee Milestones (Advertology - ru-creative (creative))
+- 2026-11-26 · Россияне ждут от общепита конкретных действий с упаковкой, а не эко-отчётов, исследование E+ Change & Better by Okkam (Retail.ru News)
+- 2026-11-26 · Print-ready упаковка: 12 обязательных проверок перед передачей в производство, чек-лист от GraphicDigits (Medium, print-design (GraphicDigits))
+- 2026-11-26 · Otvetdesign × Farforite × ресторан «Блок»: процесс коллаборации по фарфору , архитектурные орнаменты северного модерна в современной эстетике (Advertology, ru-creative (design))
+- 2026-11-26 · Okkam HR-платформа «Важная фигура»: сотрудники собирают фигурку из конструктора, механика engagement от R&D+HR (Advertology, ru-creative (creative))
 
 ## Как это работает
 

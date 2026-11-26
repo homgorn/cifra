@@ -1,6 +1,6 @@
 # Индекс B2B-новостей
 
-**Обновлён:** 2026-11-29 · **Всего:** 77
+**Обновлён:** 2026-11-29 · **Всего:** 91
 
 Короткие новости (300-600 слов) для закупщиков мерча, промо-менеджеров,
 HR и декораторов. Формат: суть, факты со ссылками, что сделать, ограничения.
@@ -10,6 +10,20 @@ HR и декораторов. Формат: суть, факты со ссылк
 | Дата | Новость | Источник | Статус |
 |---|---|---|---|
 | 2026-11-29 | [Mark Formelle перевёл айдентику на ризографию: 150+ магазинов, 6 стран, 2 месяца на внедрение](2026-11-29-mark-formelle-rebrand-b2b.md) | Advertology | draft |
+| 2026-11-26 | [Россияне ждут от общепита действий с упаковкой, а не эко-отчётов: исследование E+ Change & Okkam](2026-11-26-restaurant-packaging-consumer-research-eco-actions-b2b.md) | Retail.ru News | draft |
+| 2026-11-26 | [Print-ready упаковка: 12 обязательных проверок перед передачей в производство, чек-лист для заказчиков и дизайнеров](2026-11-26-print-ready-packaging-artwork-12-checks-b2b.md) | Medium, GraphicDigits | draft |
+| 2026-11-26 | [Otvetdesign × Farforite × ресторан «Блок»: коллаборация по фарфору, модель «триада» для премиального мерча](2026-11-26-otvetdesign-porcelain-collaboration-process-b2b.md) | Advertology, ru-creative (design) | draft |
+| 2026-11-26 | [Okkam HR-платформа «Важная фигура»: сотрудники собирают фигурку из конструктора, механика engagement вместо грамот и сувенирки](2026-11-26-okkam-hr-important-figure-platform-b2b.md) | Advertology, ru-creative (creative) | draft |
+| 2026-11-26 | [Miami DTG-мастерская масштабирует POD: 300-400 листингов в день командой из 3 человек на Kornit + GelatoConnect](2026-11-26-miami-dtg-kornit-gelato-pod-scale-b2b.md) | ScreenPrinting Magazine | draft |
+| 2026-11-26 | [Бизнес-модель membership-мастерской скринпринтинга: Their Space (Феникс), $50/мес за 9 часов, разделение DIY и коммерции, 14k sq ft](2026-11-26-membership-screen-print-studio-business-model-b2b.md) | ScreenPrinting.com, Shirt Show Ep. 337 | draft |
+| 2026-11-26 | [«Лента PRO» выявила тренды офисных закупок: кофе 80% горячих напитков, порционная еда +75%, онлайн-чек в 2.6 раза выше](2026-11-26-lenta-pro-office-procurement-trends-b2b.md) | New Retail | draft |
+| 2026-11-26 | [Hybrid Metaverse запускает новогоднюю ярмарку брендов в Minecraft: 15 млн MAU в РФ, 5 мин сессии, порталы в миры брендов](2026-11-26-hybrid-metaverse-minecraft-new-year-fair-b2b.md) | Cossa | draft |
+| 2026-11-26 | [Горячее тиснение фольей: 14 типовых дефектов и как их избежать, чек-лист для пре-пресс и приёмки](2026-11-26-hot-foil-stamping-troubleshooting-guide-b2b.md) | Medium, Topvisio Packaging | draft |
+| 2026-11-26 | [HIGHLIGHT MEDIA: методика брендбука на базе существующего логотипа , система без редизайна знака](2026-11-26-highlight-media-brandbook-methodology-b2b.md) | Advertology, ru-creative (design) | draft |
+| 2026-11-26 | [Как бренды играли на ожидании GTA 6: 6 механик активации для любого поп-культурного события](2026-11-26-gta-6-brand-activations-six-mechanics-b2b.md) | Sostav | draft |
+| 2026-11-26 | [Demis Group запустила NeuroRank , сервис замера видимости бренда в ответах ИИ: как войти в шорт-лист нейросетей](2026-11-26-dem-group-neurorank-ai-visibility-b2b.md) | Cossa | draft |
+| 2026-11-26 | [Как согласовывать изменения заказа с китайской фабрикой: 6-шаговый процесс от UGL Consulting](2026-11-26-change-management-chinese-factory-process-b2b.md) | New Retail | draft |
+| 2026-11-26 | [Биоразлагаемый пластик в Индии: 0 сертификатов CPCB у производителей , как не сжечь инвестиции на комплаенсе](2026-11-26-biodegradable-plastic-india-cpcb-certification-b2b.md) | Medium, Real Enviro Solutions | draft |
 | 2026-11-25 | [Стенд без мерча на CodeFest: X5 Tech привлекло 30% аудитории экспертным хабом - формат для HR-брендов](2026-11-25-x5-tech-expert-hub-b2b.md) | Sostav | draft |
 | 2026-11-25 | [PE или OPP лента для замыкания пакетов: 5 проверок перед заказом - не спрашивайте «дайте PE 12мм», описывайте применение](2026-11-25-pe-vs-opp-tape-b2b.md) | Medium packaging | draft |
 | 2026-11-25 | [12 проверок препресса упаковки: чек-лист перед отправкой в печать - bleed, трапы, споты, die-line](2026-11-25-packaging-artwork-12-checks-b2b.md) | Medium print-design | draft |
