@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "plots": [
+    {
+      "url": "https://www.ppai.org/media-hub/under-new-leadership-pcna-is-embracing-change/",
+      "source": "PPAI",
+      "date": "2026-11-24",
+      "gist": "PCNA под новым руководством меняет стратегию и операционную модель крупнейшего дистрибьютора промо-товаров в США",
+      "has_mechanism": false,
+      "score": 10
+    },
+    {
+      "url": "https://screenprintingmag.com/miami-dtg-shop-scales-print-on-demand-with-kornit-atlas-max-plus-gelatoconnect/",
+      "source": "ScreenPrinting Magazine",
+      "date": "2026-11-25",
+      "gist": "Магазин в Майами масштабирует POD до 300-400 листингов в день на трёх людях через Kornit Atlas Max Plus + GelatoConnect",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.advertology.ru/article160299.htm",
+      "source": "Advertology — ru-creative",
+      "date": "2026-11-25",
+      "gist": "Точка Банк установил в Хлебозаводе брендированный шлагбаум, который никогда не опускается — метафора открытых возможностей для бизнеса",
+      "has_mechanism": true,
+      "score": 6
+    }
+  ]
+}
