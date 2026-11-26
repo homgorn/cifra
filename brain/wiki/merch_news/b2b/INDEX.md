@@ -1,6 +1,6 @@
 # Индекс B2B-новостей
 
-**Обновлён:** 2026-11-29 · **Всего:** 91
+**Обновлён:** 2026-11-29 · **Всего:** 130
 
 Короткие новости (300-600 слов) для закупщиков мерча, промо-менеджеров,
 HR и декораторов. Формат: суть, факты со ссылками, что сделать, ограничения.
@@ -10,20 +10,59 @@ HR и декораторов. Формат: суть, факты со ссылк
 | Дата | Новость | Источник | Статус |
 |---|---|---|---|
 | 2026-11-29 | [Mark Formelle перевёл айдентику на ризографию: 150+ магазинов, 6 стран, 2 месяца на внедрение](2026-11-29-mark-formelle-rebrand-b2b.md) | Advertology | draft |
-| 2026-11-26 | [Россияне ждут от общепита действий с упаковкой, а не эко-отчётов: исследование E+ Change & Okkam](2026-11-26-restaurant-packaging-consumer-research-eco-actions-b2b.md) | Retail.ru News | draft |
-| 2026-11-26 | [Print-ready упаковка: 12 обязательных проверок перед передачей в производство, чек-лист для заказчиков и дизайнеров](2026-11-26-print-ready-packaging-artwork-12-checks-b2b.md) | Medium, GraphicDigits | draft |
-| 2026-11-26 | [Otvetdesign × Farforite × ресторан «Блок»: коллаборация по фарфору, модель «триада» для премиального мерча](2026-11-26-otvetdesign-porcelain-collaboration-process-b2b.md) | Advertology, ru-creative (design) | draft |
-| 2026-11-26 | [Okkam HR-платформа «Важная фигура»: сотрудники собирают фигурку из конструктора, механика engagement вместо грамот и сувенирки](2026-11-26-okkam-hr-important-figure-platform-b2b.md) | Advertology, ru-creative (creative) | draft |
-| 2026-11-26 | [Miami DTG-мастерская масштабирует POD: 300-400 листингов в день командой из 3 человек на Kornit + GelatoConnect](2026-11-26-miami-dtg-kornit-gelato-pod-scale-b2b.md) | ScreenPrinting Magazine | draft |
-| 2026-11-26 | [Бизнес-модель membership-мастерской скринпринтинга: Their Space (Феникс), $50/мес за 9 часов, разделение DIY и коммерции, 14k sq ft](2026-11-26-membership-screen-print-studio-business-model-b2b.md) | ScreenPrinting.com, Shirt Show Ep. 337 | draft |
-| 2026-11-26 | [«Лента PRO» выявила тренды офисных закупок: кофе 80% горячих напитков, порционная еда +75%, онлайн-чек в 2.6 раза выше](2026-11-26-lenta-pro-office-procurement-trends-b2b.md) | New Retail | draft |
-| 2026-11-26 | [Hybrid Metaverse запускает новогоднюю ярмарку брендов в Minecraft: 15 млн MAU в РФ, 5 мин сессии, порталы в миры брендов](2026-11-26-hybrid-metaverse-minecraft-new-year-fair-b2b.md) | Cossa | draft |
-| 2026-11-26 | [Горячее тиснение фольей: 14 типовых дефектов и как их избежать, чек-лист для пре-пресс и приёмки](2026-11-26-hot-foil-stamping-troubleshooting-guide-b2b.md) | Medium, Topvisio Packaging | draft |
-| 2026-11-26 | [HIGHLIGHT MEDIA: методика брендбука на базе существующего логотипа , система без редизайна знака](2026-11-26-highlight-media-brandbook-methodology-b2b.md) | Advertology, ru-creative (design) | draft |
-| 2026-11-26 | [Как бренды играли на ожидании GTA 6: 6 механик активации для любого поп-культурного события](2026-11-26-gta-6-brand-activations-six-mechanics-b2b.md) | Sostav | draft |
-| 2026-11-26 | [Demis Group запустила NeuroRank , сервис замера видимости бренда в ответах ИИ: как войти в шорт-лист нейросетей](2026-11-26-dem-group-neurorank-ai-visibility-b2b.md) | Cossa | draft |
-| 2026-11-26 | [Как согласовывать изменения заказа с китайской фабрикой: 6-шаговый процесс от UGL Consulting](2026-11-26-change-management-chinese-factory-process-b2b.md) | New Retail | draft |
-| 2026-11-26 | [Биоразлагаемый пластик в Индии: 0 сертификатов CPCB у производителей , как не сжечь инвестиции на комплаенсе](2026-11-26-biodegradable-plastic-india-cpcb-certification-b2b.md) | Medium, Real Enviro Solutions | draft |
+| 2026-11-26 | [2026-11-26-tochka-bank-shlangbaum-khlebzavod-b2b](2026-11-26-tochka-bank-shlangbaum-khlebzavod-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-swag-holiday-gifts-b2b](2026-11-26-swag-holiday-gifts-b2b.md) | нет | нет |
+| 2026-11-26 | [Подмосковье возврат 50 процентов НДФЛ с новых сотрудников креативных индустрий 7.8 млн руб год при ФОТ 10 млн](2026-11-26-sostav-podmoskovie-creative-support-b2b.md) | sostav.ru | draft |
+| 2026-11-26 | [Мельников emg вовлечение не цель а способ к результату мерч в механике 3-5x конверсия](2026-11-26-sostav-melnikov-interview-b2b.md) | sostav.ru | draft |
+| 2026-11-26 | [2026-11-26-sostav-influencer-growth-b2b](2026-11-26-sostav-influencer-growth-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-sonect-gg-rebrand-case-b2b](2026-11-26-sonect-gg-rebrand-case-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-sej-google-core-update-b2b](2026-11-26-sej-google-core-update-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-retail-ru-packaging-consumer-research-b2b](2026-11-26-retail-ru-packaging-consumer-research-b2b.md) | нет | нет |
+| 2026-11-26 | [Новогодние корпоративы 2026: 33 процента пойдут, 48 процентов купят подарки, чек 1500-3000 руб, план закупок](2026-11-26-retail-corporate-party-gifts-b2b.md) | retail.ru | draft |
+| 2026-11-26 | [2026-11-26-restaurant-packaging-consumer-research-eco-actions-b2b](2026-11-26-restaurant-packaging-consumer-research-eco-actions-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-q-tees-promotional-towels-b2b](2026-11-26-q-tees-promotional-towels-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-printful-brand-naming-b2b](2026-11-26-printful-brand-naming-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-print-ready-packaging-artwork-12-checks-b2b](2026-11-26-print-ready-packaging-artwork-12-checks-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-print-ready-packaging-12-checks-b2b](2026-11-26-print-ready-packaging-12-checks-b2b.md) | нет | нет |
+| 2026-11-26 | [PromoWire 11/19-11/23 еженедельный дайджест PPAI за 5 минут M&A тарифы декор-технологии](2026-11-26-ppai-promowire-b2b.md) | ppai.org | draft |
+| 2026-11-26 | [2026-11-26-ppai-pcna-expo-2027-b2b](2026-11-26-ppai-pcna-expo-2027-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-pcna-change-management-b2b](2026-11-26-pcna-change-management-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-packaging-epr-australia-b2b](2026-11-26-packaging-epr-australia-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-otvetdesign-porcelain-collaboration-process-b2b](2026-11-26-otvetdesign-porcelain-collaboration-process-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-otvetdesign-porcelain-collaboration-b2b](2026-11-26-otvetdesign-porcelain-collaboration-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-okkam-hr-important-figure-platform-b2b](2026-11-26-okkam-hr-important-figure-platform-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-next-level-apparel-graffiti-collab-b2b](2026-11-26-next-level-apparel-graffiti-collab-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-new-retail-lamoda-popup-grate-b2b](2026-11-26-new-retail-lamoda-popup-grate-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-new-retail-eggsellent-b2b](2026-11-26-new-retail-eggsellent-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-new-retail-dixy-stm-growth-b2b](2026-11-26-new-retail-dixy-stm-growth-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-new-retail-avito-auto-b2b](2026-11-26-new-retail-avito-auto-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-miami-dtg-kornit-gelatoconnect-b2b](2026-11-26-miami-dtg-kornit-gelatoconnect-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-miami-dtg-kornit-gelato-pod-scale-b2b](2026-11-26-miami-dtg-kornit-gelato-pod-scale-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-membership-screen-print-studio-business-model-b2b](2026-11-26-membership-screen-print-studio-business-model-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-membership-screen-print-studio-b2b](2026-11-26-membership-screen-print-studio-b2b.md) | нет | нет |
+| 2026-11-26 | [Выбор поставщика упаковочно-печатного оборудования TCO за 5 лет вместо цены станка](2026-11-26-medium-packaging-machine-supplier-b2b.md) | medium.com | draft |
+| 2026-11-26 | [2026-11-26-medium-metallized-paper-b2b](2026-11-26-medium-metallized-paper-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-medium-melbourne-freight-dairy-b2b](2026-11-26-medium-melbourne-freight-dairy-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-medium-large-rigid-box-uk-b2b](2026-11-26-medium-large-rigid-box-uk-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-medium-hair-extension-bags-b2b](2026-11-26-medium-hair-extension-bags-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-lenta-pro-office-procurement-trends-b2b](2026-11-26-lenta-pro-office-procurement-trends-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-hybrid-metaverse-minecraft-new-year-fair-b2b](2026-11-26-hybrid-metaverse-minecraft-new-year-fair-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-hot-foil-stamping-troubleshooting-guide-b2b](2026-11-26-hot-foil-stamping-troubleshooting-guide-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-hot-foil-stamping-troubleshooting-b2b](2026-11-26-hot-foil-stamping-troubleshooting-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-highlight-media-brandbook-methodology-b2b](2026-11-26-highlight-media-brandbook-methodology-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-gta-6-brand-activations-six-mechanics-b2b](2026-11-26-gta-6-brand-activations-six-mechanics-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-denmark-pfas-ban-b2b](2026-11-26-denmark-pfas-ban-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-dem-group-neurorank-ai-visibility-b2b](2026-11-26-dem-group-neurorank-ai-visibility-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-custom-ink-holiday-gift-guide-b2b](2026-11-26-custom-ink-holiday-gift-guide-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-cotton-heritage-vp-sales-b2b](2026-11-26-cotton-heritage-vp-sales-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-cossa-hybrid-metaverse-minecraft-b2b](2026-11-26-cossa-hybrid-metaverse-minecraft-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-cossa-ai-reputation-geo-b2b](2026-11-26-cossa-ai-reputation-geo-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-change-management-chinese-factory-process-b2b](2026-11-26-change-management-chinese-factory-process-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-change-management-chinese-factory-b2b](2026-11-26-change-management-chinese-factory-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-biodegradable-plastic-india-cpcb-certification-b2b](2026-11-26-biodegradable-plastic-india-cpcb-certification-b2b.md) | нет | нет |
+| 2026-11-26 | [2026-11-26-biodegradable-plastic-india-cpcb-b2b](2026-11-26-biodegradable-plastic-india-cpcb-b2b.md) | нет | нет |
+| 2026-11-26 | [\"Ред Медиа» завоевала 7 наград премии «МедиаБренд» (5 первых мест) - кейс эффективного промо-контента для телевидения](2026-11-26-advertology-red-media-awards-b2b.md) | advertology.ru | draft |
+| 2026-11-26 | [2026-11-26-advertology-lmc-agency-b2b](2026-11-26-advertology-lmc-agency-b2b.md) | нет | нет |
 | 2026-11-25 | [Стенд без мерча на CodeFest: X5 Tech привлекло 30% аудитории экспертным хабом - формат для HR-брендов](2026-11-25-x5-tech-expert-hub-b2b.md) | Sostav | draft |
 | 2026-11-25 | [PE или OPP лента для замыкания пакетов: 5 проверок перед заказом - не спрашивайте «дайте PE 12мм», описывайте применение](2026-11-25-pe-vs-opp-tape-b2b.md) | Medium packaging | draft |
 | 2026-11-25 | [12 проверок препресса упаковки: чек-лист перед отправкой в печать - bleed, трапы, споты, die-line](2026-11-25-packaging-artwork-12-checks-b2b.md) | Medium print-design | draft |

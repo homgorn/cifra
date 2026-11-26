@@ -1,6 +1,6 @@
 # Индекс GEO-статей: мерч, промо, сувенирка
 
-**Обновлён:** 2026-11-29 · **Всего:** 83
+**Обновлён:** 2026-11-29 · **Всего:** 87
 
 Статьи структурированы под цитирование нейросетями: answer-first абзацы
 40-80 слов, блок «Коротко», заголовки-вопросы, таблицы цифр со ссылками,
@@ -12,10 +12,14 @@ FAQ под поисковые запросы, раздел «Источники�
 | Дата | Статья | Источник | Теги |
 |---|---|---|---|
 | 2026-11-29 | [Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике](2026-11-29-mark-formelle-rebrand-multiply-fashion.md) | Advertology | брендинг, ребрендинг, логотип, дизайн-система |
+| 2026-11-26 | [Точка Банк и агентство Восход установили в Хлебозаводе шлагбаум, который никогда не опускается: механика креативной активации для B2B](2026-11-26-tochka-bank-shlangbaum-khlebzavod.md) | Advertology | креатив, активация, outdoor, b2b-маркетинг |
+| 2026-11-26 | [Агентство GG переработало ex-Teleperformance в Sonect: методология ребрендинга с сохранением доли рынка через архетип Мудрец+Маг и генеративную айдентику на букве S](2026-11-26-sonect-gg-rebrand-case.md) | Sostav | ребрендинг, брендинг, кейс, gg |
 | 2026-11-26 | [Россияне ждут от общепита конкретных действий с упаковкой, а не эко-отчётов, исследование E+ Change & Better by Okkam](2026-11-26-restaurant-packaging-consumer-research-eco-actions.md) | Retail.ru News | общепит, упаковка, устойчивое-развитие, эко-тренды |
 | 2026-11-26 | [Print-ready упаковка: 12 обязательных проверок перед передачей в производство, чек-лист от GraphicDigits](2026-11-26-print-ready-packaging-artwork-12-checks.md) | Medium, print-design (GraphicDigits) | упаковка, пре-пресс, дайлайн, пре-пресс |
+| 2026-11-26 | [PCNA под новым CEO Джошем Митилио: фокус на 3 приорити вместо 30, снижение фрикшена в заказах и ставка на agentic search - методология трансформации крупнейшего поставщика промо-индустрии](2026-11-26-pcna-change-management.md) | PPAI Media | промо-индустрия, pcna, change-management, b2b |
 | 2026-11-26 | [Otvetdesign × Farforite × ресторан «Блок»: процесс коллаборации по фарфору , архитектурные орнаменты северного модерна в современной эстетике](2026-11-26-otvetdesign-porcelain-collaboration-process.md) | Advertology, ru-creative (design) | коллаборация, фарфор, дизайн, otvetdesign |
 | 2026-11-26 | [Okkam HR-платформа «Важная фигура»: сотрудники собирают фигурку из конструктора, механика engagement от R&D+HR](2026-11-26-okkam-hr-important-figure-platform.md) | Advertology, ru-creative (creative) | hr, engagement, okkam, геймификация |
+| 2026-11-26 | [Miami DTG-мастерская Imperial Custom Apparel масштабировала POD на Kornit Atlas Max Plus и GelatoConnect: 300-400 листингов в день командой из 3 человек](2026-11-26-miami-dtg-kornit-gelatoconnect.md) | Screen Printing Magazine | поди, dtg, kornit, gelato |
 | 2026-11-26 | [Miami DTG-мастерская масштабирует POD на Kornit Atlas Max Plus + GelatoConnect: 300-400 листингов в день командой из 3 человек](2026-11-26-miami-dtg-kornit-gelato-pod-scale.md) | ScreenPrinting Magazine | поди, dtg, автоматизация, корнит |
 | 2026-11-26 | [Бизнес-модель membership-мастерской скринпринтинга: Their Space (Феникс, Аризона), $50/мес за 9 часов, разделение DIY и коммерции, масштабирование до 14k sq ft](2026-11-26-membership-screen-print-studio-business-model.md) | ScreenPrinting.com News (Shirt Show Episode 337) | скринпринтинг, membership-модель, makerspace, бизнес-модель |
 | 2026-11-26 | [«Лента PRO» выявила тренды офисных закупок за 9 месяцев 2026: кофе 80% горячих напитков, порционная еда +75%, онлайн-чек в 2.6 раза выше](2026-11-26-lenta-pro-office-procurement-trends.md) | New Retail | b2b, офисные-закупки, lenta-pro, корпоративные-клиенты |

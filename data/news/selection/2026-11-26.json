@@ -2,114 +2,34 @@
   "date": "2026-11-26",
   "plots": [
     {
+      "url": "https://www.ppai.org/media-hub/under-new-leadership-pcna-is-embracing-change/",
+      "source": "PPAI",
+      "date": "2026-11-24",
+      "gist": "Новое руководство PCNA (Promotional Products Association International) ведёт ассоциацию через трансформацию: методология change management в промо-индустрии, фокус на 3 приорити вместо 30, AI для парсинга заказов, ставка на agentic search",
+      "has_mechanism": true,
+      "score": 10
+    },
+    {
       "url": "https://screenprintingmag.com/miami-dtg-shop-scales-print-on-demand-with-kornit-atlas-max-plus-gelatoconnect/",
       "source": "ScreenPrinting Magazine",
       "date": "2026-11-25",
       "gist": "Miami DTG-мастерская Imperial Custom Apparel масштабирует POD на Kornit Atlas Max Plus + GelatoConnect: 300-400 листингов в день командой из 3 человек",
       "has_mechanism": true,
-      "score": 8
+      "score": 6
     },
     {
-      "url": "https://www.cossa.ru/news/352433/",
-      "source": "Cossa",
-      "date": "2026-11-24",
-      "gist": "Demis Group запустила NeuroRank — сервис замера видимости бренда в ответах ИИ (AI search visibility tracking)",
+      "url": "https://www.advertology.ru/article160299.htm",
+      "source": "Advertology — ru-creative",
+      "date": "2026-11-25",
+      "gist": "Точка Банк и агентство Восход установили в Хлебозаводе брендированный шлагбаум, стрела которого никогда не опускается — символ открытых возможностей для бизнеса",
       "has_mechanism": true,
-      "score": 7
+      "score": 6
     },
     {
-      "url": "https://www.sostav.ru/publication/kak-brendy-sygrali-na-ozhidanii-gta-6-88861.html",
+      "url": "https://www.sostav.ru/publication/novoe-zvuchanie-korporativnoj-ajdentiki-kejs-sonect-i-gg-88585.html",
       "source": "Sostav",
-      "date": "2026-11-25",
-      "gist": "6 механик бренд-активаций на хайпе GTA 6: фанатские форматы, подарки к премьере, интеграции в геймплей",
-      "has_mechanism": true,
-      "score": 7
-    },
-    {
-      "url": "https://medium.com/@topvisiopackaging/hot-foil-stamping-problems-why-gold-logos-go-patchy-blurry-or-off-centre-7115f4104e8e",
-      "source": "Medium — packaging",
-      "date": "2026-11-25",
-      "gist": "Технический разбор дефектов горячего тиснения фольей: почему золото уходит пятнами, размывается, смещается — чек-лист причин и фиксов",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://medium.com/@graphicdigits/print-ready-packaging-artwork-12-things-to-check-before-production-8321b3b5ba7c",
-      "source": "Medium — print-design",
-      "date": "2026-11-25",
-      "gist": "12-точечный чек-лист пре-пресс подготовки упаковки: от цветовых профилей и bleed до фальцевки и тиражирования",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://medium.com/@learningrealenviro/biodegradable-plastic-manufacturing-in-india-cpcb-certification-and-compliance-requirements-before-eab8b629900c",
-      "source": "Medium — packaging",
-      "date": "2026-11-25",
-      "gist": "Процесс CPCB-сертификации биоразлагаемого пластика в Индии: этапы комплаенса, тесты, документы для входа на рынок",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://new-retail.ru/business/kak_soglasovyvat_izmeneniya_zakaza_s_kitayskoy_fabrikoy/",
-      "source": "New Retail",
-      "date": "2026-11-25",
-      "gist": "Процесс change management с китайскими фабриками: фиксация исходной версии, трекинг правок, подтверждение партии перед запуском",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.advertology.ru/article160280.htm",
-      "source": "Advertology — ru-creative (creative)",
-      "date": "2026-11-23",
-      "gist": "Okkam HR-платформа «Важная фигура»: сотрудники собирают концептуальную фигурку из конструктора — механика engagement от R&D+HR",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.cossa.ru/news/352402/",
-      "source": "Cossa",
-      "date": "2026-11-23",
-      "gist": "Hybrid Metaverse запускает новогоднюю ярмарку брендов в Minecraft: порталы в миры, билборды, цифровые подарки — механика метаверс-активации",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.advertology.ru/article160294.htm",
-      "source": "Advertology — ru-creative (design)",
-      "date": "2026-11-25",
-      "gist": "HIGHLIGHT MEDIA: методика разработки брендбука на базе существующего логотипа — расширение символики с сохранением узнаваемости",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.advertology.ru/article160291.htm",
-      "source": "Advertology — ru-creative (design)",
-      "date": "2026-11-25",
-      "gist": "Otvetdesign × Farforite × ресторан Блок: процесс коллаборации по фарфору — архитектурные орнаменты северного модерна в современной эстетике",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://new-retail.ru/novosti/retail/lenta_pro_vyyavila_klyuchevye_trendy_ofisnykh_zakupok_za_devyat_mesyatsev/",
-      "source": "New Retail",
-      "date": "2026-11-25",
-      "gist": "Лента PRO: аналитическая методика выявления трендов офисных закупок по 9 месяцам данных корпоративных клиентов",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.retail.ru/news/rossiyane-khotyat-ot-obshchepita-konkretnykh-deystviy-s-upakovkoy-a-ne-ekologich-25-noyabrya-2026-284895/",
-      "source": "Retail.ru News",
-      "date": "2026-11-25",
-      "gist": "Исследование: российские потребители ждут от общепита конкретных действий с упаковкой, а не эко-отчетов — инсайты и методика опроса",
-      "has_mechanism": true,
-      "score": 6
-    },
-    {
-      "url": "https://www.screenprinting.com/blogs/news/running-a-membership-screen-print-studio-with-justice-elijah-shirt-show",
-      "source": "ScreenPrinting.com News",
-      "date": "2026-11-25",
-      "gist": "Бизнес-модель membership-мастерской скринпринтинга: разделение DIY-сообщества и коммерческого производства, ценообразование подписок, масштабирование до 14k sq ft",
+      "date": "2026-11-26",
+      "gist": "Кейс Sonect и GG: как бывшему международному бренду сохранить лидерство после перехода на самостоятельную работу — методология ребрендинга и сохранения доли рынка",
       "has_mechanism": true,
       "score": 6
     }
