@@ -1,71 +1,44 @@
-from pathlib import Path
+import os
+import glob
+import re
 
-# Fix B2B frontmatter - add confidence and source_name
-b2b_files = {
-    '2026-11-25-miami-dtg-kornit-gelato-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'ScreenPrinting Magazine'
-    },
-    '2026-11-25-packaging-artwork-12-checks-b2b.md': {
-        'confidence': '7/10',
-        'source_name': 'Medium print-design'
-    },
-    '2026-11-25-x5-tech-expert-hub-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'Sostav'
-    },
-    '2026-11-25-nemolchat-brand-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'Sostav'
-    },
-    '2026-11-25-demand-architecture-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'Sostav'
-    },
-    '2026-11-25-change-orders-china-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'New Retail'
-    },
-    '2026-11-25-eu-pfas-restriction-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'Medium packaging'
-    },
-    '2026-11-25-hybrid-metaverse-minecraft-b2b.md': {
-        'confidence': '7/10',
-        'source_name': 'Cossa'
-    },
-    '2026-11-25-liene-pixcut-s1-b2b.md': {
-        'confidence': '7/10',
-        'source_name': 'Creative Bloq'
-    },
-    '2026-11-25-okkam-hr-figurine-b2b.md': {
-        'confidence': '7/10',
-        'source_name': 'Advertology'
-    },
-    '2026-11-25-pe-vs-opp-tape-b2b.md': {
-        'confidence': '8/10',
-        'source_name': 'Medium packaging'
-    },
-    '2026-11-25-demisa-neurobrand-b2b.md': {
-        'confidence': '6/10',
-        'source_name': 'Cossa'
-    },
-}
+b2b_dir = r"C:\susa ai\2026 cifra audit\brain\wiki\merch_news\b2b"
 
-for filename, fields in b2b_files.items():
-    path = Path('brain/wiki/merch_news/b2b/' + filename)
-    text = path.read_text(encoding='utf-8')
+for filepath in glob.glob(os.path.join(b2b_dir, "2026-11-26-*.md")):
+    with open(filepath, 'r', encoding='utf-8') as f:
+        content = f.read()
     
-    # Add confidence and source_name after type
-    lines = text.split('\n')
-    new_lines = []
-    for line in lines:
-        new_lines.append(line)
-        if line.strip() == 'type: b2b-news':
-            new_lines.append('confidence: "' + fields['confidence'] + '"')
-            new_lines.append('source_name: "' + fields['source_name'] + '"')
+    original = content
     
-    path.write_text('\n'.join(new_lines), encoding='utf-8')
-    print('Fixed frontmatter in ' + filename)
+    # Check if frontmatter has confidence and source_name
+    frontmatter_match = re.match(r'^---\n(.*?)\n---', content, re.DOTALL)
+    if frontmatter_match:
+        fm = frontmatter_match.group(1)
+        
+        # Add confidence if missing
+        if 'confidence:' not in fm:
+            # Insert before the closing ---
+            fm = fm.rstrip() + '\nconfidence: 7/10'
+        
+        # Add source_name if missing (extract from source_url or use default)
+        if 'source_name:' not in fm:
+            # Try to extract from source_url
+            url_match = re.search(r'source_url:\s*"([^"]+)"', fm)
+            if url_match:
+                url = url_match.group(1)
+                # Extract domain as source_name
+                from urllib.parse import urlparse
+                domain = urlparse(url).netloc.replace('www.', '')
+                fm = fm.rstrip() + f'\nsource_name: "{domain}"'
+            else:
+                fm = fm.rstrip() + '\nsource_name: "Unknown"'
+        
+        # Reconstruct content
+        content = '---\n' + fm + '\n---' + content[frontmatter_match.end():]
+    
+    if content != original:
+        with open(filepath, 'w', encoding='utf-8') as f:
+            f.write(content)
+        print(f"Fixed frontmatter: {os.path.basename(filepath)}")
 
-print('Done fixing B2B frontmatter')
+print("Done fixing B2B frontmatter")

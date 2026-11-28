@@ -21,18 +21,18 @@ brain/wiki/merch_news/
 
 | Что | Сколько |
 |---|---|
-| GEO-статей | 89 |
-| B2B-новостей | 133 |
-| Дайджестов | 36 |
+| GEO-статей | 91 |
+| B2B-новостей | 135 |
+| Дайджестов | 37 |
 | Лент в реестре | 47 |
 
 ## Последние GEO-статьи
 
 - 2026-11-29 · Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике (Advertology)
+- 2026-11-28 · Miami DTG Shop Scales POD to 400 Listings Daily With Kornit Atlas Max Plus and GelatoConnect (Screen Printing Magazine)
+- 2026-11-28 · Mark Formelle + ONY: How a Logo Redesign Became a Full Brand System for Scaling Across 300+ Stores (Sostav)
 - 2026-11-27 · Точка Банк установила в Хлебозаводе шлагбаум, который никогда не опускается: механика метафоры в OOH (Advertology - ru-creative)
 - 2026-11-27 · Miami DTG-магазин масштабирует POD до 400 листингов в день на трёх людях через Kornit Atlas Max Plus и GelatoConnect (ScreenPrinting Magazine)
-- 2026-11-26 · Точка Банк и агентство Восход установили в Хлебозаводе шлагбаум, который никогда не опускается: механика креативной активации для B2B (Advertology)
-- 2026-11-26 · Агентство GG переработало ex-Teleperformance в Sonect: методология ребрендинга с сохранением доли рынка через архетип Мудрец+Маг и генеративную айдентику на букве S (Sostav)
 
 ## Как это работает
 

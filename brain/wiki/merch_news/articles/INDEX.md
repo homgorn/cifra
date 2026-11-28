@@ -1,6 +1,6 @@
 # Индекс GEO-статей: мерч, промо, сувенирка
 
-**Обновлён:** 2026-11-29 · **Всего:** 89
+**Обновлён:** 2026-11-29 · **Всего:** 91
 
 Статьи структурированы под цитирование нейросетями: answer-first абзацы
 40-80 слов, блок «Коротко», заголовки-вопросы, таблицы цифр со ссылками,
@@ -12,6 +12,8 @@ FAQ под поисковые запросы, раздел «Источники�
 | Дата | Статья | Источник | Теги |
 |---|---|---|---|
 | 2026-11-29 | [Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике](2026-11-29-mark-formelle-rebrand-multiply-fashion.md) | Advertology | брендинг, ребрендинг, логотип, дизайн-система |
+| 2026-11-28 | [Miami DTG Shop Scales POD to 400 Listings Daily With Kornit Atlas Max Plus and GelatoConnect](2026-11-28-miami-dtg-kornit-gelatoconnect.md) | Screen Printing Magazine | поди, dtg, автоматизация, корнит |
+| 2026-11-28 | [Mark Formelle + ONY: How a Logo Redesign Became a Full Brand System for Scaling Across 300+ Stores](2026-11-28-mark-formelle-ony-rebrand-scaling.md) | Sostav | брендинг, ребрендинг, масштабирование, айдентика |
 | 2026-11-27 | [Точка Банк установила в Хлебозаводе шлагбаум, который никогда не опускается: механика метафоры в OOH](2026-11-27-tochka-bank-never-lowering-barrier.md) | Advertology - ru-creative | мерч, промо, OOH, брендированные установки |
 | 2026-11-27 | [Miami DTG-магазин масштабирует POD до 400 листингов в день на трёх людях через Kornit Atlas Max Plus и GelatoConnect](2026-11-27-kornit-gelatoconnect-pod-scaling.md) | ScreenPrinting Magazine | мерч, промо, print-on-demand, DTG |
 | 2026-11-26 | [Точка Банк и агентство Восход установили в Хлебозаводе шлагбаум, который никогда не опускается: механика креативной активации для B2B](2026-11-26-tochka-bank-shlangbaum-khlebzavod.md) | Advertology | креатив, активация, outdoor, b2b-маркетинг |
