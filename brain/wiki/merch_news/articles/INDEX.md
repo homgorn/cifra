@@ -1,6 +1,6 @@
 # Индекс GEO-статей: мерч, промо, сувенирка
 
-**Обновлён:** 2026-11-29 · **Всего:** 91
+**Обновлён:** 2026-11-29 · **Всего:** 95
 
 Статьи структурированы под цитирование нейросетями: answer-first абзацы
 40-80 слов, блок «Коротко», заголовки-вопросы, таблицы цифр со ссылками,
@@ -11,7 +11,11 @@ FAQ под поисковые запросы, раздел «Источники�
 
 | Дата | Статья | Источник | Теги |
 |---|---|---|---|
+| 2026-11-29 | [Print on Demand vs тиражевая печать: когда гибридная модель даёт лучший баланс, разбор модели Printful](2026-11-29-pod-vs-bulk-printing-hybrid-model.md) | Printful Blog (Andris Mucenieks) | pod, print-on-demand, bulk-printing, screen-printing |
 | 2026-11-29 | [Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике](2026-11-29-mark-formelle-rebrand-multiply-fashion.md) | Advertology | брендинг, ребрендинг, логотип, дизайн-система |
+| 2026-11-29 | [Кейс ребрендинга Mark Formelle и ONY: как запрос на логотип вырос в систему для масштабирования бренда на 18 фабриках и 300 магазинах](2026-11-29-mark-formelle-ony-rebrand-scaling.md) | Sostav | ребрендинг, айдентика, масштабирование, маркетплейсы |
+| 2026-11-29 | [Чек-лист перед заказом металлической фольи на коробки: Cold Foil vs Hot Foil vs Raised UV](2026-11-29-cold-foil-hot-foil-raised-uv-checklist.md) | Medium, Topvisio Packaging (Ligang, co-founder, rigid box factory Dongguan) | упаковка, фольга, cold-foil, hot-foil |
+| 2026-11-29 | [Язык бренда как механика продукта: кейс DoggyBag, как «Ловушка» превратила копирайтинг в измеряемое поведение пользователей](2026-11-29-brand-language-as-product-mechanism-doggybag.md) | Cossa (Дмитрий Лютов, основатель DoggyBag) | бренд-язык, продуктовая-механика, UX-писательство, метрики-поведения |
 | 2026-11-28 | [Miami DTG Shop Scales POD to 400 Listings Daily With Kornit Atlas Max Plus and GelatoConnect](2026-11-28-miami-dtg-kornit-gelatoconnect.md) | Screen Printing Magazine | поди, dtg, автоматизация, корнит |
 | 2026-11-28 | [Mark Formelle + ONY: How a Logo Redesign Became a Full Brand System for Scaling Across 300+ Stores](2026-11-28-mark-formelle-ony-rebrand-scaling.md) | Sostav | брендинг, ребрендинг, масштабирование, айдентика |
 | 2026-11-27 | [Точка Банк установила в Хлебозаводе шлагбаум, который никогда не опускается: механика метафоры в OOH](2026-11-27-tochka-bank-never-lowering-barrier.md) | Advertology - ru-creative | мерч, промо, OOH, брендированные установки |

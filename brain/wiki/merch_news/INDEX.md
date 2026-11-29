@@ -21,18 +21,18 @@ brain/wiki/merch_news/
 
 | Что | Сколько |
 |---|---|
-| GEO-статей | 91 |
-| B2B-новостей | 135 |
-| Дайджестов | 37 |
+| GEO-статей | 95 |
+| B2B-новостей | 139 |
+| Дайджестов | 38 |
 | Лент в реестре | 47 |
 
 ## Последние GEO-статьи
 
+- 2026-11-29 · Print on Demand vs тиражевая печать: когда гибридная модель даёт лучший баланс, разбор модели Printful (Printful Blog (Andris Mucenieks))
 - 2026-11-29 · Mark Formelle запустил Multiply fashion: новый логотип, концепция многослойности и ризография в айдентике (Advertology)
-- 2026-11-28 · Miami DTG Shop Scales POD to 400 Listings Daily With Kornit Atlas Max Plus and GelatoConnect (Screen Printing Magazine)
-- 2026-11-28 · Mark Formelle + ONY: How a Logo Redesign Became a Full Brand System for Scaling Across 300+ Stores (Sostav)
-- 2026-11-27 · Точка Банк установила в Хлебозаводе шлагбаум, который никогда не опускается: механика метафоры в OOH (Advertology - ru-creative)
-- 2026-11-27 · Miami DTG-магазин масштабирует POD до 400 листингов в день на трёх людях через Kornit Atlas Max Plus и GelatoConnect (ScreenPrinting Magazine)
+- 2026-11-29 · Кейс ребрендинга Mark Formelle и ONY: как запрос на логотип вырос в систему для масштабирования бренда на 18 фабриках и 300 магазинах (Sostav)
+- 2026-11-29 · Чек-лист перед заказом металлической фольи на коробки: Cold Foil vs Hot Foil vs Raised UV (Medium, Topvisio Packaging (Ligang, co-founder, rigid box factory Dongguan))
+- 2026-11-29 · Язык бренда как механика продукта: кейс DoggyBag, как «Ловушка» превратила копирайтинг в измеряемое поведение пользователей (Cossa (Дмитрий Лютов, основатель DoggyBag))
 
 ## Как это работает
 
