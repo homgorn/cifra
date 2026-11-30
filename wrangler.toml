@@ -1,0 +1,17 @@
+# Конфигурация Cloudflare Pages для сайта отчёта.
+
+# Проект называется cifra, но cifra.pages.dev уже занят глобально,
+# поэтому Cloudflare выдал cifra-1hn.pages.dev. Рабочий адрес
+# cifra.r00m.ru привязан CNAME к этому адресу и добавлен в проект.
+
+name = "cifra"
+compatibility_date = "2026-11-30"
+pages_build_output_dir = "reports/cifra18-audit"
+
+# Статический сайт без Functions. Отдельный воркер в репозитории
+# остаётся для старого пути, в Pages он не используется: ошибки
+# лимита 1 МиБ у статики нет.
+
+[vars]
+PROJECT = "cifra18-audit"
+DOMAIN = "cifra.r00m.ru"

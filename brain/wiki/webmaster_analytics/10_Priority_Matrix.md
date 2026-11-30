@@ -26,7 +26,7 @@
 | 1 | Sitemap: включить генерацию, исправить путь, обновить robots.txt | 10 | 10 | 9 | **9.7** | Quick Win | Dev | День 1 |
 | 2 | Canonical: глобальный в header.php + Clean-param в robots.txt | 10 | 10 | 8 | **9.4** | Quick Win | Dev | День 1 |
 | 3 | PARSE_ERROR: заблокировать /shop/, /*.html в robots.txt | 9 | 10 | 9 | **9.3** | Quick Win | Dev | День 1 |
-| 4 | em-dash (—) → запятые глобально | 7 | 10 | 10 | **8.8** | Quick Win | Dev/Content | День 1 |
+| 4 | em-dash (, ) → запятые глобально | 7 | 10 | 10 | **8.8** | Quick Win | Dev/Content | День 1 |
 | 5 | JSON-LD: Organization, LocalBusiness, BreadcrumbList | 9 | 9 | 7 | **8.4** | Major Project | Dev | Неделя 1 |
 | 6 | JSON-LD: Product + Offer + AggregateRating на товарках | 9 | 8 | 6 | **7.8** | Major Project | Dev | Неделя 2 |
 | 7 | JSON-LD: Article на новостях | 7 | 8 | 6 | **7.1** | Major Project | Dev | Неделя 2 |

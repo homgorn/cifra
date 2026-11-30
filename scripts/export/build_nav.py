@@ -59,6 +59,25 @@ REGISTRY = [
     (30, "pages/page-plan.html", "План", "627 фраз, 21 целевая страница, 59 фраз без страницы"),
     (31, "pages/numbers.html", "Методика", "Сверка противоречивых чисел и что оказалось верным"),
 
+    (32, "pages/landing-inzhenernaya-pechat.html", "Лендинги", "Инженерная печать в Ижевске: печать чертежей и проектной документации,"),
+    (33, "pages/landing-kruzhki-i-posuda.html", "Лендинги", "Печать на кружках в Ижевске: кружки 330-500 мл, термокружки и термобут"),
+    (34, "pages/landing-kvartalnyy-kalendar-2027.html", "Лендинги", "Квартальные календари на 2027 год: Стандарт с одним рекламным полем, Б"),
+    (35, "pages/landing-listovki-i-bloknoty.html", "Лендинги", "Печать листовок и флаеров офсетом и в цифре, блокноты, открытки и серт"),
+    (36, "pages/landing-magnity-vinilovye.html", "Лендинги", "Магниты виниловые с нанесением: квадратные, прямоугольные, фигурные. Р"),
+    (37, "pages/landing-melenie-suvenery.html", "Лендинги", "Мелкие сувениры с нанесением в Ижевске: флешки-визитки, печать на пауэ"),
+    (38, "pages/landing-merch-s-l-logotipom.html", "Лендинги", "Сувенирная продукция с нанесением: кружки, ручки, брендированная одежд"),
+    (39, "pages/landing-nakleyki-i-plenki.html", "Лендинги", "Печать на самоклеящихся материалах в Ижевске: наклейки, этикетки, плён"),
+    (40, "pages/landing-odezhda-i-sumki.html", "Лендинги", "Брендирование одежды и сумок в Ижевске: футболки, бейсболки, кепки, рю"),
+    (41, "pages/landing-podarki-i-gravirovka.html", "Лендинги", "Сувенирная продукция в Ижевске: брелки, сумки, рюкзаки, награды, подар"),
+    (42, "pages/landing-ruchki-s-naneseniem.html", "Лендинги", "Печать на ручках в Ижевске: металлические ручки с покрытием софт-тач, "),
+    (43, "pages/landing-shirokoformatnaya-i-interyer.html", "Лендинги", "Печать широкоформатная в Ижевске: баннеры, плёнка, ткань, постерная бу"),
+    (44, "pages/landing-shokolad-s-logotipom.html", "Лендинги", "Шоколад с вашим логотипом: плитка 5 г в коробке, подарочные наборы с о"),
+    (45, "pages/landing-stendy-i-mobilnye-stendy.html", "Лендинги", "Стенды и таблички, ролл-апы, штендеры, пресс-воллы и L-баннеры в Ижевс"),
+    (46, "pages/landing-uf-pechat-i-dop-uslugi.html", "Лендинги", "Допуслуги печати в Ижевске: УФ-печать, ламинация, фольгирование, тисне"),
+    (47, "pages/landing-upakovka.html", "Лендинги", "Изготовление упаковки в Ижевске: вырубные коробки, пакеты, папки, конв"),
+    (48, "pages/landing-vizitki-i-identifikaciya.html", "Лендинги", "Печать визиток, бирок, бейджей и пластиковых карт в Ижевске. Расчёт по"),
+
+
 ]
 
 # Верхнее меню: раздел -> страница, на которую он ведёт
@@ -69,9 +88,11 @@ SECTIONS = [
     ("Анализ", "pages/competitors.html", "Анализ"),
     ("План", "pages/plan-3m.html", "План"),
     ("Методика", "pages/methodology.html", "Методика"),
+    ("Лендинги", "pages/landing-inzhenernaya-pechat.html", "Лендинги"),
 ]
 # Разделы, чьи страницы показываются в подшапке. У «Резюме» и «Методика» их нет.
-SUBBAR_SECTIONS = {"Вебмастер", "Дашборды", "Анализ", "План"}
+SUBBAR_SECTIONS = {"Вебмастер", "Дашборды", "Анализ", "План",
+                   "Лендинги"}
 
 FOOTER_COLS = [
     ("Отчёт", ["index.html", "pages/roadmap.html", "pages/plan-3m.html",
@@ -89,7 +110,26 @@ FOOTER_COLS = [
                    "pages/wm-links.html", "pages/wm-plan.html"]),
     ("Дашборды", ["pages/dash-visibility.html", "pages/dash-audience.html",
                   "pages/dash-money.html", "pages/dash-maps.html"]),
-    ("Методика", ["pages/methodology.html", "pages/numbers.html"]),
+    ("Методика", ["pages/methodology.html", "pages/numbers.html"]),    ("Лендинги", [
+        "pages/landing-inzhenernaya-pechat.html",
+        "pages/landing-kruzhki-i-posuda.html",
+        "pages/landing-kvartalnyy-kalendar-2027.html",
+        "pages/landing-listovki-i-bloknoty.html",
+        "pages/landing-magnity-vinilovye.html",
+        "pages/landing-melenie-suvenery.html",
+        "pages/landing-merch-s-l-logotipom.html",
+        "pages/landing-nakleyki-i-plenki.html",
+        "pages/landing-odezhda-i-sumki.html",
+        "pages/landing-podarki-i-gravirovka.html",
+        "pages/landing-ruchki-s-naneseniem.html",
+        "pages/landing-shirokoformatnaya-i-interyer.html",
+        "pages/landing-shokolad-s-logotipom.html",
+        "pages/landing-stendy-i-mobilnye-stendy.html",
+        "pages/landing-uf-pechat-i-dop-uslugi.html",
+        "pages/landing-upakovka.html",
+        "pages/landing-vizitki-i-identifikaciya.html",
+    ]),
+
 ]
 
 TOTAL = len(REGISTRY)
@@ -153,6 +193,19 @@ def nav_html(cur):
                       ' aria-current="page"' if cur == target else "", label))
     out.append('      <a class="nav-link nav-link-all" href="%s#toc">Все страницы</a>'
                % rel(cur, "index.html"))
+    # Выпадающий список лендингов. Ссылки берутся из реестра, а не из
+    # отдельного списка: новая страница не потеряется при сборке.
+    lands = [(n, s) for n, s, g, _d in REGISTRY if g == "Лендинги"]
+    if lands:
+        out.append('      <div class="nav-dropdown">')
+        out.append('        <button class="nav-dropdown-btn" type="button" '
+                   'aria-expanded="false">Лендинги</button>')
+        out.append('        <div class="nav-dropdown-list">')
+        for _n, _s in lands:
+            out.append('          <a class="nav-dropdown-link" href="%s">%s</a>'
+                       % (rel(cur, _s), short(_s)))
+        out.append('        </div>')
+        out.append('      </div>')
     return "\n".join(out)
 
 
@@ -191,7 +244,75 @@ SHORT = {
     "pages/geo.html": "GEO", "pages/knowledge.html": "Знания",
     "pages/prices.html": "Цены", "pages/season.html": "Сезон",
     "pages/roadmap.html": "90 дней", "pages/plan-3m.html": "3 месяца",
-    "pages/marketing.html": "Маркетинг", "pages/methodology.html": "Методика",
+    "pages/marketing.html": "Маркетинг", "pages/methodology.html": "Методика",    "pages/landing-inzhenernaya-pechat.html": "Инженерная печать&lt;br&gt;и документы",
+    "pages/landing-kruzhki-i-posuda.html": "Кружки, термокружки&lt;br&gt;и посуда",
+    "pages/landing-kvartalnyy-kalendar-2027.html": "Квартальный календарь&lt;br&gt;на 2027 год с",
+    "pages/landing-listovki-i-bloknoty.html": "Листовки, блокноты,&lt;br&gt;открытки",
+    "pages/landing-magnity-vinilovye.html": "Магниты с нанесением",
+    "pages/landing-melenie-suvenery.html": "Мелкие сувениры&lt;br&gt;с нанесением",
+    "pages/landing-merch-s-l-logotipom.html": "Мерч с вашим&lt;br&gt;логотипом",
+    "pages/landing-nakleyki-i-plenki.html": "Наклейки, плёнки,&lt;br&gt;этикетки",
+    "pages/landing-odezhda-i-sumki.html": "Одежда и сумки&lt;br&gt;с нанесением",
+    "pages/landing-podarki-i-gravirovka.html": "Подарки, гравировка,&lt;br&gt;медали",
+    "pages/landing-ruchki-s-naneseniem.html": "Ручки&lt;br&gt;с нанесением",
+    "pages/landing-shirokoformatnaya-i-interyer.html": "Широкоформатная&lt;br&gt;печать и интерьер",
+    "pages/landing-shokolad-s-logotipom.html": "Шоколад с нанесением",
+    "pages/landing-stendy-i-mobilnye-stendy.html": "Стенды, таблички,&lt;br&gt;мобильные стенды",
+    "pages/landing-uf-pechat-i-dop-uslugi.html": "Допуслуги: УФ-печать,&lt;br&gt;ламинация, фо",
+    "pages/landing-upakovka.html": "Упаковка: коробки,&lt;br&gt;пакеты, папки",
+    "pages/landing-vizitki-i-identifikaciya.html": "Визитки и&lt;br&gt;идентификация",
+    "pages/landing-inzhenernaya-pechat.html": "Инженерная печать&lt;br&gt;и документы",
+    "pages/landing-kruzhki-i-posuda.html": "Кружки, термокружки&lt;br&gt;и посуда",
+    "pages/landing-kvartalnyy-kalendar-2027.html": "Квартальный календарь&lt;br&gt;на 2027 год с",
+    "pages/landing-listovki-i-bloknoty.html": "Листовки, блокноты,&lt;br&gt;открытки",
+    "pages/landing-magnity-vinilovye.html": "Магниты с нанесением",
+    "pages/landing-melenie-suvenery.html": "Мелкие сувениры&lt;br&gt;с нанесением",
+    "pages/landing-merch-s-l-logotipom.html": "Мерч с вашим&lt;br&gt;логотипом",
+    "pages/landing-nakleyki-i-plenki.html": "Наклейки, плёнки,&lt;br&gt;этикетки",
+    "pages/landing-odezhda-i-sumki.html": "Одежда и сумки&lt;br&gt;с нанесением",
+    "pages/landing-podarki-i-gravirovka.html": "Подарки, гравировка,&lt;br&gt;медали",
+    "pages/landing-ruchki-s-naneseniem.html": "Ручки&lt;br&gt;с нанесением",
+    "pages/landing-shirokoformatnaya-i-interyer.html": "Широкоформатная&lt;br&gt;печать и интерьер",
+    "pages/landing-shokolad-s-logotipom.html": "Шоколад с нанесением",
+    "pages/landing-stendy-i-mobilnye-stendy.html": "Стенды, таблички,&lt;br&gt;мобильные стенды",
+    "pages/landing-uf-pechat-i-dop-uslugi.html": "Допуслуги: УФ-печать,&lt;br&gt;ламинация, фо",
+    "pages/landing-upakovka.html": "Упаковка: коробки,&lt;br&gt;пакеты, папки",
+    "pages/landing-vizitki-i-identifikaciya.html": "Визитки и&lt;br&gt;идентификация",
+    "pages/landing-inzhenernaya-pechat.html": "Инженерная печать&lt;br&gt;и документы",
+    "pages/landing-kruzhki-i-posuda.html": "Кружки, термокружки&lt;br&gt;и посуда",
+    "pages/landing-kvartalnyy-kalendar-2027.html": "Квартальный календарь&lt;br&gt;на 2027 год с",
+    "pages/landing-listovki-i-bloknoty.html": "Листовки, блокноты,&lt;br&gt;открытки",
+    "pages/landing-magnity-vinilovye.html": "Магниты с нанесением",
+    "pages/landing-melenie-suvenery.html": "Мелкие сувениры&lt;br&gt;с нанесением",
+    "pages/landing-merch-s-l-logotipom.html": "Мерч с вашим&lt;br&gt;логотипом",
+    "pages/landing-nakleyki-i-plenki.html": "Наклейки, плёнки,&lt;br&gt;этикетки",
+    "pages/landing-odezhda-i-sumki.html": "Одежда и сумки&lt;br&gt;с нанесением",
+    "pages/landing-podarki-i-gravirovka.html": "Подарки, гравировка,&lt;br&gt;медали",
+    "pages/landing-ruchki-s-naneseniem.html": "Ручки&lt;br&gt;с нанесением",
+    "pages/landing-shirokoformatnaya-i-interyer.html": "Широкоформатная&lt;br&gt;печать и интерьер",
+    "pages/landing-shokolad-s-logotipom.html": "Шоколад с нанесением",
+    "pages/landing-stendy-i-mobilnye-stendy.html": "Стенды, таблички,&lt;br&gt;мобильные стенды",
+    "pages/landing-uf-pechat-i-dop-uslugi.html": "Допуслуги: УФ-печать,&lt;br&gt;ламинация, фо",
+    "pages/landing-upakovka.html": "Упаковка: коробки,&lt;br&gt;пакеты, папки",
+    "pages/landing-vizitki-i-identifikaciya.html": "Визитки и&lt;br&gt;идентификация",
+    "pages/landing-inzhenernaya-pechat.html": "Инженерная печать&lt;br&gt;и документы",
+    "pages/landing-kruzhki-i-posuda.html": "Кружки, термокружки&lt;br&gt;и посуда",
+    "pages/landing-kvartalnyy-kalendar-2027.html": "Квартальный календарь&lt;br&gt;на 2027 год с",
+    "pages/landing-listovki-i-bloknoty.html": "Листовки, блокноты,&lt;br&gt;открытки",
+    "pages/landing-magnity-vinilovye.html": "Магниты с нанесением",
+    "pages/landing-melenie-suvenery.html": "Мелкие сувениры&lt;br&gt;с нанесением",
+    "pages/landing-merch-s-l-logotipom.html": "Мерч с вашим&lt;br&gt;логотипом",
+    "pages/landing-nakleyki-i-plenki.html": "Наклейки, плёнки,&lt;br&gt;этикетки",
+    "pages/landing-odezhda-i-sumki.html": "Одежда и сумки&lt;br&gt;с нанесением",
+    "pages/landing-podarki-i-gravirovka.html": "Подарки, гравировка,&lt;br&gt;медали",
+    "pages/landing-ruchki-s-naneseniem.html": "Ручки&lt;br&gt;с нанесением",
+    "pages/landing-shirokoformatnaya-i-interyer.html": "Широкоформатная&lt;br&gt;печать и интерьер",
+    "pages/landing-shokolad-s-logotipom.html": "Шоколад с нанесением",
+    "pages/landing-stendy-i-mobilnye-stendy.html": "Стенды, таблички,&lt;br&gt;мобильные стенды",
+    "pages/landing-uf-pechat-i-dop-uslugi.html": "Допуслуги: УФ-печать,&lt;br&gt;ламинация, фо",
+    "pages/landing-upakovka.html": "Упаковка: коробки,&lt;br&gt;пакеты, папки",
+    "pages/landing-vizitki-i-identifikaciya.html": "Визитки и&lt;br&gt;идентификация",
+
 }
 
 

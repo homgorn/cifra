@@ -50,7 +50,12 @@ VENDOR_CDN = ("https://cdn.jsdelivr.net/npm/chart.js@4/dist/"
               "chart.umd.min.js")
 VENDOR_FILES = ["js/vendor/chart.umd.min.js"]
 
-files = [f for f in files if f not in VENDOR_FILES]
+# Превью лендингов лежат в demos/ и не являются страницами воркера:
+# это 30 МБ картинок, которые Pages отдаёт статикой. Страницы-превью
+# в pages/landing-*.html тоже не нужны воркеру, они есть на сайте
+# как файлы. Без исключения бандл уходит за лимит 1 МиБ.
+files = [f for f in files if f not in VENDOR_FILES
+         and not f.startswith("pages/landing-")]
 missing = [f for f in files if not os.path.isfile(os.path.join(BASE, f))]
 if missing:
     print("Нет файлов: %s" % missing)

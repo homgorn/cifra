@@ -219,7 +219,7 @@ $text = str_replace(' - ', ', ', $text);
 | JSON-LD | Rich Results Test (Google) → 0 ошибок для Org, Product, Article, Breadcrumb |
 | Title/Meta | View Source → уникальные на всех 142 SEARCHABLE |
 | Images | PageSpeed / Lighthouse → WebP, lazyload, width/height, <200KB |
-| em-dash | `grep -r "—" /local/templates/cifra_new/` → 0 результатов |
+| em-dash | `grep -r ", " /local/templates/cifra_new/` → 0 результатов |
 | IndexNow | Проверка в Bing Webmaster Tools → URL submitted |
 
 ---

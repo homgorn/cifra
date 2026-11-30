@@ -975,3 +975,18 @@ tbody tr:hover td {
     text-align: center;
   }
 }
+
+/* Превью лендингов на главной. */
+.landings-preview { margin-top: 2rem; }
+.landings-note { color: var(--color-fg-muted); }
+.landings-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  gap: var(--space-3);
+}
+.landing-card {
+  border: 1px solid var(--color-border); border-radius: var(--radius-md);
+  background: var(--color-bg-card); padding: var(--space-3);
+}
+.landing-card h4 { margin: 0 0 .4rem; }
+.landing-card p { color: var(--color-fg-muted); font-size: var(--text-sm); }
+.landing-card-links a { margin-right: 1rem; }

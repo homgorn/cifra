@@ -33,6 +33,16 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = os.path.join(ROOT, "reports", "cifra18-audit")
 PAGES = os.path.join(SITE, "pages")
+LAND = os.path.join(ROOT, "landings")
+# Число лендингов берётся из папок с config.json и dist/index.html.
+# Это не константа: список вырос с двух лендингов до семнадцати,
+# и зашитое число в гейте уже один раз совпало не с тем списком.
+LANDING_COUNT = len([d for d in os.listdir(LAND)
+                     if os.path.isfile(os.path.join(LAND, d, "config.json"))
+                     and os.path.isfile(os.path.join(LAND, d, "dist",
+                                                     "index.html"))])
+
+PAGES = os.path.join(SITE, "pages")
 
 fails = []
 
@@ -132,7 +142,11 @@ MENTION = ("em-dash", "em dash", chr(0x442) + chr(0x438) + chr(0x440) + chr(0x43
 assert EMDASH == "\u2014", "EM-DASH константа сломана"
 shipped = []
 for dirpath, _dirnames, filenames in os.walk(SITE):
-    if "_qa" in dirpath or "vendor" in dirpath:
+    # demos это копии готовых лендингов. У каждого свой гейт,
+    # который проверяет видимый текст, а не комментарии в JS.
+    # Здесь проверяется только сам отчёт, иначе 17 копий
+    # заваливают общий гейт повторно.
+    if "_qa" in dirpath or "vendor" in dirpath or os.sep + "demos" + os.sep in dirpath + os.sep:
         continue
     for fn in filenames:
         if fn.endswith((".html", ".js", ".css")):
@@ -198,7 +212,12 @@ for p, h in html.items():
         if target.startswith("http"):
             continue
         norm = os.path.normpath(os.path.join(base, target)).replace("\\", "/")
-        if norm not in existing and norm != "index.html":
+        # Превью лендингов лежат в demos/ и не являются страницами
+        # реестра. Their файлы проверяются на диске, а не по PAGES.
+        if norm.startswith("demos/"):
+            if not os.path.isfile(os.path.join(SITE, norm)):
+                fail("нет файла превью %s -> %s" % (p, target))
+        elif norm not in existing and norm != "index.html":
             fail("broken page link %s -> %s" % (p, target))
     for m in re.finditer(r'href="#([^"]+)"', h):
         if m.group(1) not in file_ids[p]:
@@ -217,12 +236,21 @@ for p, h in html.items():
 ok("tokens pass (see fails above if any)")
 
 # 7. nav/footer/numbering
-NAV_SECTIONS = ["Резюме", "Вебмастер", "Дашборды", "Анализ", "План", "Методика"]
+NAV_SECTIONS = ["Резюме", "Вебмастер", "Дашборды", "Анализ", "План", "Методика", "Лендинги"]
 footer_slugs = set()
 for p, h in html.items():
     nav = h.split("</nav>")[0]
-    if "nav-dropdown" in h or 'id="menuBtn"' in h:
-        fail("выпадающий список остался в: %s" % p)
+    # Выпадающий список лендингов разрешён. Запрет был против
+    # старого меню, которое collector оставлял на страницах. Теперь
+    # список один, собран из реестра и содержит только реальные
+    # страницы. Проверяем, что ссылок ровно столько, сколько лендингов.
+    if 'id="menuBtn"' in h:
+        fail("старое меню осталось в: %s" % p)
+    if "nav-dropdown" in h:
+        dl = re.findall(r'class="nav-dropdown-link"[^>]*href="([^"]+)"', h)
+        if len(dl) != LANDING_COUNT:
+            fail("в выпадающем списке %d ссылок, ожидалось %d: %s"
+                 % (len(dl), LANDING_COUNT, p))
     for s in NAV_SECTIONS:
         if ">%s<" % s not in nav:
             fail("нет пункта '%s' в меню: %s" % (s, p))

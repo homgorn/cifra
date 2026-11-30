@@ -76,7 +76,15 @@ def main():
 
     bad = []
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        # Встроенный headless shell Playwright здесь отсутствует: каталог
+        # есть, нужной сборки 1234 нет. Системный Chrome установлен, и
+        # гейт должен им пользоваться, а не падать до проверки страниц.
+        try:
+            browser = p.chromium.launch()
+        except Exception as exc:
+            print("встроенный браузер недоступен (%s), пробуем Chrome"
+                  % str(exc).splitlines()[0][:90])
+            browser = p.chromium.launch(channel="chrome")
         for scheme in ("dark", "light"):
             ctx = browser.new_context(viewport={"width": 1440, "height": 1000},
                                       color_scheme=scheme)

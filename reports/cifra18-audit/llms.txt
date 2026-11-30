@@ -1,0 +1,85 @@
+# ЦИФРА18, аудит и план продвижения
+
+Отчёт по SEO и GEO типографии Цифра, Ижевск. Все числа собраны скриптами из выгрузок Яндекса.
+
+## Анализ
+- [technical](https://cifra.r00m.ru/pages/technical.html): Техническое состояние: индексация, дубли, ошибки, скорость
+- [content](https://cifra.r00m.ru/pages/content.html): Контент по страницам: заголовки, описания, объём, пробелы
+- [competitors](https://cifra.r00m.ru/pages/competitors.html): 17 конкурентов из Ижевска: ниши, цены, стратегии, дыры
+- [local](https://cifra.r00m.ru/pages/local.html): Регионы: где ищут типографию и как распределить спрос
+- [geo](https://cifra.r00m.ru/pages/geo.html): Видимость в AI-поиске и ответы, которые читает машина
+- [knowledge](https://cifra.r00m.ru/pages/knowledge.html): База знаний: термины, сущности, связи, готовые блоки
+- [prices](https://cifra.r00m.ru/pages/prices.html): Цены рынка и сравнения: 50 точек по услугам
+- [season](https://cifra.r00m.ru/pages/season.html): Сезонный календарь спроса: когда готовить контент
+
+## Вебмастер
+- [wm-overview](https://cifra.r00m.ru/pages/wm-overview.html): Сводка: 744 страницы в поиске, срез 2026-09-30, SQI 220, 22 графика
+- [wm-indexing](https://cifra.r00m.ru/pages/wm-indexing.html): Индексация по разделам: где в поиске, где нет
+- [wm-duplicates](https://cifra.r00m.ru/pages/wm-duplicates.html): 128 дублей: шаблоны, параметры, легаси
+- [wm-errors](https://cifra.r00m.ru/pages/wm-errors.html): Ошибки разбора и качество: 251 страница с PARSE_ERROR
+- [wm-redirects](https://cifra.r00m.ru/pages/wm-redirects.html): Редиректы: куда уходят 89 страниц
+- [wm-queries](https://cifra.r00m.ru/pages/wm-queries.html): 492 запроса: позиции, ТОП-1, ТОП-3, ТОП-10
+- [wm-clusters](https://cifra.r00m.ru/pages/wm-clusters.html): 22 группы запросов и страницы разделов в поиске
+- [wm-gaps](https://cifra.r00m.ru/pages/wm-gaps.html): Топ-10 пробелов контента с приоритетом
+- [wm-links](https://cifra.r00m.ru/pages/wm-links.html): Внутренние ссылки: 62 битых из 134
+
+## Дашборды
+- [dash-visibility](https://cifra.r00m.ru/pages/dash-visibility.html): SQI по годам, индексация по разделам, важные URL
+- [dash-audience](https://cifra.r00m.ru/pages/dash-audience.html): Визиты, устройства, города, пол, возраст, источники
+- [dash-money](https://cifra.r00m.ru/pages/dash-money.html): Заказы, выручка, цели, страницы входа
+- [dash-maps](https://cifra.r00m.ru/pages/dash-maps.html): Карточка в Яндекс Картах: просмотры, звонки, маршруты
+
+## Лендинги
+- [landing-inzhenernaya-pechat](https://cifra.r00m.ru/pages/landing-inzhenernaya-pechat.html): Инженерная печать в Ижевске: печать чертежей и проектной документации,
+- [landing-kruzhki-i-posuda](https://cifra.r00m.ru/pages/landing-kruzhki-i-posuda.html): Печать на кружках в Ижевске: кружки 330-500 мл, термокружки и термобут
+- [landing-kvartalnyy-kalendar-2027](https://cifra.r00m.ru/pages/landing-kvartalnyy-kalendar-2027.html): Квартальные календари на 2027 год: Стандарт с одним рекламным полем, Б
+- [landing-listovki-i-bloknoty](https://cifra.r00m.ru/pages/landing-listovki-i-bloknoty.html): Печать листовок и флаеров офсетом и в цифре, блокноты, открытки и серт
+- [landing-magnity-vinilovye](https://cifra.r00m.ru/pages/landing-magnity-vinilovye.html): Магниты виниловые с нанесением: квадратные, прямоугольные, фигурные. Р
+- [landing-melenie-suvenery](https://cifra.r00m.ru/pages/landing-melenie-suvenery.html): Мелкие сувениры с нанесением в Ижевске: флешки-визитки, печать на пауэ
+- [landing-merch-s-l-logotipom](https://cifra.r00m.ru/pages/landing-merch-s-l-logotipom.html): Сувенирная продукция с нанесением: кружки, ручки, брендированная одежд
+- [landing-nakleyki-i-plenki](https://cifra.r00m.ru/pages/landing-nakleyki-i-plenki.html): Печать на самоклеящихся материалах в Ижевске: наклейки, этикетки, плён
+- [landing-odezhda-i-sumki](https://cifra.r00m.ru/pages/landing-odezhda-i-sumki.html): Брендирование одежды и сумок в Ижевске: футболки, бейсболки, кепки, рю
+- [landing-podarki-i-gravirovka](https://cifra.r00m.ru/pages/landing-podarki-i-gravirovka.html): Сувенирная продукция в Ижевске: брелки, сумки, рюкзаки, награды, подар
+- [landing-ruchki-s-naneseniem](https://cifra.r00m.ru/pages/landing-ruchki-s-naneseniem.html): Печать на ручках в Ижевске: металлические ручки с покрытием софт-тач, 
+- [landing-shirokoformatnaya-i-interyer](https://cifra.r00m.ru/pages/landing-shirokoformatnaya-i-interyer.html): Печать широкоформатная в Ижевске: баннеры, плёнка, ткань, постерная бу
+- [landing-shokolad-s-logotipom](https://cifra.r00m.ru/pages/landing-shokolad-s-logotipom.html): Шоколад с вашим логотипом: плитка 5 г в коробке, подарочные наборы с о
+- [landing-stendy-i-mobilnye-stendy](https://cifra.r00m.ru/pages/landing-stendy-i-mobilnye-stendy.html): Стенды и таблички, ролл-апы, штендеры, пресс-воллы и L-баннеры в Ижевс
+- [landing-uf-pechat-i-dop-uslugi](https://cifra.r00m.ru/pages/landing-uf-pechat-i-dop-uslugi.html): Допуслуги печати в Ижевске: УФ-печать, ламинация, фольгирование, тисне
+- [landing-upakovka](https://cifra.r00m.ru/pages/landing-upakovka.html): Изготовление упаковки в Ижевске: вырубные коробки, пакеты, папки, конв
+- [landing-vizitki-i-identifikaciya](https://cifra.r00m.ru/pages/landing-vizitki-i-identifikaciya.html): Печать визиток, бирок, бейджей и пластиковых карт в Ижевске. Расчёт по
+
+## Методика
+- [methodology](https://cifra.r00m.ru/pages/methodology.html): Откуда взяты все цифры и как они считались
+- [numbers](https://cifra.r00m.ru/pages/numbers.html): Сверка противоречивых чисел и что оказалось верным
+
+## План
+- [roadmap](https://cifra.r00m.ru/pages/roadmap.html): План на 90 дней по неделям, быстрые победы, доступы
+- [marketing](https://cifra.r00m.ru/pages/marketing.html): Маркетинг-план и KPI продвижения
+- [wm-plan](https://cifra.r00m.ru/pages/wm-plan.html): Спринты по Вебмастеру и критерии приёмки
+- [plan-3m](https://cifra.r00m.ru/pages/plan-3m.html): План работ на 3 месяца: расчистка, семантика, деньги
+- [plan-6m](https://cifra.r00m.ru/pages/plan-6m.html): План продвижения на 4-6 месяцев из выгрузок Метрики
+- [workorder](https://cifra.r00m.ru/pages/workorder.html): Задание на месяц 1: пять технических правок с проверкой
+- [page-plan](https://cifra.r00m.ru/pages/page-plan.html): 627 фраз, 21 целевая страница, 59 фраз без страницы
+
+## Резюме
+- [](https://cifra.r00m.ru/): Что чинить первым, главные цифры и живые данные из кабинетов
+
+## Лендинги
+
+- inzhenernaya-pechat: https://cifra.r00m.ru/pages/landing-inzhenernaya-pechat.html, полная копия https://cifra.r00m.ru/demos/inzhenernaya-pechat/index.html
+- kruzhki-i-posuda: https://cifra.r00m.ru/pages/landing-kruzhki-i-posuda.html, полная копия https://cifra.r00m.ru/demos/kruzhki-i-posuda/index.html
+- kvartalnyy-kalendar-2027: https://cifra.r00m.ru/pages/landing-kvartalnyy-kalendar-2027.html, полная копия https://cifra.r00m.ru/demos/kvartalnyy-kalendar-2027/index.html
+- listovki-i-bloknoty: https://cifra.r00m.ru/pages/landing-listovki-i-bloknoty.html, полная копия https://cifra.r00m.ru/demos/listovki-i-bloknoty/index.html
+- magnity-vinilovye: https://cifra.r00m.ru/pages/landing-magnity-vinilovye.html, полная копия https://cifra.r00m.ru/demos/magnity-vinilovye/index.html
+- melenie-suvenery: https://cifra.r00m.ru/pages/landing-melenie-suvenery.html, полная копия https://cifra.r00m.ru/demos/melenie-suvenery/index.html
+- merch-s-l-logotipom: https://cifra.r00m.ru/pages/landing-merch-s-l-logotipom.html, полная копия https://cifra.r00m.ru/demos/merch-s-l-logotipom/index.html
+- nakleyki-i-plenki: https://cifra.r00m.ru/pages/landing-nakleyki-i-plenki.html, полная копия https://cifra.r00m.ru/demos/nakleyki-i-plenki/index.html
+- odezhda-i-sumki: https://cifra.r00m.ru/pages/landing-odezhda-i-sumki.html, полная копия https://cifra.r00m.ru/demos/odezhda-i-sumki/index.html
+- podarki-i-gravirovka: https://cifra.r00m.ru/pages/landing-podarki-i-gravirovka.html, полная копия https://cifra.r00m.ru/demos/podarki-i-gravirovka/index.html
+- ruchki-s-naneseniem: https://cifra.r00m.ru/pages/landing-ruchki-s-naneseniem.html, полная копия https://cifra.r00m.ru/demos/ruchki-s-naneseniem/index.html
+- shirokoformatnaya-i-interyer: https://cifra.r00m.ru/pages/landing-shirokoformatnaya-i-interyer.html, полная копия https://cifra.r00m.ru/demos/shirokoformatnaya-i-interyer/index.html
+- shokolad-s-logotipom: https://cifra.r00m.ru/pages/landing-shokolad-s-logotipom.html, полная копия https://cifra.r00m.ru/demos/shokolad-s-logotipom/index.html
+- stendy-i-mobilnye-stendy: https://cifra.r00m.ru/pages/landing-stendy-i-mobilnye-stendy.html, полная копия https://cifra.r00m.ru/demos/stendy-i-mobilnye-stendy/index.html
+- uf-pechat-i-dop-uslugi: https://cifra.r00m.ru/pages/landing-uf-pechat-i-dop-uslugi.html, полная копия https://cifra.r00m.ru/demos/uf-pechat-i-dop-uslugi/index.html
+- upakovka: https://cifra.r00m.ru/pages/landing-upakovka.html, полная копия https://cifra.r00m.ru/demos/upakovka/index.html
+- vizitki-i-identifikaciya: https://cifra.r00m.ru/pages/landing-vizitki-i-identifikaciya.html, полная копия https://cifra.r00m.ru/demos/vizitki-i-identifikaciya/index.html

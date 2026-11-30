@@ -364,3 +364,33 @@ h2:hover .section-anchor, h3:hover .section-anchor { opacity: 1; }
   .toc-card, .to-top, .section-anchor { transition: none; }
   .toc-card:hover { transform: none; }
 }
+
+
+/* Выпадающий список лендингов. На узком экране список становится
+   обычным потоком: и открыть его можно только по касанию, в мобильном меню наведение недоступно. */
+.nav-dropdown { position: relative; }
+.nav-dropdown-btn {
+  appearance: none; border: 0; background: transparent; cursor: pointer;
+  color: inherit; font: inherit; padding: .35rem .55rem;
+}
+.nav-dropdown-list {
+  display: none; position: absolute; right: 0; top: 100%; z-index: 50;
+  min-width: 15rem; max-height: 70vh; overflow: auto;
+  background: var(--color-bg-elevated); border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-2); padding: .35rem;
+}
+.nav-dropdown:hover .nav-dropdown-list,
+.nav-dropdown:focus-within .nav-dropdown-list { display: block; }
+.nav-dropdown-link {
+  display: block; padding: .3rem .5rem; text-decoration: none;
+  color: inherit; font-size: var(--text-sm);
+}
+.nav-dropdown-link:hover, .nav-dropdown-link:focus { background: var(--color-accent-bg); }
+@media (max-width: 640px) {
+  .nav-dropdown-list {
+    position: static; display: grid; grid-template-columns: 1fr 1fr;
+    max-height: none; box-shadow: none; border: 0;
+  }
+  .nav-dropdown:hover .nav-dropdown-list,
+  .nav-dropdown:focus-within .nav-dropdown-list { display: grid; }
+}

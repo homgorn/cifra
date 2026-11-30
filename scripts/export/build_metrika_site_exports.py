@@ -54,14 +54,23 @@ VISITS, USERS = 0, 1
 
 
 def latest_day():
+    # data/exports/ в gitignore, поэтому на GitHub Actions папки нет
+    # вообще. Раньше здесь былоraise SystemExit, и весь воркфлоу падал
+    # на первом же шаге пересборки: раннер работает, но данных нет.
+    # Отсутствие выгрузки это не ошибка сборки сайта, а отсутствие
+    # шага экспорта, который на push намеренно не запускается.
+    if not os.path.isdir(MT_ROOT):
+        return None
     days = sorted(d for d in os.listdir(MT_ROOT)
                   if os.path.isdir(os.path.join(MT_ROOT, d)))
-    if not days:
-        raise SystemExit("нет ни одного среза Метрики в data/exports/metrica")
-    return days[-1]
+    return days[-1] if days else None
 
 
 DAY = latest_day()
+if not DAY:
+    print("нет срезов Метрики в %s, шаг пропущен. Это ожидаемо на push: "
+          "экспорт API по событию push не запускается." % MT_ROOT)
+    sys.exit(0)
 API = os.path.join(MT_ROOT, DAY)
 CUTS = os.path.join(API, "cuts")
 IDX = os.path.join(CUTS, "_index.json")

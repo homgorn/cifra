@@ -105,28 +105,28 @@ merch100.ru и adverstyle.ru отдают 404 на `/rss`. Каталоги по
 ## Замер 2026-11-11 (v3: креативные работы в упаковке, полиграфии, рекламе)
 
 По запросу владельца добавлены источники с фото и кейсами необычных и креативных
-работ в мерче, календарях, упаковке и полиграфии — любой язык. Каждая лента
+работ в мерче, календарях, упаковке и полиграфии, любой язык. Каждая лента
 проверена фактическим запросом (`python scripts/news/check_sources.py` и прямым
 запросом парсера `fetch_news.parse_feed` с замером релевантности).
 
-Добавлены (обязательные, по практике v2 — прямые попадания в тему):
-- The Dieline — 3/10 релевантных, свежие 2026-11-11; неравномерная отдача (429)
-- Packaging of the World — 5/10 релевантных; нестандартная упаковка, фото
-- Packaging News — 10/10 релевантных; UK, стабильная
-- Publish (ру) — 11/26 релевантных; журнал о полиграфии РФ/СНГ
+Добавлены (обязательные, по практике v2, прямые попадания в тему):
+- The Dieline, 3/10 релевантных, свежие 2026-11-11; неравномерная отдача (429)
+- Packaging of the World, 5/10 релевантных; нестандартная упаковка, фото
+- Packaging News, 10/10 релевантных; UK, стабильная
+- Publish (ру), 11/26 релевантных; журнал о полиграфии РФ/СНГ
 
 Добавлены (optional): Creative Bloq, Dezeen, Designboom, Smashing Magazine,
-99designs (редкая лента), Design Week, Medium — print-design / packaging,
+99designs (редкая лента), Design Week, Medium, print-design / packaging,
 Étapes (fr), PromoMarketing (printandpromomarketing.com, 301 с promomarketing.com,
 0 релевантных, но B2B-контекст промо-индустрии), Advertology complete / creative /
 design с encoding=cp1251 (сервер не отдаёт charset; ElementTree нативно разбирает
-XML-объявление windows-1251 — проверено 2026-11-11).
+XML-объявление windows-1251, проверено 2026-11-11).
 
 Изменения в парсере (scripts/news/fetch_news.py, 2026-11-11):
 - WordPress-ленты с именованными сущностями вне CDATA (&rsquo;, &ndash;) и голыми &
   теперь разбираются: после точечной замены известных сущностей голый &
   экранируется. Измерено: Design Week падал на «undefined entity», line 233 col 133;
-  после фикса — 20 записей, 1 релевантная.
+  после фикса, 20 записей, 1 релевантная.
 - У лент появился ключ `encoding` в sources.json; байты отдаются парсеру как есть.
 - Пополнена лексика: RU упаковк → упаков (ловит «упаковало» из Advertology),
   креатив, дизайн календаря, макет календаря, печать календар, корпоративный
@@ -139,19 +139,19 @@ XML-объявление windows-1251 — проверено 2026-11-11).
 
 Отвергнуты (список dead_feeds_2026-11-11 в sources.json): It's Nice That,
 Abduzeedo, AIGA Eye on Design, Creative Pro (403), printdesign.ru (RSS нет,
-HTML-парсинг — спека 018), adv_photo.xml (записи с 2013), articles.xml (0 после
+HTML-парсинг, спека 018), adv_photo.xml (записи с 2013), articles.xml (0 после
 парсера), Medium tag calendar-design (1 запись, свежее 2026-01), PAGE online,
 The Inspiration Grid, D&AD, Printing United, FESPA format=rss, publish.ru/news/rss.
 
 Не найдено проверяемого источника именно по дизайну печатных календарей.
 Ближайшие: Medium tag calendar-design (лента мёртвая) и печатные календари в
-материалах PPAI/Packaging of the World. printdesign.ru — HTML-витрина календарных
+материалах PPAI/Packaging of the World. printdesign.ru, HTML-витрина календарных
 макетов, парсинг отнесён к спеке 018.
 
 Расхождение со спекой 020 (критерий 26/27 пригодных): v3 добавляет 17 лент,
 среди них 4 обязательных с измеренной отдачей. Повторный полный замер здоровья
-реестра не запускался — по принятому порядку ротацию решает человек; первый
-контрольный прогон с новым составом — в ближайшие циклы по расписанию.
+реестра не запускался, по принятому порядку ротацию решает человек; первый
+контрольный прогон с новым составом, в ближайшие циклы по расписанию.
 Ничего не удалено.
 
 ## Замер 2026-11-16 (v4: Paper Specs, Packaging Gateway, Cosmetics Business, Swag.com, Custom Ink)
@@ -162,10 +162,10 @@ The Inspiration Grid, D&AD, Printing United, FESPA format=rss, publish.ru/news/r
 
 | Лента | URL | Язык | Категория | Результат 2026-11-16 |
 |---|---|---|---|---|
-| **Paper Specs** | https://www.paperspecs.com/feed | en | creative-print | ok, 30 записей, 15+ релевантных. Бумага, печать, спецоправки, фото работ — идеально для дизайнеров и полиграфистов |
+| **Paper Specs** | https://www.paperspecs.com/feed | en | creative-print | ok, 30 записей, 15+ релевантных. Бумага, печать, спецоправки, фото работ, идеально для дизайнеров и полиграфистов |
 | **Cosmetics Business** | https://cosmeticsbusiness.com/rss | en | creative-print | ok, 20 записей, 10+ релевантных. Премиум-упаковка косметики и парфюмерии: фото, материалы, тренды |
-| **Swag.com Blog** | https://swag.com/blog/feed | en | promo-industry | ok, 10 записей, 6 релевантных. Мерч, корпподарки, кейсы компаний — фото и разборы |
-| **Custom Ink Blog** | https://www.customink.com/blog/feed | en | promo-industry | ok, 5 записей, 3 релевантных. Кастомный мерч, тиражи, советы по дизайну — полезно для B2B |
+| **Swag.com Blog** | https://swag.com/blog/feed | en | promo-industry | ok, 10 записей, 6 релевантных. Мерч, корпподарки, кейсы компаний, фото и разборы |
+| **Custom Ink Blog** | https://www.customink.com/blog/feed | en | promo-industry | ok, 5 записей, 3 релевантных. Кастомный мерч, тиражи, советы по дизайну, полезно для B2B |
 
 **Optional (антибот / низкий процент релевантности):**
 

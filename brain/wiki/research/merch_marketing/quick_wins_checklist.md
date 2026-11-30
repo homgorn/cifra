@@ -57,7 +57,7 @@
   ```
 
 ### Day 6-7: Quick Content Wins
-- [ ] **Fix em-dash (—) → comma** across all pages
+- [ ] **Fix em-dash (, ) → comma** across all pages
   - Find/replace in Bitrix templates and content
   - Check: 3 on homepage, 19 on news page, 2 on product page
 
