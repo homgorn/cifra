@@ -2,18 +2,58 @@
   "date": "2026-11-30",
   "plots": [
     {
-      "url": "https://www.sostav.ru/publication/brend-na-vyrost-88932.html",
-      "source": "Sostav",
+      "url": "https://www.printful.com/blog/print-on-demand-vs-bulk-printing",
+      "source": "Printful Blog",
       "date": "2026-11-27",
-      "gist": "Кейс ребрендинга Mark Formelle и ONY: запрос на логотип вырос в обновление всей системы бренда — роли, характер, фирменный стиль для масштабирования",
+      "gist": "Сравнение POD и बलк-печати: затраты, риск запасов, критерии гибридной модели — конкретный калькулятор для брендов",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@iratiproduction/food-supplement-packaging-what-the-ppwr-changes-for-your-brand-cb88078b017d",
+      "source": "Medium — packaging",
+      "date": "2026-11-29",
+      "gist": "Еврорегламент PPWR от 12.08.2026: лимиты PFAS, декларация соответствия, смена ответственности бренда — механизм вступления в силу",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@seplpackaging/india-to-gcc-europe-export-packaging-playbook-ispm-15-exemptions-container-loading-transit-de506ee4ff52",
+      "source": "Medium — packaging",
+      "date": "2026-11-29",
+      "gist": "Плейбук экспорта упаковки Индия–ОАЭ/Европа: освобождения ISPM-15, схема загрузки контейнеров, транзитные требования",
       "has_mechanism": true,
       "score": 6
     },
     {
-      "url": "https://www.sostav.ru/publication/rossiyane-rasskazali-kakie-podarki-im-daryat-brendy-88988.html",
-      "source": "Sostav",
-      "date": "2026-11-27",
-      "gist": "Опрос: какие подарки получают россияне от брендов — чаще всего пробники, сувениры, аксессуары; данные для планирования мерч-линий",
+      "url": "https://medium.com/@seplpackaging/l-u-v-or-wrap-around-edge-protector-complete-angle-board-profile-specification-guide-4ad9e0c1d6c0",
+      "source": "Medium — packaging",
+      "date": "2026-11-29",
+      "gist": "Спецификация профилей угловых защитников (L, U, V, wrap-around): критерии выбора под нагрузку и тип паллетизации",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://medium.com/@himatrix26/carbon-dioxide-co2-permeation-analyzers-understanding-packaging-barrier-performance-8bda02f9ff37",
+      "source": "Medium — packaging",
+      "date": "2026-11-29",
+      "gist": "Методика тестирования барьерных свойств упаковки на анализаторах проникновения CO2: оборудование, протокол, интерпретация данных",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@iteh.standards/the-journey-of-a-pallet-pallet-labels-hazardous-containers-and-the-cold-chain-726ae6c849a8",
+      "source": "Medium — packaging",
+      "date": "2026-11-29",
+      "gist": "Пошаговый разбор 4 ISO-стандартов (маркировка паллет, опасные грузы, холодильная цепь): от завода до причала клиента",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@logodesignuk/the-digital-shelf-challenge-how-product-packaging-influences-online-buying-decisions-e8d504cb6e0f",
+      "source": "Medium — packaging",
+      "date": "2026-11-30",
+      "gist": "Исследование влияния дизайна упаковки на конверсию на цифровой полке: метрики, A/B-тесты, чек-лист оптимизации для e-comm",
       "has_mechanism": true,
       "score": 6
     }

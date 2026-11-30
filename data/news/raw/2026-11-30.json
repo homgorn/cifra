@@ -1,8 +1,20 @@
 {
   "date": "2026-11-30",
-  "collected_at": "2026-11-30T00:06:17.090198+00:00",
+  "collected_at": "2026-11-30T06:06:05.303969+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "6973962a9a1d3bc3fe20",
+      "title": "The Digital Shelf Challenge: How Product Packaging Influences Online Buying Decisions",
+      "link": "https://medium.com/@logodesignuk/the-digital-shelf-challenge-how-product-packaging-influences-online-buying-decisions-e8d504cb6e0f?source=rss------packaging-5",
+      "summary": "When customers shop in physical stores, they can pick up products, examine their packaging and compare different options. Online shopping&#x2026; Continue reading on Medium »",
+      "date": "2026-11-30T05:51:04+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "e0905a185902b9c4048a",
       "title": "Food supplement packaging: what the PPWR changes for your brand",
@@ -136,18 +148,6 @@
       "is_new": true
     },
     {
-      "hash": "34b053ecb4019c1ccebc",
-      "title": "ASMR в маркетинге: как звук помогает продвигать и продавать продукт",
-      "link": "https://www.sostav.ru/publication/asmr-v-marketinge-kak-zvuk-pomogaet-prodvigat-i-prodavat-produkt-88943.html",
-      "summary": "Как брендам продавать с помощью звука",
-      "date": "2026-11-27T17:56:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
       "hash": "2d5ff6fa16a6f62534b9",
       "title": "У зумеров появился свой код. Бренд «КОД5» с хайповыми новинками зашёл на полку «Пятёрочки»",
       "link": "https://www.cossa.ru/news/352553/",
@@ -157,18 +157,6 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "e96b14bf1901d138d8be",
-      "title": "Бренд на вырост: как Mark Formelle и ONY подготовили айдентику к масштабированию",
-      "link": "https://www.sostav.ru/publication/brend-na-vyrost-88932.html",
-      "summary": "Запрос на новый логотип вырос в обновление всего бренда: его роли, характера и фирменного стиля",
-      "date": "2026-11-27T15:30:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 6,
       "is_new": true
     },
     {
@@ -338,7 +326,7 @@
       "url": "https://digiday.com/feed/",
       "status": "ok",
       "found": 15,
-      "fresh": 1,
+      "fresh": 6,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -358,7 +346,7 @@
       "url": "https://www.adweek.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 3,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -478,7 +466,7 @@
       "url": "https://www.retail.ru/rss/news/",
       "status": "ok",
       "found": 30,
-      "fresh": 25,
+      "fresh": 23,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -499,8 +487,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 7,
-      "new": 7,
+      "relevant": 5,
+      "new": 5,
       "error": ""
     },
     {
@@ -508,7 +496,7 @@
       "url": "https://thedieline.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 1,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -649,8 +637,8 @@
       "status": "ok",
       "found": 10,
       "fresh": 10,
-      "relevant": 5,
-      "new": 5,
+      "relevant": 6,
+      "new": 6,
       "error": ""
     },
     {
@@ -681,7 +669,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.advertology.ru', port=443): Read timed out. (read timeout=25)"
     },
     {
       "name": "Advertology — ru-creative (creative)",
