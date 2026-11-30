@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "plots": [
+    {
+      "url": "https://www.ppai.org/media-hub/ppai-research-merch-revenue-rises-but-supply-chain-imbalance-remains/",
+      "source": "PPAI",
+      "date": "2026-11-30",
+      "gist": "PPAI bi-monthly survey: distributor revenue +3.2%, supplier revenue growing, supply chain imbalance persists",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-11-30",
+      "gist": "L-shape, V-shape, self-adhesive edge protectors: Indian plants cut transit damage costs with specific profiles",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://cosmeticsbusiness.com/henkel-teams-up-with-wwf-germany",
+      "source": "Cosmetics Business",
+      "date": "2026-11-30",
+      "gist": "Henkel + WWF Germany partnership for packaging circularity, 100% recyclable target, EPR programme",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://medium.com/@topvisiopackaging/die-cutting-process-for-gift-boxes-from-cutting-die-to-clean-box-parts-08181042f96a?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-11-30",
+      "gist": "Die cutting process for gift boxes: custom steel-rule die, heavy press, exact flat shapes that fold into boxes",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.cossa.ru/trends/352475/",
+      "source": "Cossa",
+      "date": "2026-11-30",
+      "gist": "Brand presence in AI audit methodology: how to check what AI knows, why competitors recommended, what to change",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@wajahat03154/how-us-e-commerce-brands-are-cutting-custom-packaging-costs-in-2026-15abfee1069f?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-11-30",
+      "gist": "US DTC brands cutting custom packaging costs: MOQ workarounds, digital print, gang runs, standard sizes",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://medium.com/@rainacdhk/how-can-one-supplier-help-coordinate-packaging-production-schedules-8cfafeb2a5a6?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-11-30",
+      "gist": "Single supplier coordinating packaging production schedules: consolidated forecasting, shared calendar, buffer stock",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.cossa.ru/cases/352414/",
+      "source": "Cossa",
+      "date": "2026-11-30",
+      "gist": "Post-view conversion attribution methodology: CPA 2145 rub, optic shift from last-click to view-through measurement",
+      "has_mechanism": true,
+      "score": 7
+    }
+  ]
+}
