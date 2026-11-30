@@ -1,8 +1,140 @@
 {
   "date": "2026-11-30",
-  "collected_at": "2026-11-30T06:06:05.303969+00:00",
+  "collected_at": "2026-11-30T12:06:17.913995+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "4905b7ebe6e9b5ad53c2",
+      "title": "Игра «вдолгую»: зачем бренду создавать собственное медиа и растить свою аудиторию",
+      "link": "https://www.cossa.ru/trends/352473/",
+      "summary": "Собственные медиа как долгосрочный актив.",
+      "date": "2026-11-30T14:15:00+03:00",
+      "source": "Cossa",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "b0e626f8a42913688530",
+      "title": "Свернуть к кастелю: как построить ивент вокруг любопытства",
+      "link": "https://www.sostav.ru/publication/svernut-k-kastelyu-88843.html",
+      "summary": "Бренд Casademont собрал гостей на юге и предложил им довериться новому",
+      "date": "2026-11-30T14:00:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "511723e3b2377f974367",
+      "title": "Откровенно про брендформанс: как найти источник post-view-конверсий с CPA 2145 рублей",
+      "link": "https://www.cossa.ru/cases/352414/",
+      "summary": "Смена оптики помогла добиться результата",
+      "date": "2026-11-30T13:05:00+03:00",
+      "source": "Cossa",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "45fddc515a192d951d8b",
+      "title": "«ВинЛаб»: осенью продажи виски, коньяка и бренди выросли на 8%",
+      "link": "https://www.retail.ru/news/vinlab-osenyu-prodazhi-viski-konyaka-i-brendi-vyrosli-na-8--30-noyabrya-2026-285078/",
+      "summary": "",
+      "date": "2026-11-30T12:43:15+03:00",
+      "source": "Retail.ru News",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "a6f6434e38d7d41c4160",
+      "title": "Henkel teams up with WWF Germany to advance packaging circularity",
+      "link": "https://cosmeticsbusiness.com/henkel-teams-up-with-wwf-germany",
+      "summary": "The partnership complements German consumer giant Henkel’s own packaging targets, which includes aims to make 100% of its packaging recyclable, while also supporting WWF Germany’s Extended Producer Responsibility (EPR) programme",
+      "date": "2026-11-30T11:53:00+00:00",
+      "source": "Cosmetics Business",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 4,
+      "is_new": true
+    },
+    {
+      "hash": "58d2e8b405a55b3c99c0",
+      "title": "Что покупатель прощает бренду, а что нет: доставка как точка невозврата в лояльности | New-Retail.ru",
+      "link": "https://new-retail.ru/business/e_commerce/chto_pokupatel_proshchaet_brendu_a_chto_net_dostavka_kak_tochka_nevozvrata_v_loyalnosti/",
+      "summary": "Не каждый сбой в доставке стоит бренду клиента - разбираемся, что покупатель прощает, а что нет, и как действовать, когда заказ уже сорвался.",
+      "date": "2026-11-30T10:00:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "cccf2eade6c87bd623b6",
+      "title": "Выручка «Почты России» от логистических и складских услуг выросла на 90% | New Retail",
+      "link": "https://new-retail.ru/novosti/retail/vyruchka_pochty_rossii_ot_logisticheskikh_i_skladskikh_uslug_vyrosla_na_90/",
+      "summary": "Выручка «Почты России» за январь-сентябрь 2026 года увеличилась на 4,6% год к году, до 168 млрд руб., а операционные расходы сократились на 2,1%. Выручка от коммерческих направлений выросла на 12%, или на 2,5 млрд руб.",
+      "date": "2026-11-30T09:30:00+03:00",
+      "source": "New Retail",
+      "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "ca150a155ee8418e2bc5",
+      "title": "How US E-Commerce Brands Are Cutting Custom Packaging Costs in 2026",
+      "link": "https://medium.com/@wajahat03154/how-us-e-commerce-brands-are-cutting-custom-packaging-costs-in-2026-15abfee1069f?source=rss------packaging-5",
+      "summary": "Launching a retail or direct-to-consumer brand in the United States often hits an unexpected roadblock: custom packaging minimum order&#x2026; Continue reading on Medium »",
+      "date": "2026-11-30T09:10:56+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 3,
+      "is_new": true
+    },
+    {
+      "hash": "21a3509266eef2b84d49",
+      "title": "How Can One Supplier Help Coordinate Packaging Production Schedules?",
+      "link": "https://medium.com/@rainacdhk/how-can-one-supplier-help-coordinate-packaging-production-schedules-8cfafeb2a5a6?source=rss------packaging-5",
+      "summary": "Quick Answer Continue reading on Medium »",
+      "date": "2026-11-30T09:08:46+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "e342b6d99060ebb866aa",
+      "title": "Cosmetic Packaging Machinery Market Forecast: Industry Trends, Challenges, and Growth Opportunities",
+      "link": "https://tastytrends.medium.com/cosmetic-packaging-machinery-market-forecast-industry-trends-challenges-and-growth-opportunities-81d28bdb205e?source=rss------packaging-5",
+      "summary": "Market Overview Continue reading on Medium »",
+      "date": "2026-11-30T09:00:11+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "eb4801c56e2af7b96cb5",
+      "title": "Discreet Packaging for a Male Masturbator: What to Check",
+      "link": "https://medium.com/@dryuueu/discreet-packaging-for-a-male-masturbator-what-to-check-2c68fabd3f49?source=rss------packaging-5",
+      "summary": "Plain packaging can answer one privacy question. Sender details, delivery arrangements and payment records need their own checks. Continue reading on Medium »",
+      "date": "2026-11-30T06:11:25+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
     {
       "hash": "6973962a9a1d3bc3fe20",
       "title": "The Digital Shelf Challenge: How Product Packaging Influences Online Buying Decisions",
@@ -13,7 +145,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "e0905a185902b9c4048a",
@@ -25,91 +157,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 3,
-      "is_new": true
-    },
-    {
-      "hash": "4466c02e2eef71cb666e",
-      "title": "The Journey of a Pallet: Labels, Hazardous Containers and the Cold Chain",
-      "link": "https://medium.com/@iteh.standards/the-journey-of-a-pallet-labels-hazardous-containers-and-the-cold-chain-726ae6c849a8?source=rss------packaging-5",
-      "summary": "Four ISO packaging and logistics standards, followed from the factory floor to the customer&#x2019;s dock Continue reading on Medium »",
-      "date": "2026-11-29T15:16:01+00:00",
-      "source": "Medium — packaging",
-      "category": "creative-print",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "41350dda57a9c9113fd9",
-      "title": "Carbon Dioxide (CO2) Permeation Analyzers: Understanding Packaging Barrier Performance",
-      "link": "https://medium.com/@himatrix26/carbon-dioxide-co2-permeation-analyzers-understanding-packaging-barrier-performance-8bda02f9ff37?source=rss------packaging-5",
-      "summary": "Packaging plays an important role in protecting products from external environmental conditions. In industries such as food and beverages&#x2026; Continue reading on Medium »",
-      "date": "2026-11-29T14:04:06+00:00",
-      "source": "Medium — packaging",
-      "category": "creative-print",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "fa4be876842180586e77",
-      "title": "L, U, V or Wrap-Around Edge Protector? Complete Angle Board Profile Specification Guide",
-      "link": "https://medium.com/@seplpackaging/l-u-v-or-wrap-around-edge-protector-complete-angle-board-profile-specification-guide-4ad9e0c1d6c0?source=rss------packaging-5",
-      "summary": "&#x201C;Send us a quote for edge protectors&#x201D; is one of the most common enquiries a packaging plant receives, and one of the least useful, because&#x2026; Continue reading on Medium »",
-      "date": "2026-11-29T07:33:08+00:00",
-      "source": "Medium — packaging",
-      "category": "creative-print",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "b79b779c284e835a02ec",
-      "title": "India-to-GCC & Europe Export Packaging Playbook: ISPM-15 Exemptions, Container Loading & Transit…",
-      "link": "https://medium.com/@seplpackaging/india-to-gcc-europe-export-packaging-playbook-ispm-15-exemptions-container-loading-transit-de506ee4ff52?source=rss------packaging-5",
-      "summary": "Indian exporters shipping to the UAE, Saudi Arabia, Europe and the US keep running into the same three packaging costs: wooden-pallet&#x2026; Continue reading on Medium »",
-      "date": "2026-11-29T07:31:45+00:00",
-      "source": "Medium — packaging",
-      "category": "creative-print",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "981c97b443bfcdefe70e",
-      "title": "Британский оператор O2 отправил Backstreet Boys в космос",
-      "link": "https://www.sostav.ru/publication/britanskij-operator-o2-otpravil-backstreet-boys-v-kosmos-88993.html",
-      "summary": "Бренд объединил в рекламной кампании ностальгию по 1990-м и космическую эстетику",
-      "date": "2026-11-28T19:00:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "1e725bec186dbc1cf1dd",
-      "title": "«Яндекс» предложил пользователям Telegram позвонить «Алисе AI»",
-      "link": "https://www.sostav.ru/publication/yandeks-predlozhil-polzovatelyam-telegram-pozvonit-alise-ai-88992.html",
-      "summary": "Команда нейросети запустила горячую линию в рамках промокампании режима «Действуй!»",
-      "date": "2026-11-28T18:01:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "71adab55c8c3f211846f",
-      "title": "Solzão нашел необычных амбассадоров для нового геля для душа",
-      "link": "https://www.sostav.ru/publication/solz-o-nashel-neobychnykh-ambassadorov-dlya-novogo-gelya-dlya-dusha-88991.html",
-      "summary": "Бренд взял под опеку четырех редких приматов в Московском зоопарке",
-      "date": "2026-11-28T15:52:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "9aa8dfdfb75678afa317",
@@ -121,31 +169,7 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "1a71fbd84e8f4d479e3b",
-      "title": "Россияне рассказали, какие подарки получали от брендов",
-      "link": "https://www.sostav.ru/publication/rossiyane-rasskazali-kakie-podarki-im-daryat-brendy-88988.html",
-      "summary": "Чаще всего это пробники продукции, сувениры или аксессуары",
-      "date": "2026-11-27T19:00:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 6,
-      "is_new": true
-    },
-    {
-      "hash": "0ed85a2067388c84e97e",
-      "title": "Цифровые чаевые как MarTech-тренд: от качества сервиса к удержанию клиентов",
-      "link": "https://www.sostav.ru/publication/tsifrovye-chaevye-kak-martech-trend-ot-kachestva-servisa-k-uderzhaniyu-klientov-88945.html",
-      "summary": "Как данные о чаевых и отзывах помогают премиум-брендам понять, за что их ценят клиенты и что улучшать в сервисе",
-      "date": "2026-11-27T18:11:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "2d5ff6fa16a6f62534b9",
@@ -157,67 +181,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "8b62049b9e9067a0c594",
-      "title": "Производители стали выпускать больше лекарств в крупных упаковках - данные RNC Pharma | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/proizvoditeli_lekarstv_stali_vypuskat_bolshe_lekarstv_v_krupnykh_upakovkakh_dannye_rnc_pharma/",
-      "summary": "Российские фармпроизводители за январь-октябрь 2026 года выпустили готовых лекарственных препаратов на 945,7 млрд руб., что на 16,8% больше, чем за аналогичный период прошлого года.",
-      "date": "2026-11-27T13:40:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "44a784a632a5668bf9fc",
-      "title": "«Яндекс Фабрика» открыла собственный интернет-магазин | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/yandeks_fabrika_otkryla_sobstvennyy_internet_magazin/",
-      "summary": "«Яндекс Фабрика» запустила собственные интернет-магазины четырёх брендов - Tuvio, Pragma, Commo и Muted, а также общий онлайн-магазин с товарами всех марок подразделения.",
-      "date": "2026-11-27T12:00:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "cb707b1912dac73ab715",
-      "title": "Не подрядчик, а партнёр: что получает бренд от работы с одной контент-командой годами",
-      "link": "https://www.cossa.ru/trends/352536/",
-      "summary": "",
-      "date": "2026-11-27T11:25:00+03:00",
-      "source": "Cossa",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "e2afdeaec0fd3c5186a3",
-      "title": "«Пятёрочка» расширяет портфель СТМ за счёт молодёжной линейки | New Retail",
-      "link": "https://new-retail.ru/novosti/retail/pyatyerochka_rasshiryaet_portfel_stm_za_schyet_molodyezhnoy_lineyki/",
-      "summary": "«Пятёрочка» запустила первую собственную торговую марку, ориентированную на молодёжную аудиторию. Под брендом КОД5 сеть будет продавать готовую еду, снеки, сладости и напитки.",
-      "date": "2026-11-27T09:30:00+03:00",
-      "source": "New Retail",
-      "category": "ru-retail",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "9ce4ea89d527822a7a22",
-      "title": "Print on Demand vs bulk printing: Which model fits your brand?",
-      "link": "https://www.printful.com/blog/print-on-demand-vs-bulk-printing",
-      "summary": "Compare Print on Demand vs bulk printing on upfront costs, unit prices, and inventory risk, and see when a hybrid model makes the most sense for your brand.",
-      "date": "2026-11-27T07:40:28+00:00",
-      "source": "Printful Blog",
-      "category": "print-on-demand",
-      "lang": "en",
-      "score": 3,
-      "is_new": true
+      "is_new": false
     }
   ],
   "health": [
@@ -226,9 +190,9 @@
       "url": "https://www.printful.com/blog/feed",
       "status": "ok",
       "found": 5,
-      "fresh": 3,
-      "relevant": 1,
-      "new": 1,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
       "error": ""
     },
     {
@@ -296,7 +260,7 @@
       "url": "https://www.contrado.com/blog/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -306,7 +270,7 @@
       "url": "https://www.marketingdive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 0,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -346,7 +310,7 @@
       "url": "https://www.adweek.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
+      "fresh": 6,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -406,7 +370,7 @@
       "url": "https://www.retaildive.com/feeds/news/",
       "status": "ok",
       "found": 10,
-      "fresh": 1,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -416,7 +380,7 @@
       "url": "https://www.practicalecommerce.com/feed",
       "status": "ok",
       "found": 30,
-      "fresh": 2,
+      "fresh": 3,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -446,9 +410,9 @@
       "url": "https://vc.ru/rss",
       "status": "ok",
       "found": 12,
-      "fresh": 12,
+      "fresh": 10,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -456,8 +420,8 @@
       "url": "https://www.cossa.ru/rss/",
       "status": "ok",
       "found": 20,
-      "fresh": 5,
-      "relevant": 2,
+      "fresh": 7,
+      "relevant": 3,
       "new": 2,
       "error": ""
     },
@@ -466,9 +430,9 @@
       "url": "https://www.retail.ru/rss/news/",
       "status": "ok",
       "found": 30,
-      "fresh": 23,
-      "relevant": 0,
-      "new": 0,
+      "fresh": 22,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -476,9 +440,9 @@
       "url": "https://new-retail.ru/rss/",
       "status": "ok",
       "found": 120,
-      "fresh": 24,
-      "relevant": 3,
-      "new": 3,
+      "fresh": 25,
+      "relevant": 2,
+      "new": 2,
       "error": ""
     },
     {
@@ -487,8 +451,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 5,
-      "new": 5,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -537,8 +501,8 @@
       "status": "ok",
       "found": 19,
       "fresh": 5,
-      "relevant": 0,
-      "new": 0,
+      "relevant": 1,
+      "new": 1,
       "error": ""
     },
     {
@@ -586,7 +550,7 @@
       "url": "https://www.designboom.com/feed/",
       "status": "ok",
       "found": 10,
-      "fresh": 10,
+      "fresh": 8,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -638,7 +602,7 @@
       "found": 10,
       "fresh": 10,
       "relevant": 6,
-      "new": 6,
+      "new": 4,
       "error": ""
     },
     {
@@ -669,7 +633,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.advertology.ru', port=443): Read timed out. (read timeout=25)"
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
     },
     {
       "name": "Advertology — ru-creative (creative)",
@@ -684,12 +648,12 @@
     {
       "name": "Advertology — ru-creative (design)",
       "url": "https://www.advertology.ru/rss/design.xml",
-      "status": "error",
-      "found": 0,
+      "status": "ok",
+      "found": 2,
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      "error": ""
     }
   ]
 }
