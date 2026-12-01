@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "plots": [
+    {
+      "url": "https://www.ppai.org/media-hub/ppai-research-merch-revenue-rises-but-supply-chain-imbalance-remains/",
+      "source": "PPAI",
+      "date": "2026-11-30",
+      "gist": "PPAI bi-monthly survey: distributor revenue +3.2%, supplier revenue growing, supply chain imbalance persists",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://impressionsmagazine.com/news/brikl-ai-ecommerce-platform-apparel-decorators/171136/",
+      "source": "Impressions",
+      "date": "2026-12-01",
+      "gist": "Brikl v3 launches AI-powered e-commerce platform for apparel decorators: branded online stores, on-demand bulk ordering, AI-driven automation",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@iratiproduction/supplement-packaging-bottle-jar-pouch-or-stick-pack-24fca453e768?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-12-01",
+      "gist": "Supplement packaging comparison: bottle, jar, pouch, stick pack — decision criteria for cost, convenience, shelf life, MOQ",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://www.retail.ru/news/superjob-6-iz-10-rossiyan-pokupayut-novogodnie-podarki-zaranee-a-1-iz-5-deystvue-1-dekabrya-2026-285124/",
+      "source": "Retail.ru News",
+      "date": "2026-12-01",
+      "gist": "SuperJob survey: 60% of Russians buy New Year gifts early, 20% act spontaneously — timing and budget implications for corporate merch",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://www.cossa.ru/trends/352475/",
+      "source": "Cossa",
+      "date": "2026-11-30",
+      "gist": "Brand presence in AI audit methodology: how to check what AI knows about brand, why competitors get recommended, what to change in communications",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.retail.ru/news/arnest-upakovochnye-resheniya-predstavila-pervyy-otchet-ob-ustoychivom-razvitii--30-noyabrya-2026-285110/",
+      "source": "Retail.ru News",
+      "date": "2026-11-30",
+      "gist": "Arnest Packaging Solutions publishes first sustainability report with low-carbon innovations: recycled content targets, carbon footprint reduction",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://medium.com/@eliteboxpackaging/smart-clothing-packaging-ideas-that-help-fashion-brands-stand-out-0ce1673b1a90?source=rss------packaging-5",
+      "source": "Medium — packaging",
+      "date": "2026-12-01",
+      "gist": "Smart clothing packaging ideas for fashion brands: unboxing experience, sustainable materials, reusable designs, brand differentiation",
+      "has_mechanism": true,
+      "score": 6
+    }
+  ]
+}
