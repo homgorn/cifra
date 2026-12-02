@@ -19,43 +19,43 @@ confidence: 8/10
 
 - **Ущерб от повреждений углов прячется в кредит-нотах, переработках и повторных отгрузках**: не в закупке упаковки, поэтому его режут первым при сжатии бюджета.
 - **Калькулятор Solution Enterprises считает годовой ущерб, стоимость защиты, возврат на рупию и точку безубыточности** по 5 входам: стоимость отгрузки в месяц, частота повреждений, доля угловых, паллет в месяц, стоимость защиты на паллету.
-- **Защита паллеты — 4 слоя**: исправная паллета, крайовые протекторы на 4 вертикальных угла, ремень/стрейч, блокировка/обвязка в фуре/контейнере. Пропуск слоя не компенсируется усилением другого.
-- **Три профиля под задачи**: L-shape для стандартных 90° углов (30-100 мм, 2,5-8 мм, 3-12 слоёв), V-shape для скошенных/закруглённых краёв, самоклеящийся — для ручных линий, где до натяжения ремня протектор успевает упасть.
-- **Спецификация «5 пlys» — недостаточно**: нужны профиль, размер ножки, толщина, число слоёв, марка бумаги, длина. В Индии ориентируются на BIS (Bureau of Indian Standards).
+- **Защита паллеты, 4 слоя**: исправная паллета, крайовые протекторы на 4 вертикальных угла, ремень/стрейч, блокировка/обвязка в фуре/контейнере. Пропуск слоя не компенсируется усилением другого.
+- **Три профиля под задачи**: L-shape для стандартных 90° углов (30-100 мм, 2,5-8 мм, 3-12 слоёв), V-shape для скошенных/закруглённых краёв, самоклеящийся, для ручных линий, где до натяжения ремня протектор успевает упасть.
+- **Спецификация «5 пlys», недостаточно**: нужны профиль, размер ножки, толщина, число слоёв, марка бумаги, длина. В Индии ориентируются на BIS (Bureau of Indian Standards).
 
 ## Почему это важно для рынка
 
-Транзитные повреждения углов — скрытая статья расходов. Компании не видят их в закупке, видят в кредит-нотах и пересортице [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5).
+Транзитные повреждения углов, скрытая статья расходов. Компании не видят их в закупке, видят в кредит-нотах и пересортице [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5).
 
 Методика даёт конкретный инструмент: калькулятор переводит «мы теряем коробки» в «мы теряем X рупий в год, защита стоит Y, безубыточность при частоте повреждений Z%». Это переводит разговор из «дорого» в «окупается при частоте > Z%».
 
 Четырехслойная модель (паллета + углы + ремень + блокировка) соответствует лучшим практикам ISTA и EUMOS. Пропуск любого слоя создаёт точку отказа, которую усилением других не закрыть.
 
-Подбор профиля под геометрию угла (L для 90°, V для фасок, самоклеящийся для ручных линий) решает проблему «протектор упал до натяжения» — частую причину отказа от защиты на малых и средних линиях. См. также: [Процесс штамповки подарочных коробок](2026-12-01-die-cutting-gift-boxes-process.md) — про контроль качества краёв при штамповке.
+Подбор профиля под геометрию угла (L для 90°, V для фасок, самоклеящийся для ручных линий) решает проблему «протектор упал до натяжения», частую причину отказа от защиты на малых и средних линиях. См. также: [Процесс штамповки подарочных коробок](2026-12-01-die-cutting-gift-boxes-process.md), про контроль качества краёв при штамповке.
 
 ## Что это значит для российского бизнеса
 
 В России прямых данных по калькулятору Solution Enterprises нет. По мировой практике (ISTA, EUMOS, GOST 33781-2016 «Тара упаковочная. Паллеты. Общие технические условия»):
 - Угловые повреждения составляют 30-50% всех транзитных претензий по гофротаре и коробкам.
-- Точка безубыточности крайовых протекторов при типичной стоимости защиты 15-30 руб/паллета и стоимости ущерба 500-2000 руб/паллета — частота повреждений 1-3%.
-- Российские линии упаковки: автоматика (стрейчера/ремонтеры) — L-shape стандартный; полуавтоматика/ручное натяжение — самоклеящийся критически важен; нестандартная тара (бочки, ящики с фаской) — V-shape.
+- Точка безубыточности крайовых протекторов при типичной стоимости защиты 15-30 руб/паллета и стоимости ущерба 500-2000 руб/паллета, частота повреждений 1-3%.
+- Российские линии упаковки: автоматика (стрейчера/ремонтеры), L-shape стандартный; полуавтоматика/ручное натяжение, самоклеящийся критически важен; нестандартная тара (бочки, ящики с фаской), V-shape.
 
-Для типографии «Цифра» и клиентов (производители мерча, еда, косметика): встроить калькулятор ущерба в коммерческое предложение на гофротару и коробки — перевести «дорого» в «окупается при X% брака».
+Для типографии «Цифра» и клиентов (производители мерча, еда, косметика): встроить калькулятор ущерба в коммерческое предложение на гофротару и коробки, перевести «дорого» в «окупается при X% брака».
 
 ## Практика для типографии
 
-- Добавить в КП на гофротару/коробки строку: «Крайовые протекторы L-shape 50x50x5 мм — 12 руб/паллета, точка безубыточности при браке >1,2%».
+- Добавить в КП на гофротару/коробки строку: «Крайовые протекторы L-shape 50x50x5 мм, 12 руб/паллета, точка безубыточности при браке >1,2%».
 - Предложить клиентам аудит спецификации тары: заменить «5 пlys» на полный набор параметров (профиль, ножка, толщина, слои, марка, длина).
-- Завести складские позиции L-shape 30x30, 50x50, 75x75 мм и самоклеящийся 50x50 — покрыть 80% запросов клиентов мерча и еды.
+- Завести складские позиции L-shape 30x30, 50x50, 75x75 мм и самоклеящийся 50x50, покрыть 80% запросов клиентов мерча и еды.
 
 ## Цифры со ссылками
 
 | Показатель | Значение | Источник |
 |---|---|---|
 | Слои защиты паллеты | 4 (паллета, углы, ремень/стрейч, блокировка) | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
-| L-shape: размер ножки | 30x30 — 100x100 мм | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
-| L-shape: толщина | 2,5 — 8 мм | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
-| L-shape: число слоёв | 3 — 12 пlys | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
+| L-shape: размер ножки | 30x30, 100x100 мм | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
+| L-shape: толщина | 2,5, 8 мм | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
+| L-shape: число слоёв | 3, 12 пlys | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
 | Входы калькулятора ущерба | 5 (стоимость отгрузки, частота, доля угловых, паллет/мес, стоимость защиты) | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
 | Выходы калькулятора | Годовой ущерб, стоимость защиты, возврат на рупию, точка безубыточности | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
 | Стандарт в Индии | BIS (Bureau of Indian Standards) | [Solution Enterprises](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5) |
@@ -66,7 +66,7 @@ confidence: 8/10
 Порог частоты угловых повреждений, при котором стоимость защиты равна экономии от предотвращенных повреждений. Ниже этой частоты протекторы убыточны.
 
 ### Какой протектор выбрать для ручной линии натяжения ремня?
-Самоклеящийся (self-adhesive) — клей на внутренних гранях держит протектор на месте пока оператор обходит паллету ремнем.
+Самоклеящийся (self-adhesive), клей на внутренних гранях держит протектор на месте пока оператор обходит паллету ремнем.
 
 ### Зачем нужен V-shape протектор?
 Для тары с фаской, скошенными или закруглёнными углами. L-shape на таком крае касается одной линией и съезжает в транзите.
@@ -80,9 +80,9 @@ confidence: 8/10
 ## Источники
 
 1. [L-Shape, V-Shape & Self-Adhesive Edge Protectors: How Indian Plants Cut Transit Damage Costs](https://medium.com/@seplpackaging/l-shape-v-shape-self-adhesive-edge-protectors-how-indian-plants-cut-transit-damage-costs-ee34004788b5?source=rss------packaging-5), Solution Enterprises, дата публикации 30.11.2026.
-2. [Transit Damage Cost Calculator](https://seplpackaging.com/resources/packaging-damage-cost-calculator/) — калькулятор производителя.
-3. [Pallet Load Protection Guide](https://seplpackaging.com/pallet-load-protection-guide/) — четырёхслойная модель защиты.
-4. [How to Write a Packaging Specification](https://seplpackaging.com/how-to-write-a-packaging-specification/) — требования к полной спецификации.
+2. [Transit Damage Cost Calculator](https://seplpackaging.com/resources/packaging-damage-cost-calculator/), калькулятор производителя.
+3. [Pallet Load Protection Guide](https://seplpackaging.com/pallet-load-protection-guide/), четырёхслойная модель защиты.
+4. [How to Write a Packaging Specification](https://seplpackaging.com/how-to-write-a-packaging-specification/), требования к полной спецификации.
 
 ---
 

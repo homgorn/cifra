@@ -149,11 +149,9 @@ nv = nv.replace('SUBBAR_SECTIONS = {"Вебмастер", "Дашборды", "�
                 'SUBBAR_SECTIONS = {"Вебмастер", "Дашборды", "Анализ", "План",\n'
                 '                   "Лендинги"}', 1)
 
-# SECTIONS — верхнее меню. Если раздела Лендинги нет, добавляем.
-if '"Лендинги"' not in re.search(r"SECTIONS = \[(.*?)\]", nv, re.S).group(1):
-    nv = re.sub(r'(SECTIONS = \[.*?)(\n\])',
-                lambda mm: mm.group(1) + '\n    ("Лендинги", "pages/landing-%s.html", "Лендинги"),' % slugs[0] + mm.group(2),
-                nv, count=1, flags=re.S)
+# В верхнее меню Лендинги не добавляем: там уже есть выпадающий
+# список с 17 ссылками. Раньше генератор добавлял и то и другое, и
+# в шапке стояло два пункта «Лендинги» одновременно.
 
 # Футер: отдельная колонка со всеми лендингами.
 ftr = re.search(r"FOOTER_COLS = \[(.*?)\n\]", nv, re.S)
@@ -292,3 +290,54 @@ except SyntaxError as e:
     print("ВНИМАНИЕ: validate_report не парсится:", e)
 
 print("\nготово")
+
+# --- блок на главной -----------------------------------------------------
+#
+# Раньше этот блок вставлялся одноразовым скриптом из temp, и при
+# пересборке не обновлялся. Перенесено сюда, чтобы карточки и заголовки
+# пересоздавались вместе со страницами-превью.
+IDX = os.path.join(SITE, "index.html")
+
+
+def clean_title(x):
+    # В конфигах заголовки содержат <br> как разметку. Показать его
+    # текстом на сайте отчёта нельзя: visibly получается «печать<br>визиток».
+    x = re.sub(r"<br\s*/?>", " ", str(x), flags=re.I)
+    x = re.sub(r"<[^>]+>", "", x)
+    return x.replace("&", "&amp;").replace("<", "&lt;")
+
+
+main = ['<!-- LANDINGS START -->',
+        '<section class="landings-preview" id="landings">',
+        '<h2>Лендинги: что показать клиенту</h2>',
+        '<p class="landings-note">Это превью. Формы на них не отправляют '
+        'заявки: рабочие страницы позже пойдут в Битрикс и его CRM. '
+        'Все лендинги прошли проверки по 27 гейтов каждый.</p>',
+        '<div class="landings-grid">']
+for _s in slugs:
+    _m = meta[_s]
+    main.append('<article class="landing-card">')
+    main.append('  <p class="landing-group">%s</p>'
+                % clean_title(_m["group"])[:40])
+    main.append('  <h4><a href="pages/landing-%s.html">%s</a></h4>'
+                % (_s, clean_title(_m["h1"])[:90]))
+    if _m["description"]:
+        main.append('  <p>%s</p>' % clean_title(_m["description"])[:180])
+    main.append('  <p class="landing-card-links">'
+                '<a href="demos/%s/index.html">Открыть лендинг</a> '
+                '<a href="pages/landing-%s.html">Описание</a></p>' % (_s, _s))
+    main.append('</article>')
+main.append('</div>')
+main.append('</section>')
+main.append('<!-- LANDINGS END -->')
+block = "\n".join(main)
+
+idx = open(IDX, encoding="utf-8").read()
+if "<!-- LANDINGS START -->" in idx:
+    idx = re.sub(r"<!-- LANDINGS START -->.*?<!-- LANDINGS END -->",
+                 block, idx, count=1, flags=re.S)
+else:
+    idx = idx.replace('<main class="page">',
+                      '<main class="page">\n' + block, 1)
+open(IDX, "w", encoding="utf-8", newline="\n").write(idx)
+print("ok: блок на главной пересоздан, %d карточек" % len(slugs))

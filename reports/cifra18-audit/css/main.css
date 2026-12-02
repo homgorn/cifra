@@ -990,3 +990,9 @@ tbody tr:hover td {
 .landing-card h4 { margin: 0 0 .4rem; }
 .landing-card p { color: var(--color-fg-muted); font-size: var(--text-sm); }
 .landing-card-links a { margin-right: 1rem; }
+
+
+.landing-group {
+  color: var(--color-accent); font-size: var(--text-xs);
+  text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .3rem;
+}

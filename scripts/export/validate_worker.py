@@ -72,7 +72,12 @@ def resolve(path):
 checked, bad = 0, []
 pages = ["index.html"] + sorted(
     os.path.basename(p) for p in
-    __import__("glob").glob(os.path.join(SITE, "pages", "*.html")))
+    __import__("glob").glob(os.path.join(SITE, "pages", "*.html"))
+    # Превью лендингов намеренно не лежат в воркере: это 30 МБ
+    # картинок и 17 страниц, для воркера жёсткий лимит 1 МиБ.
+    # Pages отдаёт их статикой, поэтому smoke не должен требовать
+    # от воркера роутов, которых там быть не может.
+    if not os.path.basename(p).startswith("landing-"))
 expect = [("/", 200), ("/index.html", 200)]
 for pg in pages:
     if pg == "index.html":

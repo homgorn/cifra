@@ -1,0 +1,89 @@
+[
+ {
+  "name": "main",
+  "path": "/",
+  "status": 200,
+  "failed": [],
+  "console": [],
+  "bad": {},
+  "info": {
+   "title": "Цифра18. Аудит продвижения. Резюме для руководителя",
+   "h1": 1,
+   "imgs": 0,
+   "brokenImgs": [],
+   "sheets": 4,
+   "bodyBg": "rgb(10, 14, 20)",
+   "bodyFont": "\"IBM Plex Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
+   "bodyColor": "rgb(232, 237, 242)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "links": 198
+  },
+  "shot": "C:\\susa ai\\2026 cifra audit\\brain\\wiki\\landings\\screens\\main.png"
+ },
+ {
+  "name": "landing-card",
+  "path": "/pages/landing-kvartalnyy-kalendar-2027.html",
+  "status": 200,
+  "failed": [],
+  "console": [],
+  "bad": {},
+  "info": {
+   "title": "Квартальный календарь 2027 с рекламными полями, доставка по всей России СДЭК, Типография «Цифра», Ижевск",
+   "h1": 1,
+   "imgs": 0,
+   "brokenImgs": [],
+   "sheets": 4,
+   "bodyBg": "rgb(10, 14, 20)",
+   "bodyFont": "\"IBM Plex Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
+   "bodyColor": "rgb(232, 237, 242)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "links": 103
+  },
+  "shot": "C:\\susa ai\\2026 cifra audit\\brain\\wiki\\landings\\screens\\landing-card.png"
+ },
+ {
+  "name": "landing-full",
+  "path": "/demos/kvartalnyy-kalendar-2027/index.html",
+  "status": 200,
+  "failed": [],
+  "console": [],
+  "bad": {},
+  "info": {
+   "title": "Квартальный календарь 2027 с рекламными полями, доставка по всей России СДЭК, Типография «Цифра», Ижевск",
+   "h1": 1,
+   "imgs": 15,
+   "brokenImgs": [
+    "assets/web/korobka-dlya-kalendarya__korobka.jpg",
+    "assets/web/map.png"
+   ],
+   "sheets": 2,
+   "bodyBg": "rgb(245, 245, 249)",
+   "bodyFont": "\"JetBrains Mono\", monospace",
+   "bodyColor": "rgb(34, 34, 34)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "links": 18
+  },
+  "shot": "C:\\susa ai\\2026 cifra audit\\brain\\wiki\\landings\\screens\\landing-full.png"
+ },
+ {
+  "name": "report",
+  "path": "/pages/plan-6m.html",
+  "status": 200,
+  "failed": [],
+  "console": [],
+  "bad": {},
+  "info": {
+   "title": "План продвижения на 4-6 месяцев",
+   "h1": 1,
+   "imgs": 0,
+   "brokenImgs": [],
+   "sheets": 4,
+   "bodyBg": "rgb(10, 14, 20)",
+   "bodyFont": "\"IBM Plex Sans\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", system-ui, sans-serif",
+   "bodyColor": "rgb(232, 237, 242)",
+   "mainBg": "rgba(0, 0, 0, 0)",
+   "links": 109
+  },
+  "shot": "C:\\susa ai\\2026 cifra audit\\brain\\wiki\\landings\\screens\\report.png"
+ }
+]
