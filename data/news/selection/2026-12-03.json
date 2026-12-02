@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "plots": [
+    {
+      "url": "https://impressionsmagazine.com/build-your-business/how-do-i-podcast-article-how-do-i-use-ai-in-my-decorated-apparel-shop/171140/",
+      "source": "Impressions",
+      "date": "2026-12-01",
+      "gist": "Case study: decorator Jesse Freeby built custom AI software platform 'Printflow' for his shop",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://cosmeticsbusiness.com/ppwr-is-changing-cosmetic-packaging-is-your-portfolio",
+      "source": "Cosmetics Business",
+      "date": "2026-12-02",
+      "gist": "PPWR regulation making recyclability, recycled content and packaging minimisation mandatory for cosmetics by 2030",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@jkbclr/icc-color-profiles-for-print-design-fogra-gracol-japan-color-and-acrobat-66da5031cd35",
+      "source": "Medium — print-design",
+      "date": "2026-12-01",
+      "gist": "Technical guide to ICC color profiles: FOGRA, GRACoL, Japan Color standards and Acrobat setup for print",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://www.designboom.com/design/stipfold-parametric-pattern-interference-robot-tufted-xpld-wool-carpet-rugster/",
+      "source": "Designboom",
+      "date": "2026-12-02",
+      "gist": "Parametric pattern interference translated into robot-tufted wool carpet with hand-finishing",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://medium.com/@phonenumber.inbox/the-right-carton-starts-with-the-product-not-the-box-b2069ddc4d67",
+      "source": "Medium — packaging",
+      "date": "2026-12-02",
+      "gist": "Packaging selection methodology: choose carton based on product dimensions, weight, storage, not box-first approach",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://medium.com/@marketing_32545/packaging-personalizado-para-tiendas-online-peque%C3%B1as-c%C3%B3mo-empezar-sin-pedir-mil-cajas-31a1450fb254",
+      "source": "Medium — packaging",
+      "date": "2026-12-02",
+      "gist": "How small online stores can start custom packaging without minimum order quantities",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://blog.hubspot.com/marketing/conversational-ads",
+      "source": "HubSpot Marketing Blog",
+      "date": "2026-12-02",
+      "gist": "Conversational ads: two-way messaging, guided questions, AI-powered interactions, ChatGPT testing branded AI agents",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.sostav.ru/publication/reklamnyj-format-dlya-promopremer-88864.html",
+      "source": "Sostav",
+      "date": "2026-12-02",
+      "gist": "Case study: engineering + creative merged for mobile OOH 'CHE!levizors' promo premiere format",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://www.sostav.ru/publication/ot-paketa-do-konverta-89095.html",
+      "source": "Sostav",
+      "date": "2026-12-02",
+      "gist": "Case study: LightVibe and Gofromir updated kidswear packaging with cardboard locks, cut damage 15%",
+      "has_mechanism": true,
+      "score": 7
+    }
+  ]
+}
