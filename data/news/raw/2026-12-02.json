@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "collected_at": "2026-12-01T18:05:00.776297+00:00",
+  "collected_at": "2026-12-01T19:08:37.874061+00:00",
   "window_days": 3,
   "items": [
     {
@@ -13,7 +13,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "07c3eb4d0d00615a1916",
@@ -25,7 +25,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "5ef8f8c29fc4add5fdab",
@@ -37,7 +37,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "a3876bef79d4930974ab",
@@ -49,7 +49,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "a02d4c614775a9e4c6c7",
@@ -61,7 +61,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1b488165523d87b48a9d",
@@ -73,7 +73,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "918d915aaf68544c58f5",
@@ -85,7 +85,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "12c1e2e02fadacb45794",
@@ -97,7 +97,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "51a805036ce9c3367b2a",
@@ -109,7 +109,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "2043b15564d623d60620",
@@ -121,7 +121,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "4f3c47f9635a1236f21a",
@@ -133,6 +133,18 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "2771fbd8891bac95d9ef",
+      "title": "Wedge’s Packaging Design For Ojalá Screams, ‘Viva Rótulos’",
+      "link": "https://thedieline.com/wedges-packaging-design-for-ojala-screams-viva-rotulos/",
+      "summary": "Ojalá is a new Canadian brand inspired by Mexican street food, and its design draws on the rótulos typically seen south of the border. The post Wedge&#8217;s Packaging Design For Ojalá Screams, &#8216;Viva Rótulos&#8217; appeared first on DIELINE .",
+      "date": "2026-12-01T13:29:29+00:00",
+      "source": "The Dieline",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 5,
       "is_new": true
     },
     {
@@ -145,7 +157,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "9ab0abab0c3d24077ae6",
@@ -157,7 +169,7 @@
       "category": "decorating",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "2907454148b2727e3b56",
@@ -169,7 +181,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1837c04342f7db7c0438",
@@ -181,7 +193,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b80349ea27020b79216b",
@@ -193,7 +205,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "f874d0da4149b7fe0b35",
@@ -205,7 +217,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "812265ea566f230fe091",
@@ -217,7 +229,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 3,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1d4343e4aa7d3502a1b8",
@@ -229,7 +241,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "3ee730297d9915d5128c",
@@ -241,7 +253,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "a45a9b8990a68ae985c6",
@@ -253,7 +265,7 @@
       "category": "ru-retail",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "55acab1fb1873ac4dca8",
@@ -263,6 +275,42 @@
       "date": "2026-12-01T09:32:00+03:00",
       "source": "Retail.ru News",
       "category": "ru-retail",
+      "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "085e52de997165e96815",
+      "title": "The Dieline’s Best of November 2026",
+      "link": "https://thedieline.com/the-dielines-best-of-november-2026/",
+      "summary": "From JJ's archive-driven comeback to Kenji López-Alt's salt-and-MSG tin and McDonald's Home Alone meals, here are the best packaging stories of November 2026. The post The Dieline&#8217;s Best of November 2026 appeared first on DIELINE .",
+      "date": "2026-12-01T03:00:00+00:00",
+      "source": "The Dieline",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "f19abe1158c848007f83",
+      "title": "DDVB помогли соковому бренду №1 освоить категорию лимонадов",
+      "link": "https://www.advertology.ru/article160320.htm",
+      "summary": "Сочный один из самых известных брендов Беларуси, который более 15 лет занимает лидирующие позиции на рынке соков и нектаров. Его продукты хорошо знакомы нескольким поколениям потребителей, а сам бренд ассоциируется с доверием, заботой и семейными традициями. Освоив основные вкусы и форматы в соковой категории, компания искала новые возможности для роста. Следующим шагом стал выход на рынок газированных напитков с линейкой Сочный лимонад . В ее основе популярные вкусы газировки с добавлением фрук",
+      "date": "2026-11-30T23:22:00+03:00",
+      "source": "Advertology — ru-creative (design)",
+      "category": "ru-creative",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "5b29c5c68fab9828e040",
+      "title": "\"Ждун ждет, а ты не жди!\" - здоровьем нужно заниматься",
+      "link": "https://www.advertology.ru/article160319.htm",
+      "summary": "Биофармацевтическая Компания ПРОМОМЕД запускает предновогоднюю акцию с легендарным персонажем мемов Ждуном. #ждун #мем #промомед",
+      "date": "2026-11-30T22:45:00+03:00",
+      "source": "Advertology — ru-creative (creative)",
+      "category": "ru-creative",
       "lang": "ru",
       "score": 2,
       "is_new": true
@@ -277,7 +325,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "d5da12c2f6c5c84517a1",
@@ -288,6 +336,18 @@
       "source": "Retail.ru News",
       "category": "ru-retail",
       "lang": "ru",
+      "score": 2,
+      "is_new": false
+    },
+    {
+      "hash": "33dd768a5811cf4f0859",
+      "title": "Pack of the Month: Japan Meets Brazil Via Cafe Mori",
+      "link": "https://thedieline.com/pack-of-the-month-japan-meets-brazil-via-cafe-mori/",
+      "summary": "To bring Café Mori’s coffee packaging to life, the café enlisted Amsterdam-based studio Agarcia to redesign its pouches so they would be not only smaller but also more noticeable in retail. The post Pack of the Month: Japan Meets Brazil Via Cafe Mori appeared first on DIELINE .",
+      "date": "2026-11-30T17:30:20+00:00",
+      "source": "The Dieline",
+      "category": "creative-print",
+      "lang": "en",
       "score": 2,
       "is_new": true
     },
@@ -301,7 +361,7 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 6,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "95822189e74c1de96ed9",
@@ -313,7 +373,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "1ce41259d6910440512b",
@@ -325,7 +385,7 @@
       "category": "creative-print",
       "lang": "en",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "51fd356f99aab481dbdc",
@@ -337,7 +397,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "b42ed06cc747d4349d76",
@@ -349,7 +409,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "4905b7ebe6e9b5ad53c2",
@@ -361,7 +421,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     },
     {
       "hash": "511723e3b2377f974367",
@@ -373,7 +433,7 @@
       "category": "ru-marketing",
       "lang": "ru",
       "score": 2,
-      "is_new": true
+      "is_new": false
     }
   ],
   "health": [
@@ -394,7 +454,7 @@
       "found": 10,
       "fresh": 6,
       "relevant": 3,
-      "new": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -414,7 +474,7 @@
       "found": 10,
       "fresh": 4,
       "relevant": 2,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -425,7 +485,7 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 429"
+      "error": "HTTP 403"
     },
     {
       "name": "ScreenPrinting.com News",
@@ -512,7 +572,7 @@
       "url": "https://www.searchenginejournal.com/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 13,
+      "fresh": 14,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -614,7 +674,7 @@
       "found": 20,
       "fresh": 14,
       "relevant": 4,
-      "new": 4,
+      "new": 0,
       "error": ""
     },
     {
@@ -624,7 +684,7 @@
       "found": 30,
       "fresh": 30,
       "relevant": 3,
-      "new": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -634,7 +694,7 @@
       "found": 120,
       "fresh": 30,
       "relevant": 7,
-      "new": 7,
+      "new": 0,
       "error": ""
     },
     {
@@ -644,18 +704,18 @@
       "found": 100,
       "fresh": 20,
       "relevant": 6,
-      "new": 6,
+      "new": 0,
       "error": ""
     },
     {
       "name": "The Dieline",
       "url": "https://thedieline.com/feed/",
-      "status": "http",
-      "found": 0,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
-      "error": "HTTP 429"
+      "status": "ok",
+      "found": 10,
+      "fresh": 10,
+      "relevant": 3,
+      "new": 3,
+      "error": ""
     },
     {
       "name": "The Dieline Awards",
@@ -694,7 +754,7 @@
       "found": 19,
       "fresh": 15,
       "relevant": 1,
-      "new": 1,
+      "new": 0,
       "error": ""
     },
     {
@@ -724,7 +784,7 @@
       "found": 25,
       "fresh": 20,
       "relevant": 2,
-      "new": 2,
+      "new": 0,
       "error": ""
     },
     {
@@ -794,7 +854,7 @@
       "found": 10,
       "fresh": 10,
       "relevant": 3,
-      "new": 3,
+      "new": 0,
       "error": ""
     },
     {
@@ -820,32 +880,32 @@
     {
       "name": "Advertology — ru-creative (complete)",
       "url": "https://www.advertology.ru/rss/complete.xml",
-      "status": "error",
-      "found": 0,
-      "fresh": 0,
+      "status": "ok",
+      "found": 2,
+      "fresh": 2,
       "relevant": 0,
       "new": 0,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      "error": ""
     },
     {
       "name": "Advertology — ru-creative (creative)",
       "url": "https://www.advertology.ru/rss/creative.xml",
-      "status": "error",
-      "found": 0,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      "status": "ok",
+      "found": 1,
+      "fresh": 1,
+      "relevant": 1,
+      "new": 1,
+      "error": ""
     },
     {
       "name": "Advertology — ru-creative (design)",
       "url": "https://www.advertology.ru/rss/design.xml",
-      "status": "error",
-      "found": 0,
-      "fresh": 0,
-      "relevant": 0,
-      "new": 0,
-      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      "status": "ok",
+      "found": 1,
+      "fresh": 1,
+      "relevant": 1,
+      "new": 1,
+      "error": ""
     }
   ]
 }
