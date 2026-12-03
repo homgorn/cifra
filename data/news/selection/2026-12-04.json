@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "plots": [
+    {
+      "url": "https://www.ppai.org/media-hub/pfas-compliance-in-2027-what-branded-merch-firms-need-to-know/",
+      "source": "PPAI",
+      "date": "2026-12-02",
+      "gist": "PFAS compliance requirements for branded merchandise firms in 2027 - testing methodology, regulatory deadlines, substitution strategies",
+      "has_mechanism": true,
+      "score": 7
+    },
+    {
+      "url": "https://screenprintingmag.com/used-polaris-dtg-mr-quatro-dtf-and-brother-gtx600-printers-up-for-auction/",
+      "source": "ScreenPrinting Magazine",
+      "date": "2026-12-03",
+      "gist": "Used Polaris DTG, M&R Quatro DTF and Brother GTX600 printers up for auction from closed Anaheim plant - equipment specs, market pricing signals",
+      "has_mechanism": true,
+      "score": 6
+    },
+    {
+      "url": "https://www.ppai.org/media-hub/proforma-to-acquire-most-of-deluxes-remaining-merch-business/",
+      "source": "PPAI",
+      "date": "2026-12-02",
+      "gist": "Proforma acquires bulk of Deluxe's remaining promotional products business, adding $100M+ annual revenue",
+      "has_mechanism": false,
+      "score": 6
+    }
+  ]
+}
