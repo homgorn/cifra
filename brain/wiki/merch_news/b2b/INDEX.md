@@ -1,6 +1,6 @@
 # Индекс B2B-новостей
 
-**Обновлён:** 2026-12-03 · **Всего:** 174
+**Обновлён:** 2026-12-03 · **Всего:** 184
 
 Короткие новости (300-600 слов) для закупщиков мерча, промо-менеджеров,
 HR и декораторов. Формат: суть, факты со ссылками, что сделать, ограничения.
@@ -9,14 +9,24 @@ HR и декораторов. Формат: суть, факты со ссылк
 
 | Дата | Новость | Источник | Статус |
 |---|---|---|---|
-| 2026-12-03 | [Подбор коробки от продукта, а не от каталога: 6-параметровый бриф для гофротары снижает материал на 15-25%](2026-12-03-product-first-carton-selection-method-b2b.md) | Medium — packaging (автор: Phonenumber Inbox) | draft |
+| 2026-12-03 | [18 цветов вместо склада ведёрок: как цифровая смесь красок убирает ошибки реордеров](2026-12-03-wilflex-epic-rio-b2b.md) | ScreenPrinting.com News | draft |
+| 2026-12-03 | [Кадровый голод в печати: почему типографиям нужно дружиться с колледжами уже сейчас](2026-12-03-ryonet-education-b2b.md) | ScreenPrinting.com News | draft |
+| 2026-12-03 | [Подбор коробки от продукта, а не от каталога: 6-параметровый бриф для гофротары снижает материал на 15-25%](2026-12-03-product-first-carton-selection-method-b2b.md) | Medium - packaging (автор: Phonenumber Inbox) | draft |
+| 2026-12-03 | [PPWR 2030: закупщикам упаковки нужно переходить на PCR-материалы и мономатериальность уже сейчас](2026-12-03-ppwr-packaging-b2b.md) | Cosmetics Business | draft |
 | 2026-12-03 | [PPWR делает рециклируемость и PCR обязательными для косметической тары к 2030: аудит портфеля уже сейчас](2026-12-03-ppwr-cosmetic-packaging-2030-b2b.md) | Cosmetics Business | draft |
+| 2026-12-03 | [PFAS 2027: закупщикам мерча нужно требовать сертификаты PFAS-free уже сейчас](2026-12-03-pfas-compliance-b2b.md) | PPAI | draft |
 | 2026-12-03 | [Параметрический дизайн + робот-тафтинг: ковер XPLD как модель для премиального мерча и архитектурного текстиля](2026-12-03-parametric-robot-tufted-carpet-xpld-b2b.md) | Designboom | draft |
-| 2026-12-03 | [Мобильная OOH-реклама «ЧЕ!левизоры»: рюкзаки с экранами для промо-премьер — формат для ивентов и запусков продуктов](2026-12-03-mobile-ooh-che-televizors-case-b2b.md) | Sostav | draft |
+| 2026-12-03 | [Мобильная OOH-реклама «ЧЕ!левизоры»: рюкзаки с экранами для промо-премьер - формат для ивентов и запусков продуктов](2026-12-03-mobile-ooh-che-televizors-case-b2b.md) | Sostav | draft |
+| 2026-12-03 | [От гаража к автопрессе за 3 года: чек-лист роста мерч-стартапа от Matt Dixon](2026-12-03-matt-dixon-growth-b2b.md) | ScreenPrinting.com News | draft |
 | 2026-12-03 | [Картонный конверт с замками вместо пакета: LightVibe + «Гофромир» снизили повреждения на 15% и решили возвраты на WB/Ozon](2026-12-03-lightvibe-gofromir-cardboard-lock-envelope-b2b.md) | Sostav | draft |
-| 2026-12-03 | [ICC-профили: почему «страна профиля» не важна, а важны условия печати — чек-лист приёма файлов для препресса](2026-12-03-icc-profiles-fogra-gracol-japan-color-b2b.md) | Medium — print-design (автор: Jakub Čapliar, rausr.com) | draft |
-| 2026-12-03 | [Кастомная упаковка для малого e-commerce без MOQ: лестница от наклейки до брендированной коробки за 15-20 тыс. руб.](2026-12-03-custom-packaging-small-ecommerce-no-moq-b2b.md) | Medium — packaging (автор: Flowprint, Испания) | draft |
+| 2026-12-03 | [ICC-профили: почему «страна профиля» не важна, а важны условия печати - чек-лист приёма файлов для препресса](2026-12-03-icc-profiles-fogra-gracol-japan-color-b2b.md) | Medium - print-design (автор: Jakub Čapliar, rausr.com) | draft |
+| 2026-12-03 | [Цвет не по стране, а по условиям: как перестать гадать с ICC-профилями и получить предсказуемый результат](2026-12-03-icc-profiles-b2b.md) | Medium - print-design | draft |
+| 2026-12-03 | [Кастомная упаковка для малого e-commerce без MOQ: лестница от наклейки до брендированной коробки за 15-20 тыс. руб.](2026-12-03-custom-packaging-small-ecommerce-no-moq-b2b.md) | Medium - packaging (автор: Flowprint, Испания) | draft |
+| 2026-12-03 | [Диалог вместо формы: конверсационная реклама даёт 3x конверсию в лиды для сложного B2B](2026-12-03-conversational-ads-b2b.md) | HubSpot Marketing Blog | draft |
 | 2026-12-03 | [Конверсационная реклама 2026: пилот в Яндекс.Диалогах/ВК для ретаргетинга сложных B2B-продуктов](2026-12-03-conversational-ads-ai-agents-b2b.md) | HubSpot Marketing Blog | draft |
+| 2026-12-03 | [Миллион подписчиков ≠ комьюнити: закупщикам мерча нужен закрытый чат экспертов, а не паблик](2026-12-03-community-building-b2b.md) | Sostav | draft |
+| 2026-12-03 | [Коробка под продукт, а не продукт в коробку: бриф из 10 полей вместо гадания по FEFCO](2026-12-03-carton-selection-b2b.md) | Medium - packaging | draft |
+| 2026-12-03 | [AI не вместо людей, а для инструментов: как Corvallis Custom снизил котировку с 81 до 4 вопросов](2026-12-03-ai-printflow-b2b.md) | Impressions Magazine | draft |
 | 2026-12-03 | [ИИ-платформа Printflow заменила legacy-софт в шопе декорирования: кейс для тиражируемого внедрения](2026-12-03-ai-custom-platform-printflow-b2b.md) | Impressions Magazine | draft |
 | 2026-12-02 | [Упаковка БАД: дойпак для e-commerce, стик-пак для on-the-go - выбирайте формат по форме выпуска и каналу продаж](2026-12-02-supplement-packaging-b2b.md) | Medium - packaging (Irati Production) | draft |
 | 2026-12-02 | [SuperJob: 63% покупают подарки заранее, пик - 2-3 недели до НГ. Запускайте продажи корпподарков в ноябре](2026-12-02-superjob-new-year-gifts-b2b.md) | Retail.ru News (SuperJob) | draft |

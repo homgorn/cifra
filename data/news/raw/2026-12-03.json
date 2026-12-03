@@ -1,8 +1,68 @@
 {
   "date": "2026-12-03",
-  "collected_at": "2026-12-02T18:06:07.162193+00:00",
+  "collected_at": "2026-12-03T06:06:29.001295+00:00",
   "window_days": 3,
   "items": [
+    {
+      "hash": "810775f77739d1daa653",
+      "title": "Хороший коллектив зумерам важнее бренда работодателя",
+      "link": "https://www.sostav.ru/publication/khoroshij-kollektiv-zumeram-vazhnee-brenda-rabotodatelya-89121.html",
+      "summary": "Девять из десяти оценивают работодателя по отношениям с руководителем",
+      "date": "2026-12-03T06:30:00+03:00",
+      "source": "Sostav",
+      "category": "ru-marketing",
+      "lang": "ru",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "22ccdd205b6c5a38c580",
+      "title": "Great Food Isn’t Enough: Why Your Cloud Kitchen Needs to Get Its Packaging Right",
+      "link": "https://medium.com/@marketing_32127/great-food-isnt-enough-why-your-cloud-kitchen-needs-to-get-its-packaging-right-999fe5f355cb?source=rss------packaging-5",
+      "summary": "Think back to the last time you ordered food from a cloud kitchen. Continue reading on Medium »",
+      "date": "2026-12-03T05:54:41+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "0d78b26db57905338413",
+      "title": "Chocolate Box Packaging Trends for UK Brands: Design, Printing and Innovation in 2027",
+      "link": "https://medium.com/@lucasroni94/chocolate-box-packaging-trends-for-uk-brands-design-printing-and-innovation-in-2027-649f208965fc?source=rss------packaging-5",
+      "summary": "The UK chocolate industry continues to evolve as consumer expectations, retail competition and packaging technologies change. While&#x2026; Continue reading on Medium »",
+      "date": "2026-12-03T05:51:03+00:00",
+      "source": "Medium — packaging",
+      "category": "creative-print",
+      "lang": "en",
+      "score": 3,
+      "is_new": true
+    },
+    {
+      "hash": "44db16433c7d8cef87d3",
+      "title": "2027 Impressions Expo / MADE Lab Conference Overview Q&A",
+      "link": "https://impressionsmagazine.com/news/2027-impressions-expo-long-beach-californai-made-lab-conference-overview/171149/",
+      "summary": "This past fall saw MADE Lab, organizers of the Impressions Expo Conference Series in Dallas, Texas, take the event to a whole new level, with the Fort Worth based innovation hub instituting a ground-breaking system of tracks covering everything from screen printing to embroidery digitizing to AI. Now, with an eye to growing the event [&#8230;] The post 2027 Impressions Expo / MADE Lab Conference Overview Q&#038;A appeared first on Impressions .",
+      "date": "2026-12-02T20:25:24+00:00",
+      "source": "Impressions",
+      "category": "decorating",
+      "lang": "en",
+      "score": 4,
+      "is_new": true
+    },
+    {
+      "hash": "ef45c52381c937db43e3",
+      "title": "PFAS Compliance In 2027: What Branded Merch Firms Need To Know",
+      "link": "https://www.ppai.org/media-hub/pfas-compliance-in-2027-what-branded-merch-firms-need-to-know/",
+      "summary": "“PFAS” has become something of a four-letter word in the branded merchandise industry in recent years. Referred to as “forever chemicals” because they sometimes take hundreds or thousands of years to break down, per- and polyfluoroalkyl substances - better known as PFAS - have demonstrated the potential to cause a variety of serious health risks. [&#8230;] The post PFAS Compliance In 2027: What Branded Merch Firms Need To Know appeared first on PPAI - Promotional Products Association Internation",
+      "date": "2026-12-02T20:23:02+00:00",
+      "source": "PPAI",
+      "category": "promo-industry",
+      "lang": "en",
+      "score": 6,
+      "is_new": true
+    },
     {
       "hash": "89546b9a2dc6d591ed03",
       "title": "Только 21% сотрудников разбираются в корпоративных правилах работы с ИИ - данные исследования | New Retail",
@@ -124,30 +184,6 @@
       "is_new": true
     },
     {
-      "hash": "d1a3e365344c1251aa58",
-      "title": "Рекламный формат для промопремьер: кейс мобильной наружной рекламы от телеканала «ЧЕ!»",
-      "link": "https://www.sostav.ru/publication/reklamnyj-format-dlya-promopremer-88864.html",
-      "summary": "Инженерия и креатив объединились для создания «ЧЕ!левизоров»",
-      "date": "2026-12-02T13:40:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 4,
-      "is_new": true
-    },
-    {
-      "hash": "20601d8c790d9472023b",
-      "title": "От пакета до конверта: как LightVibe и «Гофромир» обновили упаковку для детской одежды",
-      "link": "https://www.sostav.ru/publication/ot-paketa-do-konverta-89095.html",
-      "summary": "Как конструкция с картонными замками помогла сократить повреждения упаковки и связанные с ними затраты на 15%",
-      "date": "2026-12-02T13:30:00+03:00",
-      "source": "Sostav",
-      "category": "ru-marketing",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
       "hash": "f37d2733b5a90dd9d74c",
       "title": "Packaging personalizado para tiendas online pequeñas: cómo empezar sin pedir mil cajas",
       "link": "https://medium.com/@marketing_32545/packaging-personalizado-para-tiendas-online-peque%C3%B1as-c%C3%B3mo-empezar-sin-pedir-mil-cajas-31a1450fb254?source=rss------packaging-5",
@@ -193,6 +229,18 @@
       "category": "ru-business",
       "lang": "ru",
       "score": 2,
+      "is_new": true
+    },
+    {
+      "hash": "f3ac5398e9bd2b5cd124",
+      "title": "Matt Dixon Heaps Good Merch Growth Story | Shirt Show",
+      "link": "https://www.screenprinting.com/blogs/news/matt-dixon-heaps-good-merch-growth-story-shirt-show",
+      "summary": "Inspired by online screen printing creators, Matt started an apparel brand, purchased an entry-level press, and built a full-service print shop from the ground up. He shares candid lessons on overcoming early production mistakes, managing financial anxiety, hiring his first press operators, and testing modern print shop software. More",
+      "date": "2026-12-02T12:06:08-08:00",
+      "source": "ScreenPrinting.com News",
+      "category": "decorating",
+      "lang": "en",
+      "score": 5,
       "is_new": true
     },
     {
@@ -256,15 +304,15 @@
       "is_new": true
     },
     {
-      "hash": "e2affab631740aa7f793",
-      "title": "Beyond the Box: How Thoughtful Packaging Design Shapes the Journey of a Product",
-      "link": "https://medium.com/@phonenumber.inbox/beyond-the-box-how-thoughtful-packaging-design-shapes-the-journey-of-a-product-ebef09326f26?source=rss------packaging-5",
-      "summary": "A product&#x2019;s journey does not end when it leaves the production line. In many industries, that is where a new set of challenges begins&#x2026; Continue reading on Medium »",
-      "date": "2026-12-02T10:36:11+00:00",
-      "source": "Medium — packaging",
-      "category": "creative-print",
+      "hash": "75e17a7ad80fe547b451",
+      "title": "Making Screen Printing Accessible for Students of All Abilities at Ryonet",
+      "link": "https://www.screenprinting.com/blogs/news/screen-printing-education-accessible-at-ryonet",
+      "summary": "Seeing how screen printing equipment gets built and used in person makes the whole trade click way faster than reading about it in a textbook. Recently, Special Education Teacher Jake Dorr brought a group of students from Parkrose High School to the Ryonet headquarters for an educational field trip to see how an active equipment manufacturing and distribution warehouse runs, practice assembling Riley Hopkins press parts at the worktables, and print their own t-shirts in our training space. From ",
+      "date": "2026-12-02T10:44:31-08:00",
+      "source": "ScreenPrinting.com News",
+      "category": "decorating",
       "lang": "en",
-      "score": 4,
+      "score": 2,
       "is_new": true
     },
     {
@@ -299,18 +347,6 @@
       "date": "2026-12-02T07:49:37+00:00",
       "source": "ScreenPrinting Magazine",
       "category": "decorating",
-      "lang": "en",
-      "score": 2,
-      "is_new": true
-    },
-    {
-      "hash": "c3a81aed8117ff19d93b",
-      "title": "stipfold translates parametric pattern interference into robot-tufted XPLD wool carpet",
-      "link": "https://www.designboom.com/design/stipfold-parametric-pattern-interference-robot-tufted-xpld-wool-carpet-rugster/",
-      "summary": "georgian architecture studio stipfold collaborates with carpet manufacturer rugster to produce XPLD, a custom-made, mulesing-free wool rug crafted through robot-tufting and hand-finishing, where two intersecting geometric grids collide to form the studio's emblem at the center. The post stipfold translates parametric pattern interference into robot-tufted XPLD wool carpet appeared first on designboom | architecture design magazine .",
-      "date": "2026-12-02T07:15:09+00:00",
-      "source": "Designboom",
-      "category": "creative-print",
       "lang": "en",
       "score": 2,
       "is_new": true
@@ -424,18 +460,6 @@
       "is_new": true
     },
     {
-      "hash": "5b29c5c68fab9828e040",
-      "title": "\"Ждун ждет, а ты не жди!\" - здоровьем нужно заниматься",
-      "link": "https://www.advertology.ru/article160319.htm",
-      "summary": "Биофармацевтическая Компания ПРОМОМЕД запускает предновогоднюю акцию с легендарным персонажем мемов Ждуном. #ждун #мем #промомед",
-      "date": "2026-11-30T22:45:00+03:00",
-      "source": "Advertology — ru-creative (creative)",
-      "category": "ru-creative",
-      "lang": "ru",
-      "score": 2,
-      "is_new": true
-    },
-    {
       "hash": "27483dcb3e1911d11472",
       "title": "PromoWire (11/24-11/30): News And Notes From Around The Industry",
       "link": "https://www.ppai.org/media-hub/promowire-11-24-11-30-news-and-notes-from-around-the-industry/",
@@ -445,18 +469,6 @@
       "category": "promo-industry",
       "lang": "en",
       "score": 4,
-      "is_new": false
-    },
-    {
-      "hash": "9875bc0e98bbfcaed27b",
-      "title": "PPAI Research: Merch Revenue Rises, But Supply Chain Imbalance Remains",
-      "link": "https://www.ppai.org/media-hub/ppai-research-merch-revenue-rises-but-supply-chain-imbalance-remains/",
-      "summary": "As 2026 creeps closer to turning over into a new year, the data concerning the branded merchandise market brings mostly good news. After what was an unpredictable year, and at times, a tumultuous summer, revenue seems to be trending up. According to PPAI Research’s latest bi-monthly survey, distributor revenue grew by 3.2%, and supplier revenue [&#8230;] The post PPAI Research: Merch Revenue Rises, But Supply Chain Imbalance Remains appeared first on PPAI - Promotional Products Association Inter",
-      "date": "2026-11-30T17:07:51+00:00",
-      "source": "PPAI",
-      "category": "promo-industry",
-      "lang": "en",
-      "score": 6,
       "is_new": false
     },
     {
@@ -550,7 +562,7 @@
       "found": 10,
       "fresh": 10,
       "relevant": 4,
-      "new": 1,
+      "new": 2,
       "error": ""
     },
     {
@@ -568,9 +580,9 @@
       "url": "https://www.impressionsmag.com/feed",
       "status": "ok",
       "found": 10,
-      "fresh": 7,
-      "relevant": 4,
-      "new": 2,
+      "fresh": 8,
+      "relevant": 5,
+      "new": 3,
       "error": ""
     },
     {
@@ -581,16 +593,16 @@
       "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 429"
     },
     {
       "name": "ScreenPrinting.com News",
       "url": "https://screenprinting.com/blogs/news.atom",
       "status": "ok",
       "found": 30,
-      "fresh": 1,
-      "relevant": 1,
-      "new": 1,
+      "fresh": 3,
+      "relevant": 3,
+      "new": 3,
       "error": ""
     },
     {
@@ -648,7 +660,7 @@
       "url": "https://www.glossy.co/feed",
       "status": "ok",
       "found": 20,
-      "fresh": 8,
+      "fresh": 9,
       "relevant": 0,
       "new": 0,
       "error": ""
@@ -799,8 +811,8 @@
       "status": "ok",
       "found": 100,
       "fresh": 20,
-      "relevant": 5,
-      "new": 5,
+      "relevant": 4,
+      "new": 4,
       "error": ""
     },
     {
@@ -899,8 +911,8 @@
       "status": "ok",
       "found": 10,
       "fresh": 10,
-      "relevant": 1,
-      "new": 1,
+      "relevant": 0,
+      "new": 0,
       "error": ""
     },
     {
@@ -949,8 +961,8 @@
       "status": "ok",
       "found": 10,
       "fresh": 10,
-      "relevant": 6,
-      "new": 6,
+      "relevant": 7,
+      "new": 7,
       "error": ""
     },
     {
@@ -976,22 +988,22 @@
     {
       "name": "Advertology — ru-creative (complete)",
       "url": "https://www.advertology.ru/rss/complete.xml",
-      "status": "ok",
-      "found": 3,
-      "fresh": 3,
+      "status": "error",
+      "found": 0,
+      "fresh": 0,
       "relevant": 0,
       "new": 0,
-      "error": ""
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
     },
     {
       "name": "Advertology — ru-creative (creative)",
       "url": "https://www.advertology.ru/rss/creative.xml",
-      "status": "ok",
-      "found": 1,
-      "fresh": 1,
-      "relevant": 1,
-      "new": 1,
-      "error": ""
+      "status": "error",
+      "found": 0,
+      "fresh": 0,
+      "relevant": 0,
+      "new": 0,
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
     },
     {
       "name": "Advertology — ru-creative (design)",
