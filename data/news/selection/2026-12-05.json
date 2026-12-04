@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "plots": [
+    {
+      "url": "https://www.ppai.org/media-hub/pfas-compliance-in-2027-what-branded-merch-firms-need-to-know/",
+      "source": "PPAI",
+      "date": "2026-12-02",
+      "gist": "PFAS compliance deadline 2027 for branded merch: testing methods, restricted substances list, supply chain certification process",
+      "has_mechanism": true,
+      "score": 8
+    },
+    {
+      "url": "https://screenprintingmag.com/used-polaris-dtg-mr-quatro-dtf-and-brother-gtx600-printers-up-for-auction/",
+      "source": "ScreenPrinting Magazine",
+      "date": "2026-12-03",
+      "gist": "Tiger Group auction of industrial DTG/DTF equipment: 2023 Polaris DTG, M&R Quatro DTF, Brother GTX600 from closed plant, bidding Dec 3-10",
+      "has_mechanism": true,
+      "score": 7
+    }
+  ]
+}
